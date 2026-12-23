@@ -23,7 +23,9 @@ class Phone:
         s.p.on('pageerror', lambda e: errors.append(str(e)))
         s.p.add_init_script("window.__osc=0;const f=AudioContext.prototype.createOscillator;AudioContext.prototype.createOscillator=function(){window.__osc++;return f.call(this)}")
         s.cd = s.c.new_cdp_session(s.p)
-    def go(s, wait=500): s.p.goto(URL); s.p.wait_for_timeout(wait); return s
+    def go(s, wait=500): s.p.goto(URL); s.p.wait_for_timeout(wait); s.off(); return s
+    def off(s): s.js("document.getElementById('map').className=''")                     # the game opens on the map: put it away, whatever level is under it
+    def reload(s, wait=500): s.p.reload(); s.p.wait_for_timeout(wait); s.off()
     def js(s, e, *a): return s.p.evaluate(e, *a)
     def wait(s, ms): s.p.wait_for_timeout(ms)
     def shot(s, n):
@@ -33,7 +35,7 @@ class Phone:
     def cur(s): w = s.st(); return w['stops'][w['cur']]
     def write(s, w): s.js('''([k,t])=>{const s=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};localStorage.removeItem(k+'-1');localStorage.setItem(k+'-0',JSON.stringify({v:2,n:1000,sum:s(t),data:t}))}''', [KEY, json.dumps(w)])
     def put(s, whole={}, **k):
-        w = s.st(); w.update(whole); w['stops'][w['cur']].update(k); s.write(w); s.p.reload(); s.wait(500)
+        w = s.st(); w.update(whole); w['stops'][w['cur']].update(k); s.write(w); s.reload()
     def msg(s): return s.js("document.getElementById('msg').textContent")
     def meaning(s): return s.js("(m=>m.className==='mean'?[m.children[0].textContent,m.children[1].textContent]:null)(document.getElementById('msg'))")
     def phase(s): return s.js("document.getElementById('app').dataset.phase")

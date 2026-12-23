@@ -7,7 +7,7 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const anim=(e,k,o)=>{if(calm)return Promise.resolve();return e.animate(k,o).finished.catch(()=>{})};
 /* W: the whole journey, kept on this phone. S: the puzzle on screen, one entry of W.stops */
-const NEW=(set=0,done=false)=>({set,done,found:[],placed:[],bonus:[],miss:{},order:[],heat:0,hints:HINTS,tip:null});
+const NEW=(set=0,done=false)=>({set,done,found:[],placed:[],bonus:[],order:[],heat:0,hints:HINTS,tip:null});
 const START=()=>({cur:STOPS[0].id,stops:{},tail:0,sound:true,seenW:false,seenP:false});
 let W=START(),S=NEW(),STOP=STOPS[0],G={},phase='words',LETTERS='',DICT={},PLURAL={},TIPS=[],pcs=[],drag=null;
 /* Saving: two copies take turns, so a damaged one never costs more than the last move. Each copy has the
@@ -52,7 +52,6 @@ const tail=k=>FE.forEach((f,i)=>f.setAttribute('fill',i<k?GALO[i%5]:'#e4dcc6'));
 
 /* build one set of letters */
 $('board').innerHTML=Array(N*N).fill('<i></i>').join('');const spots=[...$('board').children];
-const spotsOf=p=>p.cells.map(([y,x])=>spots[(p.r+y)*N+p.c+x]);
 $('rim').innerHTML='<circle cx="200" cy="208" r="197" fill="#0a1c4d" opacity=".28"/><circle cx="200" cy="200" r="197" fill="#fff"/><circle class="rim" cx="200" cy="200" r="189" fill="none" stroke-width="10"/>'+
  Array.from({length:28},(_,i)=>`<g transform="rotate(${i*360/28} 200 200)"><path d="M200 21q9 10 0 21q-9-11 0-21z" fill="#1f4fbf"/><circle cx="220" cy="28" r="3.200" fill="#e8a200"/></g>`).join('')+
  '<circle cx="200" cy="200" r="151" fill="none" stroke="#1f4fbf" stroke-width="2.500"/>'+
@@ -107,7 +106,7 @@ let mt;const say=(t,cls='',ms=2600,then=()=>say('','',0))=>{clearTimeout(mt);$('
 /* the meaning of a word stays until something else is said */
 const mean=w=>{const d=DICT[w],m=MEANINGS[d];if(!m){say('','',0);return}say('','mean',0);const a=document.createElement('b'),b=document.createElement('span');a.textContent=d;b.textContent=m;$('msg').append(a,b)};
 const warm=d=>{S.heat=Math.max(0,Math.min(HOT.length-1,S.heat+d));app.style.setProperty('--hot',HOT[S.heat])};
-const label=p=>{const tip=!p.word&&S.tip?.[0]===p.i?S.tip:null;p.l.className=p.word||tip?'':'todo';p.l.textContent=p.word?DICT[p.word]:tip?[...tip[1]].map((c,i)=>i<tip[2]?c:'_').join('\u2009'):p.cells.length+' letras'};
+const label=p=>{const tip=!p.word&&S.tip?.[0]===p.i?S.tip:null;p.l.className=p.word?'word':tip?'':'todo';p.l.textContent=p.word?DICT[p.word]:tip?[...tip[1]].map((c,i)=>i<tip[2]?c:'_').join('\u2009'):p.cells.length+' letras'};
 const help=()=>{const none=S.hints<1;$('hint').classList.toggle('none',none);$('hl').textContent=none?'Recomeçar':'Dica';$('num').textContent=S.hints};
 
 /* the moving hand */
@@ -122,9 +121,9 @@ async function demoWord(w,times=99){stopDemo();const id=demo;
 async function demoPiece(){stopDemo();const id=demo;
  while(id===demo&&phase==='pic'){
   const p=pcs.find(q=>!q.placed);if(!p)return;const g=p.e.cloneNode(true),h=$('hand');g.classList.add('ghost');g.style.opacity=.75;g.style.transition='none';$('pieces').append(g);
-  const [x,y]=target(p),cx=p.w*G.b/2,cy=p.h*G.b/2;h.style.transform='';h.style.display='block';await handTo(G.sx(p),G.sy(p)+1.5*G.t,500);if(id!==demo)return;
+  const cx=p.w*G.b/2,cy=p.h*G.b/2,x=G.bx+N*G.b/2-cx,y=G.by+N*G.b/2-cy;h.style.transform='';h.style.display='block';await handTo(G.sx(p),G.sy(p)+1.5*G.t,500);if(id!==demo)return;
   await Promise.all([handTo(x+cx,y+cy,1300),anim(g,[{transform:p.e.style.transform},{transform:`translate(${x}px,${y}px) scale(1)`}],{duration:1300,easing:'ease-in-out',fill:'forwards'})]);
-  await wait(500);if(id!==demo)return;g.remove();h.style.display='none';await wait(1600)}
+  if(id!==demo)return;await anim(g,[{opacity:.75},{opacity:0}],{duration:500,fill:'forwards'});if(id!==demo)return;g.remove();h.style.display='none';await wait(1600)}
 }
 
 /* effects */
@@ -261,7 +260,7 @@ async function toPicture(){
  if(phase!=='words'||S.found.length<pcs.length)return;stopDemo();phase='pic';app.dataset.phase=phase;S.heat=0;warm(0);save();say('','',0);layout();const round=pcs;await wait(800);
  await Promise.all(round.map(async(p,k)=>{await wait(k*110);await Promise.all(p.u.map(u=>anim(u,[{transform:'none'},{transform:'scaleX(0)'}],{duration:150})));p.e.classList.add('img');ping(n(k+2),0,.1);await Promise.all(p.u.map(u=>anim(u,[{transform:'scaleX(0)'},{transform:'none'}],{duration:170})))}));
  idle=Date.now();first()}
-const first=()=>{if(phase==='pic'&&!drag&&!S.placed.length){say('Arrasta as peças para a imagem','',0);if(!W.seenP)demoPiece()}};
+const first=()=>{if(phase==='pic'&&!open('map')&&!drag&&!S.placed.length){say('Arrasta as peças para a imagem','',0);if(!W.seenP)demoPiece()}};
 app.addEventListener('pointerdown',e=>{
  wake();if(goOn&&!e.target.closest('button')){goOn();return}if(phase==='words'){peek(e);return}if(phase!=='pic'||drag||covered()||e.target.closest('button'))return;const a=app.getBoundingClientRect(),x=e.clientX-a.left,y=e.clientY-a.top;
  let best=null,d=22;for(const p of pcs){if(p.placed||!p.e.classList.contains('img'))continue;const q=Math.hypot(Math.max(0,Math.abs(x-G.sx(p))-1.5*G.t),Math.max(0,Math.abs(y-G.sy(p)-1.5*G.t)-1.5*G.t));if(q<d){d=q;best=p}}
@@ -270,11 +269,11 @@ function move(x,y){const p=drag.p,w=p.w*G.b,h=p.h*G.b;put(p,Math.max(-w*.3,Math.
 app.addEventListener('pointermove',e=>{if(drag?.id!==e.pointerId)return;const a=app.getBoundingClientRect();move(e.clientX-a.left,e.clientY-a.top)});
 const drop=e=>{if(drag?.id!==e.pointerId)return;const p=drag.p,[tx,ty]=target(p),ok=e.type==='pointerup'&&Math.hypot(p.x-tx,p.y-ty)<G.b*.85;idle=Date.now();drag=null;p.e.classList.remove('fast');
  if(ok){place(p);return}
- const tried=e.type==='pointerup'&&p.y+p.h*G.b/2<G.by+N*G.b;home(p);ping(196,0,.07,.2);if(tried){warm(-1);S.miss[p.i]=(S.miss[p.i]||0)+1;save();if(S.miss[p.i]>1)spotsOf(p).forEach(s=>s.classList.add('spot'))}};
+ const tried=e.type==='pointerup'&&p.y+p.h*G.b/2<G.by+N*G.b;home(p);ping(196,0,.07,.2);if(tried){warm(-1);save()}};
 app.addEventListener('pointerup',e=>{wake();drop(e)});app.addEventListener('pointercancel',drop);
 function place(p){
  const on=()=>new Set(pcs.filter(q=>q.placed).flatMap(q=>q.cells.map(([y,x])=>(q.r+y)*N+q.c+x)));
- const before=on();p.placed=true;const now=on();S.placed.push(p.i);warm(1);if(S.placed.length===pcs.length)S.done=true;save();p.e.classList.add('placed','snap');put(p,...target(p),1);spotsOf(p).forEach(s=>s.classList.remove('spot'));
+ const before=on();p.placed=true;const now=on();S.placed.push(p.i);warm(1);if(S.placed.length===pcs.length)S.done=true;save();p.e.classList.add('placed','snap');put(p,...target(p),1);
  ping(130,0,.2,.12);ping(n(S.heat+2),.05,.15);ping(n(S.heat+4),.12,.12);buzz(20);
  const [x,y]=target(p);sparks(x+p.w*G.b/2,y+p.h*G.b/2,8+S.heat,80);
  let k=0;for(let i=0;i<N;i++)for(const line of [Array.from({length:N},(_,j)=>[i,j]),Array.from({length:N},(_,j)=>[j,i])]){const f=s=>line.every(([r,c])=>s.has(r*N+c));if(f(now)&&!f(before)){flash(line);if(!k++)[0,2,4].forEach((d,j)=>ping(n(5+d),.2+j*.07,.12,.7))}}
@@ -305,7 +304,7 @@ const place_=i=>W.stops[STOPS[i].id],done=i=>!!place_(i)?.done,nowAt=()=>STOPS.i
 const whole=q=>q.placed.length>0&&q.placed.length===q.found.length,playing=q=>!whole(q)&&(q.found.length>0||q.bonus.length>0);
 const SIX=6,PAINT=['#1f5fc4','#1f9a55','#d9562b','#8a4fb5'],dist=id=>DISTRICTS.find(d=>d.id===id),goal=()=>STOPS[ahead()]?.district,pics=id=>STOPS.filter((s,i)=>s.district===id&&done(i)).length;
 const tint=(c,q)=>`rgb(${[1,3,5].map(i=>Math.round(255+(parseInt(c.slice(i,i+2),16)-255)*q)).join()})`;
-const view=v=>{$('map').className=v?'open '+v:'';if(v)$('map').scrollTop=0};
+const view=v=>{$('map').className=v?'open '+v:'';if(!v)$('map').style.animation='';if(v)$('map').scrollTop=0};
 const tell=t=>{$('tell').textContent=t};
 /* the shapes as points, to find the district nearest to a finger */
 const SHAPE=Object.fromEntries(Object.entries(MAP.districts).map(([k,v])=>[k,v.d.split('M').slice(1).map(r=>r.replace('Z','').split('L').map(p=>p.split(' ').map(Number)))]));
@@ -331,7 +330,7 @@ function drawMap(now=goal()){
   flag=`<g class="flag" transform="translate(${x} ${at.y})"><path d="${low?`M${-l*.45} ${l*.1}L0 ${-l*.6}L${l*.45} ${l*.1}Z`:`M${-l*.45} ${h-l*.1}L0 ${h+l*.6}L${l*.45} ${h-l*.1}Z`}" transform="translate(${v.x-x} 0)"/><rect x="${-w/2}" width="${w}" height="${h}" rx="${l*.6}"/><text y="${l*1.12}" style="font-size:${l}px">${dist(now).name}</text>${Array.from({length:SIX},(_,i)=>`<circle cx="${(i-2.5)*l*.62}" cy="${h-l*.55}" r="${l*.2}" class="${i<n?'got':''}"/>`).join('')}</g>`}
  $('pt').innerHTML=`<path d="${MAP.spain}" class="spain"/>${WAVES}${BOAT}${ROSE}${land}${names.map(q=>q.html).join('')}${flag}`}
 function openMap(from=null){stopDemo();const i=ahead(),d=dist(goal());view('all');$('mh').textContent='Portugal';drawMap(from||undefined);
- $('cont').classList.toggle('off',phase==='end'&&i<0);tell(d?`Estás ${d.at}`:'Percorreste Portugal inteiro!');if(from)arrive(from,d)}
+ $('cont').classList.toggle('off',phase==='end'&&i<0);$('cont').textContent=!S.done&&!S.found.length&&!Object.values(W.stops).some(q=>q.done||q.found?.length)?'Começar':'Continuar';tell(d?`Estás ${d.at}`:'Percorreste Portugal inteiro!');if(from)arrive(from,d)}
 /* a district is finished: it fills with colour, then the next one starts to glow */
 async function arrive(from,next){const all=pics(from)>=SIX,v=MAP.districts[from],me=arrive.id=(arrive.id||0)+1,still=()=>me===arrive.id&&$('map').classList.contains('all');
  tell(all?dist(from).done:next?`Próxima paragem: ${next.name}`:'Percorreste Portugal inteiro!');await wait(calm?200:650);if(!still())return;
@@ -347,9 +346,13 @@ $('sea').onclick=e=>{const p=new DOMPoint(e.clientX,e.clientY).matrixTransform($
 $('sea').onkeydown=e=>{const d=e.target.dataset?.d;if(d&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(d)}};
 $('grid').onclick=e=>{const c=e.target.closest('button');if(!c)return;ping(n(5),0,.1);
  if(c.dataset.go){view();if(+c.dataset.go!==nowAt()||phase==='end')enter(+c.dataset.go);idle=Date.now();return}
- look=+c.dataset.i;const s=STOPS[look],q=place_(look);$('bp').src=s.picture;$('bp').alt=$('bt').textContent=s.title;$('bf').textContent=s.fact;$('again').textContent=playing(q)?'Continuar':'Jogar outra vez';view('one')};
+ look=+c.dataset.i;const s=STOPS[look],q=place_(look);$('bp').src=s.picture;$('bp').alt=$('bt').textContent=s.title;$('bf').textContent=s.fact;$('bf').style.minHeight='';wordsOf(s,q);$('again').textContent=playing(q)?'Continuar':'Jogar outra vez';view('one')};
+/* the words of a finished picture: a tap shows the meaning in place of the fact, a second tap brings the fact back */
+function wordsOf(s,q){const box=$('bw'),ws=[...new Set([...(q?.found||[]).map(f=>f[1]),...(q?.bonus||[])])].filter(w=>DICT[w]&&MEANINGS[DICT[w]]);box.replaceChildren();$('bh').classList.toggle('off',!ws.length);
+ for(const w of ws){const b=document.createElement('button');b.textContent=DICT[w];b.setAttribute('aria-pressed','false');b.onclick=()=>{const on=b.getAttribute('aria-pressed')!=='true',p=$('bf');p.style.minHeight=Math.max(p.offsetHeight,parseFloat(p.style.minHeight)||0)+'px';for(const c of box.children)c.setAttribute('aria-pressed',c===b&&on);
+  if(on){const t=document.createElement('b');t.textContent=DICT[w];p.replaceChildren(t,document.createElement('br'),MEANINGS[DICT[w]])}else p.textContent=s.fact;ping(n(5),0,.1)};box.append(b)}}
 $('bMap').onclick=()=>{wake();ping(n(4),0,.1);openMap()};
-$('cont').onclick=()=>{wake();ping(n(7),0,.12);view();idle=Date.now();if(phase==='end'){const i=ahead();if(i>=0)enter(i)}};
+$('cont').onclick=()=>{wake();ping(n(7),0,.12);view();idle=Date.now();if(phase==='end'){const i=ahead();if(i>=0)enter(i)}else{greet(500);first()}};
 $('back').onclick=()=>{ping(n(3),0,.08);if($('map').classList.contains('one'))openDistrict(shown);else openMap()};
 $('again').onclick=()=>{view();const q=place_(look);if(!playing(q))W.stops[STOPS[look].id]=NEW(1-q.set,true);if(look!==nowAt()||!playing(q))enter(look);idle=Date.now()};
 /* onwards: straight to the next level, or by way of the map when it is in another district */
@@ -374,25 +377,26 @@ $('bSound').onclick=()=>{wake();W.sound=!W.sound;save();mute();if(W.sound)setTim
 
 /* show one stop: new, or exactly as it was left */
 function enter(i){
- STOP=STOPS[i];W.cur=STOP.id;if(!W.here||i===ahead())W.here=goal()||W.here||null;for(const q of [STOP,STOPS[i+1]])if(q)new Image().src=q.picture;S={...NEW(),...W.stops[STOP.id]};W.stops[STOP.id]=S;S.set=S.set===1?1:0;S.hints=Math.max(0,S.hints|0);S.miss=S.miss||{};
+ STOP=STOPS[i];W.cur=STOP.id;if(!W.here||i===ahead())W.here=goal()||W.here||null;for(const q of [STOP,STOPS[i+1]])if(q)new Image().src=q.picture;S={...NEW(),...W.stops[STOP.id]};W.stops[STOP.id]=S;S.set=S.set===1?1:0;S.hints=Math.max(0,S.hints|0);delete S.miss;
  $('name').textContent=STOP.name;$('et').textContent=STOP.title;$('ef').textContent=STOP.fact;app.style.setProperty('--pic',`url("${STOP.picture}")`);
- stopDemo();sel=[];tap=false;build();clear();spots.forEach(x=>x.className='');const found=S.found,placed=S.placed;S.found=[];S.placed=[];
+ stopDemo();sel=[];tap=false;build();clear();const found=S.found,placed=S.placed;S.found=[];S.placed=[];
  for(const[k,w]of found){const p=pcs[k];if(p&&!p.word&&DICT[w]&&w.length===p.cells.length){p.word=w;S.found.push([k,w]);p.u.forEach((u,q)=>{u.classList.add('got');u.firstChild.textContent=w[q]})}}
  const full=S.found.length===pcs.length;phase=full?'pic':'words';
- if(full){pcs.forEach(p=>p.e.classList.add('img'));for(const k of placed)if(pcs[k]&&!pcs[k].placed){pcs[k].placed=true;pcs[k].e.classList.add('placed');S.placed.push(k)}if(S.placed.length===pcs.length)phase='end';
-  else pcs.forEach(p=>{if(!p.placed&&S.miss[p.i]>1)spotsOf(p).forEach(s=>s.classList.add('spot'))})}
+ if(full){pcs.forEach(p=>p.e.classList.add('img'));for(const k of placed)if(pcs[k]&&!pcs[k].placed){pcs[k].placed=true;pcs[k].e.classList.add('placed');S.placed.push(k)}if(S.placed.length===pcs.length)phase='end';}
  if(S.tip&&(!pcs[S.tip[0]]||pcs[S.tip[0]].word))S.tip=null;
  save();warm(0);app.dataset.phase=phase;seat();pcs.forEach(label);help();layout();idle=Date.now();const here=pcs;
- if(!S.found.length&&!S.bonus.length){say('Desliza o dedo pelas letras','',0);if(!W.seenW)setTimeout(()=>{if(!W.seenW&&here===pcs&&pid===null&&!sel.length&&phase==='words'&&!covered())demoWord(TIPS[0])},900)}
+ if(!S.found.length&&!S.bonus.length){say('Desliza o dedo pelas letras','',0);greet(900)}
  else say('','',0);
  if(phase==='pic')setTimeout(()=>here===pcs&&first(),700);
  /* a tail left full by an older version of the game */
  if(phase==='words'&&W.tail>=TAIL){W.tail=0;S.hints++;save();$('num').textContent=S.hints-1;queue(async()=>{await wait(700);await free();if(here!==pcs)return;await show(S.hints);tail(W.tail);help()})}
 }
+/* the hand shows her once how to join letters */
+function greet(ms){const here=pcs;if(!W.seenW&&phase==='words'&&!S.found.length&&!S.bonus.length)setTimeout(()=>{if(!W.seenW&&here===pcs&&pid===null&&!sel.length&&phase==='words'&&!covered())demoWord(TIPS[0])},ms)}
 function start(d){
  const w=d?.stops?d:load();
  W={...START(),...(w||{})};if(typeof W.cur==='number')W.cur=['bucaco','luso','coimbra'][W.cur];W.stops=W.stops||{};W.tail=Math.max(0,Math.min(TAIL,W.tail|0));let i=STOPS.findIndex(q=>q.id===W.cur);if(i<0||!open_(i))i=Math.max(0,ahead());
- tail(W.tail);mute();enter(i);
+ tail(W.tail);mute();enter(i);openMap();$('map').style.animation='none';                 // the game opens on the map
 }
 const ro=new ResizeObserver(()=>{layout();if($('map').classList.contains('all'))drawMap()});
 const hot=window.claude?.hot;hot?.snapshot?.(()=>W);

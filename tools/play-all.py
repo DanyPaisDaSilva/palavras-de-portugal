@@ -18,8 +18,8 @@ def play(f, stop, k, bad):
 def worker(first, last, q):
     with sync_playwright() as p:
         br = p.chromium.launch(executable_path=shutil.which('google-chrome') or None); f = Phone(br, 375, 667).go()
-        blank = {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'miss': {}, 'order': [], 'heat': 0, 'hints': 3, 'tip': None}
-        f.write({'cur': STOPS[first]['id'], 'here': STOPS[first]['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**{x['id']: {**blank, 'done': True} for x in STOPS[:first]}, STOPS[first]['id']: blank}}); f.p.reload(); f.wait(600)
+        blank = {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tip': None}
+        f.write({'cur': STOPS[first]['id'], 'here': STOPS[first]['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**{x['id']: {**blank, 'done': True} for x in STOPS[:first]}, STOPS[first]['id']: blank}}); f.reload(600)
         for i in range(first, last):
             stop = STOPS[i]; bad = []; why = ''
             try:
@@ -35,7 +35,7 @@ def worker(first, last, q):
                     if f.js("document.getElementById('map').classList.contains('open')"): f.p.click('#cont'); f.wait(500)
                     assert f.st()['cur'] == STOPS[i + 1]['id'], 'back to the next level'
             except Exception as e:
-                why = f'{type(e).__name__}: {str(e).splitlines()[0]}'; f.shot(f'{i:03}-problem'); n = min(i + 1, len(STOPS) - 1); w = f.st(); w.update(cur=STOPS[n]['id'], here=STOPS[n]['district']); w['stops'][stop['id']] = {**blank, 'done': True}; w['stops'][STOPS[n]['id']] = blank; f.write(w); f.p.reload(); f.wait(600)
+                why = f'{type(e).__name__}: {str(e).splitlines()[0]}'; f.shot(f'{i:03}-problem'); n = min(i + 1, len(STOPS) - 1); w = f.st(); w.update(cur=STOPS[n]['id'], here=STOPS[n]['district']); w['stops'][stop['id']] = {**blank, 'done': True}; w['stops'][STOPS[n]['id']] = blank; f.write(w); f.reload(600)
             q.put((i, why, bad, list(errors))); errors.clear()
         br.close()
 ONLY = [a for a in sys.argv[1:] if a in {s['district'] for s in STOPS}]
