@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8">
+<title>Palavras de Portugal</title>
+<meta name="claude:search" content="A calm word and jigsaw game in European Portuguese for phones. The player swipes letters on a painted plate to make words; each word becomes a puzzle piece with as many tiles as letters, and the pieces then build a picture of a place in Portugal. There are 120 places, six in each district, from Buçaco to the Azores. A painted rooster rewards bonus words with extra hints, and a map of Portugal fills up with the finished pictures. Sunny yellow, cobalt azulejo tiles, no timer. Similar to Wordscapes, Blockudoku and jigsaw puzzles.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#ffcf4d" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0e2a6b" media="(prefers-color-scheme: dark)">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Palavras">
+<link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head><body><main id="app">
+<h1 id="name"></h1>
+<button class="top" id="bMap"><svg viewBox="0 0 24 24" fill="none" stroke="#12357f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 6.500l6-2.500 6 2.500 6-2.500v13.500l-6 2.500-6-2.500-6 2.500z" fill="#dbe8ff"/><path d="M9 4v13.500M15 6.500V20"/><circle cx="12" cy="10.500" r="2" fill="#d0342c" stroke="none"/></svg>Mapa</button>
+<button class="top" id="bSound" aria-label="Som"><svg viewBox="0 0 24 24" fill="none" stroke="#12357f" stroke-width="2.200" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500h3.500L12 5.500v13l-4.500-4H4z" fill="#12357f"/><path class="on" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path class="off" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button>
+<div id="board" aria-hidden="true"></div>
+<div id="labels"></div><div id="pieces" style="inset:0;pointer-events:none"></div>
+<p id="msg" aria-live="polite"></p>
+<div id="plate"><svg viewBox="0 0 400 400" aria-hidden="true"><g id="rim"></g><polyline id="line"/></svg><div id="lets"></div>
+<button id="ok" aria-label="Aceitar a palavra"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13l5 5L20 6"/></svg></button></div>
+<div id="galo"></div>
+<div id="acts"><button class="act" id="mix"><svg viewBox="0 0 24 24" fill="none" stroke="#12357f" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.500c5 0 6 10 11 10H21M3 17h3.500c1.800 0 3-1.300 4-3M13.500 10c1-1.700 2.200-3 4-3H21M18.500 4L21.500 7l-3 3M18.500 14l3 3-3 3"/></svg>Baralhar</button>
+<button class="act" id="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-4 12.700V17h8v-2.300A7 7 0 0 0 12 2z" fill="#ffc22e" stroke="#12357f" stroke-width="1.800"/><path d="M9 20h6M10.500 22.500h3" stroke="#12357f" stroke-width="1.800" stroke-linecap="round"/></svg><span id="hl">Dica</span><span id="num">3</span></button></div>
+<section id="end"><h2 id="et"></h2><p id="ef"></p><button class="go" id="next">Continuar</button></section>
+<section id="map" aria-label="Mapa"><header><h2 id="mh">Portugal</h2><claude-share></claude-share><button class="top" id="back">Voltar</button></header>
+<div id="sea"><svg id="pt" viewBox="0 0 760 1040" role="group" aria-label="Mapa de Portugal"></svg></div><div id="grid"></div>
+<p id="tell" aria-live="polite"></p><button class="go" id="cont">Continuar</button><p id="ready"></p><p id="credit">Significados adaptados do Wikcionário (CC BY-SA)</p>
+<div id="big"><img id="bp" alt=""><h2 id="bt"></h2><p id="bf"></p><button class="go" id="again">Jogar outra vez</button></div></section>
+<section id="ask" class="ask" role="dialog" aria-modal="true" aria-labelledby="aq"><div><h2 id="aq">Queres recomeçar com letras novas?</h2><p>A imagem fica a mesma. As palavras já encontradas desaparecem.</p><button id="yes">Sim, recomeçar</button><button id="no">Não, continuar</button></div></section>
+<section id="copy" class="ask" role="dialog" aria-modal="true" aria-labelledby="cq"><div><h2 id="cq">Cópia do progresso</h2><p id="cp"></p><button id="keep">Guardar cópia</button><button id="load">Repor cópia</button><button id="leave">Fechar</button><input type="file" id="file" accept=".json,application/json" hidden></div></section>
+<div id="show" aria-live="polite"><div id="dim"></div></div>
+<div id="fx"></div>
+<svg id="hand" viewBox="0 0 64 72" aria-hidden="true"><path d="M20 6c5 0 7 3 7 7v18l3-1c4-1 6 1 7 3 4-1 7 0 8 3 5-1 8 2 8 7v10c0 10-7 17-17 17h-4c-7 0-11-3-15-9L6 45c-2-4 2-8 6-6l3 2V13c0-4 1-7 5-7z" fill="#fff" stroke="#12357f" stroke-width="3" stroke-linejoin="round"/></svg>
+</main>
+<script src="map.js"></script><script src="levels.js"></script><script src="meanings.js"></script><script src="game.js"></script>
+</body></html>

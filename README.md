@@ -1,0 +1,55 @@
+# Palavras de Portugal
+
+A calm word and jigsaw game in European Portuguese: 120 levels, six in each of Portugal's 18 districts, Madeira and the Açores. Plain HTML, CSS and JavaScript: no build step, no accounts, no outside services.
+
+## Put it online with GitHub Pages
+
+1. On github.com, create a new **public** repository, for example `palavras-de-portugal`. A free account needs a public one.
+2. Upload everything in this folder, so that `index.html` sits at the top level of the repository. GitHub takes at most 100 files at a time in the browser: first upload everything except `pictures`, then add the `pictures` folder in two goes (**Add file > Upload files**, inside a folder called `pictures`). GitHub Desktop does it all in one go.
+3. Open **Settings > Pages**. Under "Build and deployment", choose **Deploy from a branch**, then `main` and `/ (root)`, and save.
+4. After a minute or two the game is at `https://YOUR-NAME.github.io/palavras-de-portugal/`.
+
+Anyone with that address can open the game. The page asks search engines not to list it. Don't put private photos or names in the repository.
+
+## Put it on the iPhone
+
+1. Open the address in **Safari**.
+2. Tap Share, then **Adicionar ao ecrã principal**.
+3. Open the game from the new icon while still online, on Wi-Fi: the first time it downloads about 15 MB. Tap **Mapa** and wait until the bottom says **Pronto para jogar sem internet**.
+4. Turn on flight mode once and open it again, to be sure.
+
+Always play from the icon: progress made in Safari may not move over to it. Progress is kept only on that phone, and deleting the icon deletes it.
+
+**Save a copy of the progress:** open the map, hold the word **Portugal** for 3 seconds and choose **Guardar cópia**. **Repor cópia** brings it back, also on another phone.
+
+ If there is no sound, check the silent switch on the side of the phone.
+
+## Change something
+
+- **Correct a meaning:** add a line such as `macio: suave ao toque` to `content/corrections.txt`, then run `python3 tools/build.py`. Upload the changed files.
+- **Add a level:** run `python3 tools/new-level.py 2-4 riscado varanda`, with the level's place in its district and a few words that suit it. Paste the result into `content/levels.json` with a district, its place from 1 to 6, a name, a fact and a square picture. `content/journey.json` has the districts in the order of the journey. Then run `python3 tools/build.py`.
+- **Try it on a computer:** `python3 -m http.server` in this folder, then open `http://localhost:8000`.
+- **Run the tests** (they need Python with Playwright): `python3 tools/play-test.py` checks every button, saving, updates and offline play in about 10 minutes. `python3 tools/play-all.py` plays all 120 levels twice, once with each set of letters, in about an hour.
+
+`tools/build.py` needs only Python 3. It writes `levels.js`, `meanings.js` and `sw.js`, so don't change those by hand. It stops when a level is too hard, a word has no meaning, a line is too long or a picture is missing.
+
+Phones download an update in the background and use it the next time the game is opened. They only fetch the files that changed, and progress stays.
+
+## What is in the folder
+
+| File | What it does |
+| --- | --- |
+| `index.html`, `style.css`, `game.js` | The page, its look and the game |
+| `levels.js`, `meanings.js`, `sw.js` | Made by `tools/build.py` |
+| `map.js` | The map of Portugal, made by `tools/prepare-map.py` |
+| `content/` | What the build uses: levels, meanings, corrections and the two dictionaries. Phones never download it |
+| `pictures/`, `icons/`, `manifest.webmanifest` | Original drawings and the Home Screen icon |
+| `fonts/` | Baloo 2 |
+| `tools/` | The build, the level maker, the picture check and the two tests |
+
+## Credits and licences
+
+- **Meanings** (`meanings.js`, `content/meanings.tsv`, `content/verbs.tsv`, `content/wiktionary.json.gz`): adapted from [Wikcionário](https://pt.wiktionary.org), shortened and simplified, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Extracted by [kaikki.org](https://kaikki.org/ptwiktionary/) with wiktextract. A few rare words were checked in Cândido de Figueiredo's dictionary of 1913 ([Dicionário Aberto](https://dicionario-aberto.net)).
+- **Accepted words** (`content/dictionary.tsv`): from the European Portuguese spelling dictionary by José João de Almeida, Rui Vilela and Alberto Simões, Universidade do Minho (GPL 2.0, LGPL 2.1 or MPL 1.1). How common each word is comes from [wordfreq](https://github.com/rspeer/wordfreq) (data CC BY-SA 4.0).
+- **Map:** [Natural Earth](https://www.naturalearthdata.com), public domain.
+- **Font:** Baloo 2, SIL Open Font License (`fonts/LICENSE.txt`).

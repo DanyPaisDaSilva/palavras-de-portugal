@@ -1,0 +1,168 @@
+# Hand-made choices about words. The rest comes from the spelling dictionary.
+# + word        accept a word that the dictionary misses
+# - word        never accept this word (reason after #)
+# ! words       vulgar: never in the game, with all forms of a verb
+# = word        when several words share the same letters, show this one. Otherwise one with a line in meanings.tsv, or the most common
+# * words       everyday words in Portugal that the word list, which leans towards Brazil, counts as rare
+# word > verb   the word is a form of this verb
+* aveia veia balé banal grilo gole loiça loiro licor romã oiro
+! merda porra bosta cagar mijar foder puta puto putedo putaria caralho cona piça cabrão tesão broche punheta colhão pichota paneleiro
++ epá
++ peido
++ pirão
+= atém
+- ade    # not confirmed as a word
+- ado    # wrong form made by the dictionary
+- areo   # wrong form made by the dictionary
+- dra    # abbreviation
+- rida   # wrong form made by the dictionary
+relam > relar
+podei > podar
+apiedo > apiedar-se
+atém > ater-se
+pire > pirar-se
+piro > pirar-se
+# rare words without a good entry, left out
+- acolia
+- acoria
+- adentar
+- aluar
+- anal
+- apícola
+- apiedar
+- arábia
+- atendar
+- atermia
+- atonar
+- atranco
+- atroo
+- augir
+- bária
+- bárico
+- boceta
+- bouçar
+- cadilho
+- caldar
+- calhoar
+- caraíba
+- carena
+- careza
+- cárneo
+- ceata
+- cebo
+- cecal
+- ceita
+- cetona
+- coa
+- coitar
+- cole
+- contia
+- copito
+- corta
+- cretão
+- cubar
+- dada
+- deita
+- diana
+- dine
+- drive
+- empoar
+- eng
+- enol
+- erg
+- ermita
+- falo
+- fanar
+- filar
+- firmal
+- fontal
+- gafo
+- galar
+- gamar
+- garotal
+- gemar
+- gizar
+- gome
+- gremial
+- ígnea
+- ingre
+- intra
+- jeco
+- jordana
+- lacear
+- lanar
+- leigar
+- lentar
+- lotear
+- macha
+- maçuda
+- maneio
+- meato
+- médão
+- medial
+- micra
+- moinar
+- moleta
+- monada
+- mónade
+- monhé
+- natado
+- nega
+- negrão
+- nodal
+- nodo
+- noema
+- novice
+- octana
+- odorar
+- oirar
+- orgia
+- ovante
+- ovar
+- pág
+- palrão
+- pana
+- panar
+- pandear
+- panelo
+- patão
+- pernão
+- peva
+- pica
+- pila
+- pilo
+- pintão
+- piro
+- pito
+- poceira
+- podal
+- rabão
+- ramado
+- ramudo
+- rançar
+- ratice
+- ratona
+- remocar
+- renina
+- rodeta
+- romão
+- rotar
+- roteia
+- tau
+- telhão
+- tépala
+- termia
+- termião
+- tinga
+- togar
+- tolde
+- tonar
+- trepa
+- veda
+- vii
+- vitae
+- amoirar
+- anemiar
+- coerir
+- terçar
+- tremar

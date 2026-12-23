@@ -1,0 +1,3 @@
+# the family's corrections. They always win over everything else, also after new dictionaries.
+# One per line, for example:
+# macio: suave ao toque

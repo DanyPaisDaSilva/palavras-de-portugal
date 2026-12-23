@@ -1,0 +1,22 @@
+[
+ {"id": "aveiro", "name": "Aveiro", "at": "em Aveiro", "done": "Completaste o distrito de Aveiro!"},
+ {"id": "coimbra", "name": "Coimbra", "at": "em Coimbra", "done": "Completaste o distrito de Coimbra!"},
+ {"id": "leiria", "name": "Leiria", "at": "em Leiria", "done": "Completaste o distrito de Leiria!"},
+ {"id": "lisboa", "name": "Lisboa", "at": "em Lisboa", "done": "Completaste o distrito de Lisboa!"},
+ {"id": "santarem", "name": "Santarém", "at": "em Santarém", "done": "Completaste o distrito de Santarém!"},
+ {"id": "castelo-branco", "name": "Castelo Branco", "at": "em Castelo Branco", "done": "Completaste o distrito de Castelo Branco!"},
+ {"id": "portalegre", "name": "Portalegre", "at": "em Portalegre", "done": "Completaste o distrito de Portalegre!"},
+ {"id": "evora", "name": "Évora", "at": "em Évora", "done": "Completaste o distrito de Évora!"},
+ {"id": "setubal", "name": "Setúbal", "at": "em Setúbal", "done": "Completaste o distrito de Setúbal!"},
+ {"id": "beja", "name": "Beja", "at": "em Beja", "done": "Completaste o distrito de Beja!"},
+ {"id": "faro", "name": "Faro", "at": "em Faro", "done": "Completaste o distrito de Faro!"},
+ {"id": "madeira", "name": "Madeira", "at": "na Madeira", "done": "Completaste a Madeira!"},
+ {"id": "acores", "name": "Açores", "at": "nos Açores", "done": "Completaste os Açores!"},
+ {"id": "viana", "name": "Viana do Castelo", "at": "em Viana do Castelo", "done": "Completaste o distrito de Viana do Castelo!"},
+ {"id": "braga", "name": "Braga", "at": "em Braga", "done": "Completaste o distrito de Braga!"},
+ {"id": "porto", "name": "Porto", "at": "no Porto", "done": "Completaste o distrito do Porto!"},
+ {"id": "vila-real", "name": "Vila Real", "at": "em Vila Real", "done": "Completaste o distrito de Vila Real!"},
+ {"id": "braganca", "name": "Bragança", "at": "em Bragança", "done": "Completaste o distrito de Bragança!"},
+ {"id": "guarda", "name": "Guarda", "at": "na Guarda", "done": "Completaste o distrito da Guarda!"},
+ {"id": "viseu", "name": "Viseu", "at": "em Viseu", "done": "Completaste o distrito de Viseu!"}
+]
