@@ -7,7 +7,7 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const anim=(e,k,o)=>{if(calm)return Promise.resolve();return e.animate(k,o).finished.catch(()=>{})};
 /* W: the whole journey, kept on this phone. S: the puzzle on screen, one entry of W.stops */
-const NEW=(set=0,done=false)=>({set,done,found:[],placed:[],bonus:[],order:[],heat:0,hints:HINTS,tip:null});
+const NEW=(set=0,done=false)=>({set,done,found:[],placed:[],bonus:[],order:[],heat:0,hints:HINTS,tips:[]});
 const START=()=>({cur:STOPS[0].id,stops:{},tail:0,sound:true,seenW:false,seenP:false});
 let W=START(),S=NEW(),STOP=STOPS[0],G={},phase='words',LETTERS='',DICT={},PLURAL={},TIPS=[],pcs=[],drag=null;
 /* Saving: two copies take turns, so a damaged one never costs more than the last move. Each copy has the
@@ -19,7 +19,7 @@ const save=()=>{try{const t=JSON.stringify(W);turn++;localStorage.setItem(KEY+'-
 const copy=i=>{try{const c=JSON.parse(localStorage.getItem(KEY+'-'+i));if(c&&sum(c.data)===c.sum){const d=JSON.parse(c.data);if(d?.stops)return{n:c.n,d}}}catch{}return null};
 /* older formats: 1 kept one copy, with the level as a number */
 const older=()=>{try{const d=JSON.parse(localStorage.getItem(KEY));if(d?.stops)return d}catch{}
- try{const o=JSON.parse(localStorage.getItem('palavras-portugal-2'));if(o?.found)return{tail:o.tail,sound:o.sound,seenW:o.seenW,seenP:o.seenP,stops:{bucaco:{...NEW(o.set,o.done),found:o.found,placed:o.placed,bonus:o.bonus,order:o.order,heat:o.heat,hints:o.hints,tip:o.tip}}}}catch{}
+ try{const o=JSON.parse(localStorage.getItem('palavras-portugal-2'));if(o?.found)return{tail:o.tail,sound:o.sound,seenW:o.seenW,seenP:o.seenP,stops:{bucaco:{...NEW(o.set,o.done),found:o.found,placed:o.placed,bonus:o.bonus,order:o.order,heat:o.heat,hints:o.hints,tip:o.tip,tips:[]}}}}catch{}
  return null};
 const load=()=>{const c=[copy(0),copy(1)].filter(Boolean).sort((a,b)=>b.n-a.n)[0];if(c)turn=c.n;return c?c.d:older()};
 /* a word's letters as places on the plate; a letter that is there twice is used once each */
@@ -58,12 +58,15 @@ $('rim').innerHTML='<circle cx="200" cy="208" r="197" fill="#0a1c4d" opacity=".2
  Array.from({length:8},(_,i)=>`<g transform="rotate(${i*45} 200 200)"><path d="M200 158q13 20 0 36q-13-16 0-36z" fill="${i%2?'#8fb6ef':'#1f4fbf'}"/></g>`).join('')+'<circle cx="200" cy="200" r="8" fill="#e8a200"/>';
 let SLOT=[],lets=[];
 const pos=i=>SLOT[S.order[i]];
+/* the letters never read as a word of 5 letters or more around the plate, in either direction: that would give the hardest words away */
+const tells=o=>{const c=[];o.forEach((s,i)=>c[s]=LETTERS[i]);const a=c.join(''),b=[...c].reverse().join('');return Object.keys(DICT).some(w=>w.length>4&&((a+a).includes(w)||(b+b).includes(w)))};
+const shuffled=o=>{const old=o.join();let q,k=0;do{q=[...o];for(let i=q.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[q[i],q[j]]=[q[j],q[i]]}}while(q.join()===old||k++<500&&tells(q));return q};
 const seat=()=>lets.forEach((l,i)=>{l.style.left=pos(i)[0]/4+'%';l.style.top=pos(i)[1]/4+'%'});
 function build(){
  const R=STOP.sets[S.set],k=R.letters.length;LETTERS=R.letters;DICT=Object.fromEntries(R.words.split(' ').map(w=>[plain(w),w]));TIPS=R.hints.split(' ');
  PLURAL=Object.fromEntries((R.plurals||'').split(' ').filter(Boolean).map(p=>p.split('=').map(plain)));
  SLOT=Array.from({length:k},(_,i)=>{const a=(i/k-.25)*2*Math.PI,q=k>6?109:105;return[200+q*Math.cos(a),200+q*Math.sin(a)]});
- if([...S.order].sort().join()!==[...LETTERS].map((_,i)=>i).join())S.order=[...LETTERS].map((_,i)=>i);
+ if([...S.order].sort().join()!==[...LETTERS].map((_,i)=>i).join()||tells(S.order))S.order=shuffled([...LETTERS].map((_,i)=>i));
  $('lets').innerHTML=[...LETTERS].map(c=>`<button class="let">${c}</button>`).join('');lets=[...$('lets').children];$('plate').style.setProperty('--ls',k>6?'20%':'21%');
  $('pieces').innerHTML=$('labels').innerHTML='';
  const by={};R.grid.split(' ').forEach((row,y)=>[...row].forEach((k,x)=>(by[k]??=[]).push([y,x])));
@@ -106,8 +109,13 @@ let mt;const say=(t,cls='',ms=2600,then=()=>say('','',0))=>{clearTimeout(mt);$('
 /* the meaning of a word stays until something else is said */
 const mean=w=>{const d=DICT[w],m=MEANINGS[d];if(!m){say('','',0);return}say('','mean',0);const a=document.createElement('b'),b=document.createElement('span');a.textContent=d;b.textContent=m;$('msg').append(a,b)};
 const warm=d=>{S.heat=Math.max(0,Math.min(HOT.length-1,S.heat+d));app.style.setProperty('--hot',HOT[S.heat])};
-const label=p=>{const tip=!p.word&&S.tip?.[0]===p.i?S.tip:null;p.l.className=p.word?'word':tip?'':'todo';p.l.textContent=p.word?DICT[p.word]:tip?[...tip[1]].map((c,i)=>i<tip[2]?c:'_').join('\u2009'):p.cells.length+' letras'};
-const help=()=>{const none=S.hints<1;$('hint').classList.toggle('none',none);$('hl').textContent=none?'Recomeçar':'Dica';$('num').textContent=S.hints};
+/* a hint is the first two letters of a word, never more; S.tips holds [piece, word] */
+const SHOWN=2,tipOf=p=>S.tips.find(t=>t[0]===p.i);
+const label=p=>{const tip=!p.word&&tipOf(p);p.l.className=p.word?'word':tip?'':'todo';p.l.textContent=p.word?DICT[p.word]:tip?[...tip[1]].map((c,i)=>i<SHOWN?c:'_').join('\u2009'):p.cells.length+' letras'};
+const nextTip=()=>{const used=[...pcs.map(q=>q.word).filter(Boolean),...S.tips.map(t=>plain(t[1]))];for(const p of pcs)if(!p.word&&!tipOf(p)){const w=TIPS.find(w=>w.length===p.cells.length&&!used.includes(plain(w)));if(w)return[p.i,w]}return null};
+/* no hints left, or every missing word has had its hint: the button offers new letters */
+const spent=()=>S.hints<1||!nextTip();
+const help=()=>{const none=!allFound()&&spent();$('hint').classList.toggle('none',none);$('hl').textContent=none?'Recomeçar':'Dica';$('num').textContent=S.hints};
 
 /* the moving hand */
 let demo=0;const stopDemo=()=>{demo++;$('hand').style.display='none';lets.forEach(l=>l.classList.remove('tip'));document.querySelectorAll('.ghost').forEach(g=>g.remove())};
@@ -231,11 +239,10 @@ function submit(){
  if(w.length<3){say('','',0);return}
  if(!DICT[w]){warm(-1);save();ping(196,0,.09,.25);say(w,'cur',700);anim($('msg'),[{transform:'none'},{transform:'translateX(-9px)'},{transform:'translateX(9px)'},{transform:'translateX(-5px)'},{transform:'none'}],{duration:320});return}
  const had=pcs.find(p=>p.word===w);if(had||S.bonus.includes(w)){say('Já encontraste essa','',1400,()=>mean(w));ping(n(4),0,.08);if(had)anim(had.e,[{scale:1},{scale:1.12},{scale:1}],{duration:350});return}
- warm(1);W.seenW=true;const fit=pcs.filter(p=>!p.word&&p.cells.length===w.length),tipped=q=>S.tip?.[0]===q.i;
- const p=fit.find(q=>tipped(q)&&plain(S.tip[1])===w)||fit.find(q=>!tipped(q))||fit[0];
+ warm(1);W.seenW=true;const fit=pcs.filter(p=>!p.word&&p.cells.length===w.length),tipped=q=>tipOf(q);
+ const p=fit.find(q=>tipped(q)&&plain(tipOf(q)[1])===w)||fit.find(q=>!tipped(q))||fit[0];
  if(!p){ping(n(S.heat+3));ping(n(S.heat+5),.09);bonus(w,ids);return}
- if(S.tip&&(S.tip[0]===p.i||plain(S.tip[1])===w)){const o=pcs[S.tip[0]];S.tip=null;label(o)}
- p.word=w;S.found.push([p.i,w]);save();const base=S.heat,t0=Date.now();busy++;
+ S.tips=S.tips.filter(t=>t[0]!==p.i);p.word=w;S.found.push([p.i,w]);save();help();const base=S.heat,t0=Date.now();busy++;
  say(allFound()?'Encontraste todas as palavras!':['Boa!','Muito bem!','Que bonito!','Excelente!','Maravilha!'][S.found.length%5],'',allFound()?1600:1200,()=>mean(w));
  const a=app.getBoundingClientRect(),round=pcs;
  Promise.all(p.u.map(async(u,k)=>{const land=()=>{u.classList.add('got');u.firstChild.textContent=w[k];ping(n(base+k),0,.13)};
@@ -252,7 +259,7 @@ let goOn=null;const linger=ms=>new Promise(r=>{const end=()=>{goOn=null;r()};goO
 function peek(e){if(pid!==null||covered()||e.target.closest('button,#plate'))return;const a=app.getBoundingClientRect(),x=e.clientX-a.left,y=e.clientY-a.top;
  const p=pcs.find(q=>q.word&&Math.abs(x-G.sx(q))<1.5*G.t+6&&y>G.sy(q)-4&&y<G.sy(q)+3*G.t+28);if(!p)return;stopDemo();clear();mean(p.word);ping(n(5),0,.1);idle=Date.now();anim(p.e,[{scale:1},{scale:1.08},{scale:1}],{duration:260})}
 $('mix').onclick=()=>{wake();if(pid!==null||phase!=='words')return;stopDemo();if(sel.length){clear();say('','',0)}idle=Date.now();
- const old=S.order.join();do{for(let i=S.order.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[S.order[i],S.order[j]]=[S.order[j],S.order[i]]}}while(S.order.join()===old);
+ S.order=shuffled(S.order);
  save();seat();for(let i=0;i<S.order.length;i++)ping(n(2+(i*3)%7),i*.05,.07,.15)};
 
 /* phase 2: jigsaw */
@@ -286,17 +293,14 @@ function finish(){phase='end';app.dataset.phase=phase;
 
 /* hints and starting again */
 $('hint').onclick=()=>{wake();idle=Date.now();$('hint').classList.remove('nudge');if(phase!=='words'||pid!==null||allFound())return;stopDemo();
- if(S.hints<1){$('ask').classList.add('open');$('no').focus({preventScroll:true});return}
- const used=pcs.map(q=>q.word);let t=S.tip;if(t&&(pcs[t[0]].word||used.includes(plain(t[1])))){S.tip=t=null}
- if(t&&t[2]>=t[1].length){clear();demoWord(t[1],2);return}
- if(!t){const p=pcs.find(q=>!q.word);if(!p)return;const w=TIPS.find(w=>w.length===p.cells.length&&!used.includes(plain(w)));if(!w)return;t=[p.i,w,Math.ceil(w.length/2)]}else t[2]=t[1].length;
- clear();say('','',0);S.tip=t;S.hints--;
- save();help();label(pcs[t[0]]);ping(n(6),0,.1);
- if(t[2]===t[1].length)demoWord(t[1],2);else idsOf(t[1]).slice(0,t[2]).forEach((q,i)=>setTimeout(()=>{const l=lets[q];if(!l)return;l.classList.add('tip');ping(n(4+i),0,.08);setTimeout(()=>l.classList.remove('tip'),1500)},i*400))};
+ if(spent()){$('ask').classList.add('open');$('no').focus({preventScroll:true});return}
+ const tip=nextTip();clear();say('','',0);S.tips.push(tip);S.hints--;
+ save();help();label(pcs[tip[0]]);ping(n(6),0,.1);
+ idsOf(tip[1]).slice(0,SHOWN).forEach((q,i)=>setTimeout(()=>{const l=lets[q];if(!l)return;l.classList.add('tip');ping(n(4+i),0,.08);setTimeout(()=>l.classList.remove('tip'),1500)},i*400))};
 $('no').onclick=()=>$('ask').classList.remove('open');
 $('yes').onclick=()=>{$('ask').classList.remove('open');fresh()};
 function fresh(){wake();W.stops[STOP.id]=NEW(1-S.set,S.done);enter(nowAt())}
-setInterval(()=>{if(phase==='words'&&!covered()&&Date.now()-idle>35000&&pid===null&&S.hints){$('hint').classList.remove('nudge');void $('hint').offsetWidth;$('hint').classList.add('nudge');idle=Date.now()}},4000);
+setInterval(()=>{if(phase==='words'&&!covered()&&Date.now()-idle>35000&&pid===null&&!allFound()&&!spent()){$('hint').classList.remove('nudge');void $('hint').offsetWidth;$('hint').classList.add('nudge');idle=Date.now()}},4000);
 
 /* the map: Portugal, then a district with its six levels, then one picture */
 const BLANK='<svg viewBox="0 0 96 96" aria-hidden="true"><rect width="96" height="96" fill="#eef4ff"/>'+[0,1,2,3].flatMap(y=>[0,1,2,3].map(x=>`<g transform="translate(${x*24} ${y*24})"><path d="M0 0H8A8 8 0 0 1 0 8ZM24 0V8A8 8 0 0 1 16 0ZM24 24H16A8 8 0 0 1 24 16ZM0 24V16A8 8 0 0 1 8 24ZM12 6Q15 12 12 18Q9 12 12 6ZM6 12Q12 9 18 12Q12 15 6 12Z" fill="#9dbdf2"/><path d="M0 0H24V24H0Z" fill="none" stroke="#c9dbf8"/></g>`)).join('')+'</svg>';
@@ -383,7 +387,7 @@ function enter(i){
  for(const[k,w]of found){const p=pcs[k];if(p&&!p.word&&DICT[w]&&w.length===p.cells.length){p.word=w;S.found.push([k,w]);p.u.forEach((u,q)=>{u.classList.add('got');u.firstChild.textContent=w[q]})}}
  const full=S.found.length===pcs.length;phase=full?'pic':'words';
  if(full){pcs.forEach(p=>p.e.classList.add('img'));for(const k of placed)if(pcs[k]&&!pcs[k].placed){pcs[k].placed=true;pcs[k].e.classList.add('placed');S.placed.push(k)}if(S.placed.length===pcs.length)phase='end';}
- if(S.tip&&(!pcs[S.tip[0]]||pcs[S.tip[0]].word))S.tip=null;
+ if(S.tip)S.tips=[S.tip.slice(0,2)];delete S.tip;S.tips=S.tips.filter(t=>pcs[t[0]]&&!pcs[t[0]].word&&t[1].length===pcs[t[0]].cells.length);
  save();warm(0);app.dataset.phase=phase;seat();pcs.forEach(label);help();layout();idle=Date.now();const here=pcs;
  if(!S.found.length&&!S.bonus.length){say('Desliza o dedo pelas letras','',0);greet(900)}
  else say('','',0);

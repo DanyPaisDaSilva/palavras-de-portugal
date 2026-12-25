@@ -18,7 +18,7 @@ def play(f, stop, k, bad):
 def worker(first, last, q):
     with sync_playwright() as p:
         br = p.chromium.launch(executable_path=shutil.which('google-chrome') or None); f = Phone(br, 375, 667).go()
-        blank = {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tip': None}
+        blank = {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}
         f.write({'cur': STOPS[first]['id'], 'here': STOPS[first]['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**{x['id']: {**blank, 'done': True} for x in STOPS[:first]}, STOPS[first]['id']: blank}}); f.reload(600)
         for i in range(first, last):
             stop = STOPS[i]; bad = []; why = ''

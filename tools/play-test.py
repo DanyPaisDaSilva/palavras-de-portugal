@@ -74,13 +74,29 @@ with sync_playwright() as p:
     for _ in range(25):
         f.p.click('#mix'); n = f.cur()['order']; same += n == o; o = n
     f.wait(600); f.shot('shuffled'); ok('5. Baralhar changes the order every time and keeps found words', same == 0 and len(f.cur()['found']) == 1, '25 shuffles')
+    # 5b: read the plate as she sees it, for every set of letters: new, shuffled, and saved by an older version that began with the longest word
+    g = Phone(br).go(); told = []; seen = 0
+    READ = "()=>[...document.querySelectorAll('.let')].map(l=>[(Math.atan2(parseFloat(l.style.top)-50,parseFloat(l.style.left)-50)+7)%(2*Math.PI),l.textContent]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]).join('')"
+    for q in STOPS:
+        for k in (0, 1):
+            long5 = [w for w in map(plain, q['sets'][k]['words'].split()) if len(w) > 4]; n = len(q['sets'][k]['letters'])
+            for how, order in (('new', []), ('old save', list(range(n)))):
+                g.write({'cur': q['id'], 'here': q['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(q), q['id']: {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': order, 'heat': 0, 'hints': 3, 'tips': []}}}); g.reload(60)
+                for z in range(4 if how == 'new' else 1):
+                    if z: g.js("document.getElementById('mix').onclick()")
+                    a = g.js(READ); seen += 1
+                    if sorted(a) != sorted(q['sets'][k]['letters']) or any(w in x + x for w in long5 for x in (a, a[::-1])): told.append((q['id'], how, a))
+    ok('5b. The letters never spell a word of 5 letters or more around the plate, in any of the 240 sets', told == [], f'{seen} plates read, {len(told)} give a word away {told[:4]}'); g.c.close()
     # 6
-    f.put(tip=None); lab = []; tips = []
+    f.put(tips=[]); lab = []; got = lambda: f.js("[...document.querySelectorAll('#labels span:not(.word)')].map(e=>e.textContent).filter(x=>!x.includes('letras')).map(x=>x.split('\u2009'))"); shown = []
     for k in range(3):
-        lab.append(f.label()); f.p.click('#hint'); f.wait(700); t = f.cur()['tip']; tips.append((t[1], t[2]))
-        if k == 1: f.wait(300); f.swipe(t[1])
+        lab.append(f.label()); f.p.click('#hint'); f.wait(700); shown.append(got()); f.shot('hint-1') if k == 0 else None
     f.wait(500); lab.append(f.label()); f.shot('no-hints'); b = f.st(); f.p.click('#hint'); f.wait(200); f.shot('question'); f.p.click('#no'); f.wait(200); same = f.st() == b; f.p.click('#hint'); f.p.click('#yes'); f.wait(600); c = f.cur()
-    ok('6. With no hints left: Recomeçar, Não changes nothing, Sim brings new letters and 3 hints', lab == [['Dica', '3'], ['Dica', '2'], ['Dica', '1'], ['Recomeçar']] and same and c['set'] == 1 and c['hints'] == 3 and not c['found'] and f.st()['cur'] == 'bucaco' and tips[0][1] * 2 == len(tips[0][0]) and tips[1] == (tips[0][0], len(tips[0][0])), f'{lab}, hints shown {tips}')
+    ok('6. With no hints left: Recomeçar, Não changes nothing, Sim brings new letters and 3 hints', lab == [['Dica', '3'], ['Dica', '2'], ['Dica', '1'], ['Recomeçar']] and same and c['set'] == 1 and c['hints'] == 3 and not c['found'] and f.st()['cur'] == 'bucaco' and [len(x) for x in shown] == [1, 2, 3] and all(sum(c != '_' for c in w) == 2 and w[0] != '_' and w[1] != '_' for x in shown for w in x), f'{lab}, hints shown {shown[-1]}')
+    # 6b: more hints than missing words: each word gets one hint of two letters, then the button offers new letters; the word can still be found
+    q = list(f.words()); f.put(found=[[j, plain(w)] for j, w in enumerate(q[:-2])], hints=5, tips=[]); one = f.label(); f.p.click('#hint'); f.wait(300); two = f.label(); f.p.click('#hint'); f.wait(300); three = f.label(), got(), f.cur()['hints']; f.p.click('#hint'); f.wait(300); asks = f.js("document.getElementById('ask').classList.contains('open')"); f.p.click('#no'); f.wait(200); f.swipe(q[-2]); last = f.js("[...document.querySelectorAll('#labels .word')].length"), f.label()
+    f.put(tips=[], tip=[len(q) - 1, q[-1], len(q[-1])]); kept = got()
+    ok('6b. One hint for each missing word, never more than 2 letters, also in a game saved before this rule', one == ['Dica', '5'] and two == ['Dica', '4'] and three[0] == ['Recomeçar'] and len(three[1]) == 2 and three[2] == 3 and asks and last == (len(q) - 1, ['Recomeçar']) and len(kept) == 1 and sum(c != '_' for c in kept[0]) == 2, f'{one} {two} {three} asks {asks}, then {last}, old save {kept}'); f.put(found=[], hints=3, tips=[])
     # 7
     f.find_all(); q = f.cells()[1]; want = sorted(y * 6 + x for y, x in q); off = 140 if min(x for _, x in q) < 3 else -140
     hidden = f.js("['','::before','::after'].every(q=>[document.getElementById('board'),...document.querySelectorAll('#board i')].every(e=>getComputedStyle(e,q||null).backgroundImage==='none'))"); f.shot('empty-frame')
@@ -112,7 +128,7 @@ with sync_playwright() as p:
     ok('M3. Tapping a filled piece or its word shows the meaning again; an empty piece does nothing', all(t), str(t)); f.c.close()
     times = []
     for tapped in (False, True):
-        f = Phone(br).go(); need = list(f.words()); f.put(found=[[j, plain(q)] for j, q in enumerate(need[:-1])], tip=None); f.swipe(need[-1], 0); f.p.wait_for_function("document.getElementById('msg').className==='mean'"); a = f.js('performance.now()'); right = f.meaning() == good(need[-1]) and f.phase() == 'words'; f.shot('meaning-last')
+        f = Phone(br).go(); need = list(f.words()); f.put(found=[[j, plain(q)] for j, q in enumerate(need[:-1])], tips=[]); f.swipe(need[-1], 0); f.p.wait_for_function("document.getElementById('msg').className==='mean'"); a = f.js('performance.now()'); right = f.meaning() == good(need[-1]) and f.phase() == 'words'; f.shot('meaning-last')
         if tapped: f.wait(300); f.p.touchscreen.tap(195, 330)
         f.p.wait_for_function("document.getElementById('app').dataset.phase==='pic'"); times.append((right, round(f.js('performance.now()') - a))); f.c.close()
     ok('M4. The last meaning stays about 3 seconds before the picture, and a tap moves on', times[0][0] and times[1][0] and 2700 < times[0][1] < 3700 and times[1][1] < 900, str(times))
@@ -122,7 +138,7 @@ with sync_playwright() as p:
     f = Phone(br).go(); f.swipe('obra'); f.put({'tail': 9}, hints=3); f.wait(600); came = f.showing(); f.wait(5000); old = came, f.cur()['hints'], f.st()['tail'], f.label(), [x[1] for x in f.cur()['found']]
     ok('M6. Progress from the older version stays, and a full tail gives its hint', old == (True, 4, 0, ['Dica', '4'], ['OBRA']), str(old)); f.c.close()
     # the save: the old format, a damaged copy, both damaged, and levels that move
-    f = Phone(br).go(); f.js("localStorage.clear()"); old = {'cur': 1, 'tail': 4, 'sound': False, 'seenW': True, 'seenP': True, 'stops': {'bucaco': {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tip': None}, 'luso': {'set': 0, 'done': False, 'found': [[0, 'LIMA']], 'placed': [], 'bonus': ['MIA'], 'miss': {}, 'order': [], 'heat': 2, 'hints': 2, 'tip': None}}}
+    f = Phone(br).go(); f.js("localStorage.clear()"); old = {'cur': 1, 'tail': 4, 'sound': False, 'seenW': True, 'seenP': True, 'stops': {'bucaco': {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}, 'luso': {'set': 0, 'done': False, 'found': [[0, 'LIMA']], 'placed': [], 'bonus': ['MIA'], 'miss': {}, 'order': [], 'heat': 2, 'hints': 2, 'tips': []}}}
     f.js("([k,v])=>localStorage.setItem(k,v)", [KEY, json.dumps(old)]); f.reload(600); w = f.st(); from1 = w['cur'] == 'luso' and w['tail'] == 4 and w['sound'] is False and w['stops']['bucaco']['done'] and w['stops']['luso']['found'] == [[0, 'LIMA']] and w['stops']['luso']['hints'] == 2 and 'lima' in f.js("document.getElementById('labels').innerText")
     f.swipe('real'); f.swipe('mina', 1300); f.js("k=>{const n=i=>JSON.parse(localStorage.getItem(k+'-'+i)).n,i=n(0)>n(1)?0:1;localStorage.setItem(k+'-'+i,localStorage.getItem(k+'-'+i).slice(0,-40))}", KEY); f.reload(600); w = [x[1] for x in f.cur()['found']]; one = 'LIMA' in w and 'REAL' in w and f.st()['stops']['bucaco']['done']
     f.js("k=>{for(const i of [0,1]){const c=JSON.parse(localStorage.getItem(k+'-'+i));c.data=c.data.replace('LIMA','LIMO');localStorage.setItem(k+'-'+i,JSON.stringify(c))}}", KEY); f.reload(600); both = f.phase() == 'words' and f.js("document.getElementById('name').textContent") != ''
@@ -173,19 +189,19 @@ with sync_playwright() as p:
         for i, stop in enumerate(STOPS):
             if stop['id'] not in SOME:
                 if w == 375:                                                     # every fact has to fit on the smallest screen
-                    f.write({'cur': stop['id'], 'here': stop['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tip': None}}}); need = list(f.words())
+                    f.write({'cur': stop['id'], 'here': stop['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(stop), stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}}}); need = list(f.words())
                     f.put(found=[[j, plain(q)] for j, q in enumerate(need)], placed=list(range(len(need))), done=True); f.wait(700); bad += [(w, h, stop['id'], 'arrival', x) for x in f.js(FIT)]
                 continue
             for k in (0, 1):
-                s = {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': ['X'], 'order': [], 'heat': 3, 'hints': 2, 'tip': None}
+                s = {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': ['X'], 'order': [], 'heat': 3, 'hints': 2, 'tips': []}
                 f.put({'cur': stop['id'], 'stops': {**{q['id']: {**s, 'bonus': [], 'done': True} for q in STOPS[:i]}, stop['id']: s}, 'seenW': True, 'seenP': True}); f.wait(100); need = list(f.words())
-                last = max(need, key=len); f.put(tip=[len(need) - 1, last, 4]); bad += [(w, h, stop['id'], k, 'words', x) for x in f.js(FIT)]
+                last = max(need, key=len); f.put(tips=[[len(need) - 1, last]]); bad += [(w, h, stop['id'], k, 'words', x) for x in f.js(FIT)]
                 if w == 375: f.shot(f'fit-{stop["id"]}-{k}')
-                f.put(found=[[j, plain(q)] for j, q in enumerate(need[:-1])], hints=0, tip=None); bad += [(w, h, stop['id'], k, 'found', x) for x in f.js(FIT)]
+                f.put(found=[[j, plain(q)] for j, q in enumerate(need[:-1])], hints=0, tips=[]); bad += [(w, h, stop['id'], k, 'found', x) for x in f.js(FIT)]
                 if w == 375: f.shot(f'fit-{stop["id"]}-{k}-found')
                 f.put(found=[[j, plain(q)] for j, q in enumerate(need)]); f.wait(900); bad += [(w, h, stop['id'], k, 'picture', x) for x in f.js(FIT)]
                 f.put(placed=list(range(len(need))), done=True); f.wait(900); bad += [(w, h, stop['id'], k, 'arrival', x) for x in f.js(FIT)]
-        d0 = {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tip': None}; f.write({'cur': STOPS[F]['id'], 'here': STOPS[F]['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {q['id']: d0 for q in FIRST}}); f.reload(500)
+        d0 = {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}; f.write({'cur': STOPS[F]['id'], 'here': STOPS[F]['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {q['id']: d0 for q in FIRST}}); f.reload(500)
         album(f); bad += [(w, h, 'album', x) for x in f.js(FIT)]; f.shot(f'album-{w}'); tap(f, 'aveiro'); bad += [(w, h, 'district', x) for x in f.js(FIT)]; bad += [(w, h, 'picture not square', x) for x in f.js("[...document.querySelectorAll('#grid img,#grid svg')].map(i=>{const r=i.getBoundingClientRect();return Math.round(r.width/r.height*100)}).filter(x=>x<97||x>103)")]; f.shot(f'district-{w}'); f.p.click('[data-i="1"]'); f.wait(400); bad += [(w, h, 'large', x) for x in f.js(FIT)]; f.shot(f'large-{w}'); f.c.close()
         f = Phone(br, w, h).go(); f.put(hints=0); f.p.click('#hint'); f.wait(200); bad += [(w, h, 'question', x) for x in f.js(FIT)]; f.c.close()
     ok('13. Everything fits, nothing scrolls or overlaps, buttons at least 44 x 44, 4 screen sizes', not bad, f'{len(bad)} problems {bad[:12]}')
@@ -199,7 +215,7 @@ with sync_playwright() as p:
     ok('H2. Tapping a found word shows its meaning again', seen == [[w, MEAN[w]] for w in ws[:2]], str(seen))
     odd = []
     for stop in STOPS:
-        f.write({'cur': stop['id'], 'here': stop['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tip': None}}}); need = list(f.words())
+        f.write({'cur': stop['id'], 'here': stop['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(stop), stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}}}); need = list(f.words())
         f.put(found=[[j, plain(q)] for j, q in enumerate(need)], placed=list(range(len(need))), done=True); f.p.click('#bMap'); f.wait(150); tap(f, stop['district']); f.p.click(f'[data-i="{STOPS.index(stop)}"]'); f.wait(150)
         chips = f.js("[...document.querySelectorAll('#bw button')].map(b=>b.textContent)"); f.p.click('#bw button >> nth=-1'); t = f.js("document.getElementById('bf').innerText.split('\\n')"); f.p.click('#bw button >> nth=-1'); again = f.js("document.getElementById('bf').textContent") == stop['fact']; low = f.js("(()=>{const r=document.getElementById('again').getBoundingClientRect();return r.bottom<=innerHeight+1&&r.height>=44})()")
         bad = [x for x in f.js(FIT) if 'album scrolls' not in x and ' outside' not in x]

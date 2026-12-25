@@ -11,7 +11,7 @@ const FILES = {
   "map.js": "02ea30b6dd62c373",
   "levels.js": "fc0b3cd9d6572b24",
   "meanings.js": "9fe03cee2885baf1",
-  "game.js": "ca5e917a1a2649b5",
+  "game.js": "e5960590ffb89b6f",
   "manifest.webmanifest": "d542d233be1d80b2",
   "fonts/baloo-2-latin-600-normal.woff2": "ffc22b431dcb0137",
   "fonts/baloo-2-latin-700-normal.woff2": "8e7ffc9b993aa8ca",

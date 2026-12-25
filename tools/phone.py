@@ -17,6 +17,9 @@ KEY = 'palavras-de-portugal'; results = []; errors = []
 def ok(name, good, proof=''):
     results.append((name, bool(good))); print(('PASS ' if good else 'FAIL ') + name + (f'  [{proof}]' if proof else ''), flush=True)
 
+def before(stop):      # every earlier level finished: a level only opens when the ones before it are done
+    return {q['id']: {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []} for q in STOPS[:next(i for i, x in enumerate(STOPS) if x['id'] == stop['id'])]}
+
 class Phone:
     def __init__(s, br, w=390, h=700, sw='block', **k):
         s.c = br.new_context(viewport={'width': w, 'height': h}, has_touch=True, device_scale_factor=2, service_workers=sw, **k); s.p = s.c.new_page()
@@ -33,7 +36,7 @@ class Phone:
     def T(s, t, x=0, y=0): s.cd.send('Input.dispatchTouchEvent', {'type': t, 'touchPoints': [] if t == 'touchEnd' else [{'x': x, 'y': y}]})
     def st(s): return s.js("k=>{const c=[0,1].map(i=>JSON.parse(localStorage.getItem(k+'-'+i))).filter(Boolean).sort((a,b)=>b.n-a.n)[0];return JSON.parse(c.data)}", KEY)
     def cur(s): w = s.st(); return w['stops'][w['cur']]
-    def write(s, w): s.js('''([k,t])=>{const s=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};localStorage.removeItem(k+'-1');localStorage.setItem(k+'-0',JSON.stringify({v:2,n:1000,sum:s(t),data:t}))}''', [KEY, json.dumps(w)])
+    def write(s, w): s.js('''([k,t])=>{const s=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};for(const i of [0,1])localStorage.setItem(k+'-'+i,JSON.stringify({v:2,n:Date.now(),sum:s(t),data:t}))}''', [KEY, json.dumps(w)])
     def put(s, whole={}, **k):
         w = s.st(); w.update(whole); w['stops'][w['cur']].update(k); s.write(w); s.reload()
     def msg(s): return s.js("document.getElementById('msg').textContent")
