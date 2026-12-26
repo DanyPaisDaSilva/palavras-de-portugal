@@ -32,6 +32,7 @@ h1{margin:0;top:6px;left:0;right:0;text-align:center;font-size:30px;line-height:
 
 #labels span{position:absolute;text-align:center;font-size:18px;line-height:24px;font-weight:700;white-space:nowrap;transition:opacity .3s}
 #labels .todo{font-weight:600;opacity:.82}
+#labels .far{letter-spacing:-1px}
 #app:not([data-phase=words]) #labels{display:none}
 .piece{position:absolute;left:0;top:0;transform-origin:0 0;transition:transform .55s cubic-bezier(.3,1.2,.5,1);pointer-events:none}
 .piece.fast{transition:transform .06s linear;z-index:5}

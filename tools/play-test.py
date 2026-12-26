@@ -93,10 +93,23 @@ with sync_playwright() as p:
         lab.append(f.label()); f.p.click('#hint'); f.wait(700); shown.append(got()); f.shot('hint-1') if k == 0 else None
     f.wait(500); lab.append(f.label()); f.shot('no-hints'); b = f.st(); f.p.click('#hint'); f.wait(200); f.shot('question'); f.p.click('#no'); f.wait(200); same = f.st() == b; f.p.click('#hint'); f.p.click('#yes'); f.wait(600); c = f.cur()
     ok('6. With no hints left: Recomeçar, Não changes nothing, Sim brings new letters and 3 hints', lab == [['Dica', '3'], ['Dica', '2'], ['Dica', '1'], ['Recomeçar']] and same and c['set'] == 1 and c['hints'] == 3 and not c['found'] and f.st()['cur'] == 'bucaco' and [len(x) for x in shown] == [1, 2, 3] and all(sum(c != '_' for c in w) == 2 and w[0] != '_' and w[1] != '_' for x in shown for w in x), f'{lab}, hints shown {shown[-1]}')
-    # 6b: more hints than missing words: each word gets one hint of two letters, then the button offers new letters; the word can still be found
-    q = list(f.words()); f.put(found=[[j, plain(w)] for j, w in enumerate(q[:-2])], hints=5, tips=[]); one = f.label(); f.p.click('#hint'); f.wait(300); two = f.label(); f.p.click('#hint'); f.wait(300); three = f.label(), got(), f.cur()['hints']; f.p.click('#hint'); f.wait(300); asks = f.js("document.getElementById('ask').classList.contains('open')"); f.p.click('#no'); f.wait(200); f.swipe(q[-2]); last = f.js("[...document.querySelectorAll('#labels .word')].length"), f.label()
-    f.put(tips=[], tip=[len(q) - 1, q[-1], len(q[-1])]); kept = got()
-    ok('6b. One hint for each missing word, never more than 2 letters, also in a game saved before this rule', one == ['Dica', '5'] and two == ['Dica', '4'] and three[0] == ['Recomeçar'] and len(three[1]) == 2 and three[2] == 3 and asks and last == (len(q) - 1, ['Recomeçar']) and len(kept) == 1 and sum(c != '_' for c in kept[0]) == 2, f'{one} {two} {three} asks {asks}, then {last}, old save {kept}'); f.put(found=[], hints=3, tips=[])
+    # 6b: two letters at a time: first every missing word gets a hint, then a word gets another while more than 2 of its letters are hidden, then the button offers new letters
+    q = list(f.words()); shows = lambda: [sum(c != '_' for c in w) for w in got()]; f.put(found=[[j, plain(w)] for j, w in enumerate(q[:-2])], hints=6, tips=[]); lens = [len(w) for w in q[-2:]]; steps = [([], f.label())]
+    for _ in range(4): f.p.click('#hint'); f.wait(900); steps.append((shows(), f.label()))
+    f.shot('hint-again'); lit = len(f.js("[...document.querySelectorAll('.let.tip')].map(e=>1)")); f.reload(300); kept = shows(), f.label(); f.p.click('#hint'); f.wait(300); asks = f.js("document.getElementById('ask').classList.contains('open')"); f.p.click('#no'); f.wait(200); f.swipe(q[-2]); last = f.js("[...document.querySelectorAll('#labels .word')].length"), f.label()
+    f.put(tips=[], tip=[len(q) - 1, q[-1], len(q[-1])]); old = shows(), f.label(); f.put(tips=[[len(q) - 1, q[-1]]]); older = shows(), f.label()
+    ok('6b. Hints go on, 2 letters at a time, until a word hides 2 letters or fewer', lens == [5, 6] and steps == [([], ['Dica', '6']), ([2], ['Dica', '5']), ([2, 2], ['Dica', '4']), ([4, 2], ['Dica', '3']), ([4, 4], ['Recomeçar'])] and 0 < lit <= 2 and kept == ([4, 4], ['Recomeçar']) and asks and last == (len(q) - 1, ['Recomeçar']) and old == older == ([2], ['Dica', '2']), f'{lens} {steps} lit {lit}, reopened {kept}, asks {asks}, then {last}, older saves {old} {older}')
+    # 6c: in every set of letters, with hints to spare: every word ends with 1 or 2 hidden letters, no tap shows more than 2, and the labels fit on the small screen
+    e = Phone(br, 375, 667).go(); wrong = []; taps = 0
+    for s in STOPS:
+        for k in (0, 1):
+            e.write({'cur': s['id'], 'here': s['district'], 'tail': 0, 'sound': False, 'seenW': True, 'seenP': True, 'stops': {**before(s), s['id']: {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 99, 'tips': []}}}); e.reload(60)
+            r = e.js("""()=>{const L=()=>[...document.querySelectorAll('#labels span')].map(e=>e.textContent.includes('letras')?0:e.textContent.split('\u2009').filter(c=>c!=='_').length),b=document.getElementById('hint'),out=[];let a=L();
+              while(!b.classList.contains('none')&&out.length<60){b.onclick();const z=L(),d=z.map((x,i)=>x-a[i]).filter(Boolean);out.push(d);a=z}
+              return {steps:out,hidden:[...document.querySelectorAll('#labels span')].map(e=>e.textContent.split('\u2009').filter(c=>c==='_').length),texts:[...document.querySelectorAll('#labels span')].map(e=>e.textContent)}}"""); taps += len(r['steps']); e.wait(500); fit = e.js(FIT)          # half a second: the letters grow into place first
+            if any(d != [2] for d in r['steps']) or any(x not in (1, 2) for x in r['hidden']) or fit or len(r['texts']) != len(set(s['sets'][k]['grid'].replace(' ', ''))): wrong.append((s['id'], k, r, fit))
+            if s['id'] in ('bucaco', 'luso') and k == 0: e.shot(f'all-hints-{s["id"]}')
+    ok('6c. In all 240 sets the hints stop with 1 or 2 letters hidden in every word, and still fit', wrong == [], f'{taps} hints, {len(wrong)} wrong {str(wrong[:2])[:600]}'); e.c.close(); f.put(found=[], hints=3, tips=[])
     # 7
     f.find_all(); q = f.cells()[1]; want = sorted(y * 6 + x for y, x in q); off = 140 if min(x for _, x in q) < 3 else -140
     hidden = f.js("['','::before','::after'].every(q=>[document.getElementById('board'),...document.querySelectorAll('#board i')].every(e=>getComputedStyle(e,q||null).backgroundImage==='none'))"); f.shot('empty-frame')
@@ -195,7 +208,7 @@ with sync_playwright() as p:
             for k in (0, 1):
                 s = {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': ['X'], 'order': [], 'heat': 3, 'hints': 2, 'tips': []}
                 f.put({'cur': stop['id'], 'stops': {**{q['id']: {**s, 'bonus': [], 'done': True} for q in STOPS[:i]}, stop['id']: s}, 'seenW': True, 'seenP': True}); f.wait(100); need = list(f.words())
-                last = max(need, key=len); f.put(tips=[[len(need) - 1, last]]); bad += [(w, h, stop['id'], k, 'words', x) for x in f.js(FIT)]
+                last = max(need, key=len); f.put(tips=[[len(need) - 1, last, len(last) - 1]]); bad += [(w, h, stop['id'], k, 'words', x) for x in f.js(FIT)]
                 if w == 375: f.shot(f'fit-{stop["id"]}-{k}')
                 f.put(found=[[j, plain(q)] for j, q in enumerate(need[:-1])], hints=0, tips=[]); bad += [(w, h, stop['id'], k, 'found', x) for x in f.js(FIT)]
                 if w == 375: f.shot(f'fit-{stop["id"]}-{k}-found')

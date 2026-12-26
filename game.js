@@ -109,11 +109,13 @@ let mt;const say=(t,cls='',ms=2600,then=()=>say('','',0))=>{clearTimeout(mt);$('
 /* the meaning of a word stays until something else is said */
 const mean=w=>{const d=DICT[w],m=MEANINGS[d];if(!m){say('','',0);return}say('','mean',0);const a=document.createElement('b'),b=document.createElement('span');a.textContent=d;b.textContent=m;$('msg').append(a,b)};
 const warm=d=>{S.heat=Math.max(0,Math.min(HOT.length-1,S.heat+d));app.style.setProperty('--hot',HOT[S.heat])};
-/* a hint is the first two letters of a word, never more; S.tips holds [piece, word] */
-const SHOWN=2,tipOf=p=>S.tips.find(t=>t[0]===p.i);
-const label=p=>{const tip=!p.word&&tipOf(p);p.l.className=p.word?'word':tip?'':'todo';p.l.textContent=p.word?DICT[p.word]:tip?[...tip[1]].map((c,i)=>i<SHOWN?c:'_').join('\u2009'):p.cells.length+' letras'};
-const nextTip=()=>{const used=[...pcs.map(q=>q.word).filter(Boolean),...S.tips.map(t=>plain(t[1]))];for(const p of pcs)if(!p.word&&!tipOf(p)){const w=TIPS.find(w=>w.length===p.cells.length&&!used.includes(plain(w)));if(w)return[p.i,w]}return null};
-/* no hints left, or every missing word has had its hint: the button offers new letters */
+/* a hint shows two more letters of a word, and a word can get another one while more than two of its letters are hidden; S.tips holds [piece, word, letters shown] */
+const STEP=2,more=t=>t[1].length-t[2]>STEP,tipOf=p=>S.tips.find(t=>t[0]===p.i);
+const label=p=>{const tip=!p.word&&tipOf(p);p.l.className=p.word?'word':!tip?'todo':tip[1].length>6?'far':'';p.l.textContent=p.word?DICT[p.word]:tip?[...tip[1]].map((c,i)=>i<tip[2]?c:'_').join('\u2009'):p.cells.length+' letras'};
+const nextTip=()=>{const used=[...pcs.map(q=>q.word).filter(Boolean),...S.tips.map(t=>plain(t[1]))];for(const p of pcs)if(!p.word&&!tipOf(p)){const w=TIPS.find(w=>w.length===p.cells.length&&!used.includes(plain(w)));if(w)return[p.i,w,0]}
+ /* every missing word has a hint: go on with the one that shows the fewest letters */
+ return S.tips.filter(more).sort((a,b)=>a[2]-b[2])[0]||null};
+/* no hints left, or no missing word hides more than two letters: the button offers new letters */
 const spent=()=>S.hints<1||!nextTip();
 const help=()=>{const none=!allFound()&&spent();$('hint').classList.toggle('none',none);$('hl').textContent=none?'Recomeçar':'Dica';$('num').textContent=S.hints};
 
@@ -294,9 +296,9 @@ function finish(){phase='end';app.dataset.phase=phase;
 /* hints and starting again */
 $('hint').onclick=()=>{wake();idle=Date.now();$('hint').classList.remove('nudge');if(phase!=='words'||pid!==null||allFound())return;stopDemo();
  if(spent()){$('ask').classList.add('open');$('no').focus({preventScroll:true});return}
- const tip=nextTip();clear();say('','',0);S.tips.push(tip);S.hints--;
+ const tip=nextTip(),from=tip[2];clear();say('','',0);if(!from)S.tips.push(tip);tip[2]=from+STEP;S.hints--;
  save();help();label(pcs[tip[0]]);ping(n(6),0,.1);
- idsOf(tip[1]).slice(0,SHOWN).forEach((q,i)=>setTimeout(()=>{const l=lets[q];if(!l)return;l.classList.add('tip');ping(n(4+i),0,.08);setTimeout(()=>l.classList.remove('tip'),1500)},i*400))};
+ idsOf(tip[1]).slice(from,tip[2]).forEach((q,i)=>setTimeout(()=>{const l=lets[q];if(!l)return;l.classList.add('tip');ping(n(4+i),0,.08);setTimeout(()=>l.classList.remove('tip'),1500)},i*400))};
 $('no').onclick=()=>$('ask').classList.remove('open');
 $('yes').onclick=()=>{$('ask').classList.remove('open');fresh()};
 function fresh(){wake();W.stops[STOP.id]=NEW(1-S.set,S.done);enter(nowAt())}
@@ -387,7 +389,7 @@ function enter(i){
  for(const[k,w]of found){const p=pcs[k];if(p&&!p.word&&DICT[w]&&w.length===p.cells.length){p.word=w;S.found.push([k,w]);p.u.forEach((u,q)=>{u.classList.add('got');u.firstChild.textContent=w[q]})}}
  const full=S.found.length===pcs.length;phase=full?'pic':'words';
  if(full){pcs.forEach(p=>p.e.classList.add('img'));for(const k of placed)if(pcs[k]&&!pcs[k].placed){pcs[k].placed=true;pcs[k].e.classList.add('placed');S.placed.push(k)}if(S.placed.length===pcs.length)phase='end';}
- if(S.tip)S.tips=[S.tip.slice(0,2)];delete S.tip;S.tips=S.tips.filter(t=>pcs[t[0]]&&!pcs[t[0]].word&&t[1].length===pcs[t[0]].cells.length);
+ if(S.tip)S.tips=[S.tip.slice(0,2)];delete S.tip;S.tips=S.tips.filter(t=>pcs[t[0]]&&!pcs[t[0]].word&&t[1].length===pcs[t[0]].cells.length).map(t=>[t[0],t[1],t[2]||STEP]);
  save();warm(0);app.dataset.phase=phase;seat();pcs.forEach(label);help();layout();idle=Date.now();const here=pcs;
  if(!S.found.length&&!S.bonus.length){say('Desliza o dedo pelas letras','',0);greet(900)}
  else say('','',0);

@@ -7,11 +7,11 @@
    - starts only when every file is there and correct. Until then the old version keeps working. */
 const FILES = {
   "index.html": "9ecc35b0156ba06b",
-  "style.css": "9564bb91ae966ab9",
+  "style.css": "c800706ec236b418",
   "map.js": "02ea30b6dd62c373",
   "levels.js": "fc0b3cd9d6572b24",
   "meanings.js": "9fe03cee2885baf1",
-  "game.js": "e5960590ffb89b6f",
+  "game.js": "04d1c019c51e1713",
   "manifest.webmanifest": "d542d233be1d80b2",
   "fonts/baloo-2-latin-600-normal.woff2": "ffc22b431dcb0137",
   "fonts/baloo-2-latin-700-normal.woff2": "8e7ffc9b993aa8ca",
