@@ -15,7 +15,7 @@ Anyone with that address can open the game. The page asks search engines not to 
 
 1. Open the address in **Safari**.
 2. Tap Share, then **Adicionar ao ecrã principal**.
-3. Open the game from the new icon while still online, on Wi-Fi: the first time it downloads about 15 MB. Tap **Mapa** and wait until the bottom says **Pronto para jogar sem internet**.
+3. Open the game from the new icon while still online, on Wi-Fi: the first time it downloads about 15 MB. Wait on the map until the bottom says **Pronto para jogar sem internet**.
 4. Turn on flight mode once and open it again, to be sure.
 
 Always play from the icon: progress made in Safari may not move over to it. Progress is kept only on that phone, and deleting the icon deletes it.
@@ -29,7 +29,7 @@ Always play from the icon: progress made in Safari may not move over to it. Prog
 - **Correct a meaning:** add a line such as `macio: suave ao toque` to `content/corrections.txt`, then run `python3 tools/build.py`. Upload the changed files.
 - **Add a level:** run `python3 tools/new-level.py 2-4 riscado varanda`, with the level's place in its district and a few words that suit it. Paste the result into `content/levels.json` with a district, its place from 1 to 6, a name, a fact and a square picture. `content/journey.json` has the districts in the order of the journey. Then run `python3 tools/build.py`.
 - **Try it on a computer:** `python3 -m http.server` in this folder, then open `http://localhost:8000`.
-- **Run the tests** (they need Python with Playwright): `python3 tools/play-test.py` checks every button, saving, updates and offline play in about 10 minutes. `python3 tools/play-all.py` plays all 120 levels twice, once with each set of letters, in about an hour.
+- **Run the tests** (they need Python with Playwright): `python3 tools/play-test.py` checks every button, saving, updates and offline play in about 40 minutes. `python3 tools/play-all.py` plays all 120 levels twice, once with each set of letters, in about an hour.
 
 `tools/build.py` needs only Python 3. It writes `levels.js`, `meanings.js` and `sw.js`, so don't change those by hand. It stops when a level is too hard, a word has no meaning, a line is too long or a picture is missing.
 
