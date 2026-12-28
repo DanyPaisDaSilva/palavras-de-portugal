@@ -234,6 +234,22 @@ with sync_playwright() as p:
         bad = [x for x in f.js(FIT) if 'album scrolls' not in x and ' outside' not in x]
         if chips != need or t != [need[-1], MEAN[need[-1]]] or not again or not low or bad: odd.append((stop['id'], chips == need, t, again, low, bad))
     ok('H3. Every one of the 120 finished pictures lists its words with their meanings', not odd, str(odd[:3])); f.shot('large-words'); f.c.close()
+    # 15: every text can be read, in light and in dark mode: its colour against what is really behind it, on every screen
+    READABLE = """()=>{const P=s=>{const v=(s.match(/[\\d.]+/g)||[0,0,0,0]).map(Number);return [v[0],v[1],v[2],v.length>3?v[3]:1]},mix=(a,b)=>[0,1,2].map(i=>a[i]*a[3]+b[i]*(1-a[3])).concat(1),lum=c=>{const v=c.slice(0,3).map(x=>x/255).map(x=>x<=.03928?x/12.92:((x+.055)/1.055)**2.4);return .2126*v[0]+.7152*v[1]+.0722*v[2]};
+      const out=[];let n=0;for(const e of document.querySelectorAll('body *')){if(e.closest('svg,script,style')||![...e.childNodes].some(c=>c.nodeType===3&&c.textContent.trim()))continue;const r=e.getBoundingClientRect(),x=r.x+r.width/2,y=r.y+r.height/2;if(!r.width||x<0||y<0||x>innerWidth||y>innerHeight)continue;
+        const s=getComputedStyle(e);if(s.visibility==='hidden')continue;const chain=[];for(let q=e;q;q=q.parentElement)chain.unshift(q);let op=1,bg=[255,255,255,1];for(const q of chain){const c=getComputedStyle(q);op*=+c.opacity;bg=mix(P(c.backgroundColor),bg)}if(op<.05)continue;
+        const top=[...document.querySelectorAll('.ask.open,#map.open')].pop();if(top&&!top.contains(e))continue;n++;const c=P(s.color);c[3]*=op;const f=mix(c,bg),[a,b]=[lum(f),lum(bg)].sort((p,q)=>q-p),k=(a+.05)/(b+.05);if(k<4.5)out.push([e.id||e.className||e.tagName,e.textContent.trim().slice(0,24),+k.toFixed(1)])}for(const e of document.querySelectorAll('#map.all #pt .far')){n++;const [a,b]=[lum(P(getComputedStyle(e).fill)),lum(P(getComputedStyle(document.getElementById('sea')).backgroundColor))].sort((p,q)=>q-p),k=(a+.05)/(b+.05);if(k<4.5)out.push(['map name',e.textContent,+k.toFixed(1)])}return [n,out]}"""
+    dim = []; looked = 0
+    for mode in ('light', 'dark'):
+        r = Phone(br).go(); r.p.emulate_media(color_scheme=mode); q = list(r.words()); r.put(found=[[j, plain(w)] for j, w in enumerate(q[:-2])], hints=2, tips=[[len(q) - 1, q[-1], 2]]); r.wait(1500)
+        def look(where):
+            global looked
+            n, low = r.js(READABLE); looked += n; dim.extend((mode, where, *x) for x in low); r.shot(f'read-{mode}-{where}')
+        look('puzzle'); r.js("document.querySelector('#labels .word').click()"); r.wait(400); look('meaning')
+        r.js("document.getElementById('ask').classList.add('open')"); r.wait(300); look('question'); r.js("document.getElementById('ask').classList.remove('open')")
+        r.js("document.getElementById('copy').classList.add('open')"); r.wait(300); look('copy'); r.js("document.getElementById('copy').classList.remove('open')")
+        r.p.click('#bMap'); r.wait(900); look('map'); r.write({**r.st(), 'stops': {**before(STOPS[2]), STOPS[0]['id']: {**before(STOPS[2])[STOPS[0]['id']], 'found': [[j, plain(w)] for j, w in enumerate(q)]}}}); r.reload(500); big(r, 0); r.wait(500); look('finished'); r.js("document.querySelector('#bw button').click()"); r.wait(300); look('finished-meaning'); r.c.close()
+    ok('15. Every text is easy to read on every screen, in light and dark mode', not dim and looked > 150, f'{looked} texts measured, too faint: {dim[:12]}')
     # 14
     code = open(f'{ROOT}/game.js', encoding='utf8').read() + open(f'{ROOT}/index.html', encoding='utf8').read() + ' '.join(q['title'] + ' ' + q['fact'] for q in STOPS); need = ['Desliza o dedo pelas letras', 'Arrasta as peças para a imagem', 'Já encontraste essa', 'Encontraste todas as palavras!', 'Ganhaste uma dica', 'Queres recomeçar com letras novas?', 'A imagem fica a mesma.', 'Sim, recomeçar', 'Não, continuar', 'Ainda por descobrir', 'Percorreste Portugal inteiro!', 'letras para o galo', 'Pronto para jogar sem internet', 'Baralhar', 'Jogar outra vez', 'Estás', 'Próxima paragem:', 'ainda por descobrir', 'Guardar cópia', 'Repor cópia', 'Queres repor esta cópia? O progresso atual é substituído.', 'Có-có-ró-có!', 'Boa!', 'Muito bem!', 'Que bonito!', 'Excelente!', 'Maravilha!']
     formal = re.findall(r'\b(você|Deslize|Arraste|Quer |Encontrou|Ganhou|Conseguiu|Arrastar as|Deslizar o)\b', code); ok('14. Every text is European Portuguese and says tu', not formal and all(t in code for t in need), f'{len(need)} texts found, formal forms: {formal}')

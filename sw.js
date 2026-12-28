@@ -7,7 +7,7 @@
    - starts only when every file is there and correct. Until then the old version keeps working. */
 const FILES = {
   "index.html": "9ecc35b0156ba06b",
-  "style.css": "c800706ec236b418",
+  "style.css": "841f7d6647f827a4",
   "map.js": "02ea30b6dd62c373",
   "levels.js": "fc0b3cd9d6572b24",
   "meanings.js": "9fe03cee2885baf1",
