@@ -62,8 +62,8 @@ with sync_playwright() as p:
     for i, stop in enumerate(FIRST):
         big(f, i)
         if i == 0: f.shot('album-large')
-        f.p.click('#again'); f.wait(600); kept.append([c[1] for c in album(f)][:F]); big(f, i); f.p.click('#again'); f.wait(600)      # a replay without a word yet: the button on the map leads to the level she had reached, this one goes on with the replay
-        l = f.set()['letters']; f.find_all(); f.picture(); again.append(l == stop['sets'][1]['letters'] and f.cur()['done']); f.p.click('#next'); f.wait(500)
+        f.p.click('#again'); f.wait(600); l = f.set()['letters']; f.swipe(next(f.words())); kept.append([c[1] for c in album(f)][:F])      # one word of the replay, then a look at the map
+        big(f, i); goes_on = f.text('#again'); f.p.click('#again'); f.wait(600); same = f.set()['letters'] == l and len(f.cur()['found']) == 1; f.find_all(); f.picture(); again.append(l == stop['sets'][1]['letters'] and same and goes_on == 'Continuar' and f.cur()['done']); f.p.click('#next'); f.wait(500)
     ok('1. The first district is playable to the end with both letter sets', all(first) and all(again) and len(first) == len(again) == F == 6, f'first {first}, other letters {again}')
     ok('11. The map shows finished and missing levels; replaying removes nothing', a0[0][1] is False and [c[0] for c in a0[1:]] == ['Ainda por descobrir'] * (len(SUMMER) - 1) and all(c[1] for c in a1[:F]) and not any(c[1] for c in a1[F:]) and all(all(k) for k in kept), f'start {a0[:3]}, end {a1[:F + 1]}')
     f.c.close()

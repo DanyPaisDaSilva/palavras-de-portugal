@@ -86,7 +86,7 @@ class Phone:
         return q
     def swipe(s, w, wait=1050, up=True):
         q = s.spots(w); s.T('touchStart', *q[0]); [s.T('touchMove', *a) for a in q[1:]]
-        if up: s.T('touchEnd'); s.wait(wait)
+        if up: s.wait(60); s.T('touchMove', q[-1][0] + 1, q[-1][1]); s.T('touchEnd'); s.wait(wait)      # the finger rests before it leaves: after a swipe that takes no time, Chrome ignores the next tap
     def set(s): return next(q for q in STOPS if q['id'] == s.st()['cur'])['sets'][s.cur()['set']]
     def cells(s): return pieces(s.set())
     def words(s): return iter(answers(s.set()))
@@ -109,7 +109,8 @@ class Phone:
 def tap(f, d):
     """Taps the middle of a district on the map."""
     f.calm()
-    f.p.touchscreen.tap(*f.js("d=>{const q=new DOMPoint(MAP.districts[d].x,MAP.districts[d].y).matrixTransform(document.getElementById('pt').getScreenCTM());return [q.x,q.y]}", d)); f.wait(300)
+    x, y = f.js("d=>{const q=new DOMPoint(MAP.districts[d].x,MAP.districts[d].y).matrixTransform(document.getElementById('pt').getScreenCTM());return [q.x,q.y]}", d)
+    f.T('touchStart', x, y); f.wait(70); f.T('touchEnd'); f.wait(300)
 state = lambda f, d: f.js("d=>[...document.querySelector(`[data-d=${d}]`).classList].pop()", d)
 def scan(f):
     """What the map shows for every level of the season it shows: its text and whether it has a picture. Starts and ends on the whole map."""
@@ -120,7 +121,10 @@ def scan(f):
             if q['district'] == d: out[q['id']] = cards[q['place'] - 1]
         if here: f.p.click('#back'); f.wait(450)
     return [out[q['id']] for q in S]
-def album(f): f.p.click('#bMap'); f.wait(350); return scan(f)
+def album(f):
+    f.p.click('#bMap'); f.wait(500)
+    if f.on() == 'district': f.p.click('#back'); f.wait(450)      # in a replay the button leads to the pictures of the district
+    return scan(f)
 def big(f, i):
     if not f.js("document.getElementById('map').classList.contains('open')"): f.p.click('#bMap'); f.wait(500)
     if f.on() == 'district': f.p.click('#back'); f.wait(500)
