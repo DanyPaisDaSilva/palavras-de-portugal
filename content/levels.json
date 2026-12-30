@@ -1,6 +1,5 @@
 [
- {"id": "bucaco", "district": "aveiro", "place": 1, "name": "Buçaco", "title": "Palácio do Buçaco",
-  "picture": "pictures/bucaco.jpg",
+ {"id": "bucaco", "season": "verao", "district": "aveiro", "place": 1, "name": "Buçaco", "title": "Palácio do Buçaco", "picture": "pictures/bucaco.jpg",
   "fact": "Construído entre 1888 e 1907, no coração da Mata do Buçaco.",
   "sets": [
    {"letters": "ABERTO",
@@ -10,8 +9,7 @@
     "grid": "AAACCH AAACHH FGGCCH FFGGBB FDDEBB DDEEEB",
     "hints": "amor maio irmã raio moda ramo roda romã maior irmão rádio marido"}
   ]},
- {"id": "luso", "district": "aveiro", "place": 2, "name": "Luso", "title": "Fonte de São João, Luso",
-  "picture": "pictures/luso.jpg",
+ {"id": "luso", "season": "verao", "district": "aveiro", "place": 2, "name": "Luso", "title": "Fonte de São João, Luso", "picture": "pictures/luso.jpg",
   "fact": "Muita gente vem aqui encher garrafões de água. Ao lado fica a Capela de São João, com seis lados.",
   "sets": [
    {"letters": "MINERAL",
@@ -21,8 +19,7 @@
     "grid": "HHHAAA BBHAAA BBBAGG CDDGGF CDDEFF CCEEEF",
     "hints": "maio cima chão moça mina hino cano minha macho caminho"}
   ]},
- {"id": "leitao", "district": "aveiro", "place": 3, "name": "Bairrada", "title": "Leitão da Bairrada",
-  "picture": "pictures/leitao.jpg",
+ {"id": "leitao", "season": "verao", "district": "aveiro", "place": 3, "name": "Bairrada", "title": "Leitão da Bairrada", "picture": "pictures/leitao.webp",
   "fact": "O leitão assa inteiro num forno de lenha muito quente, a cerca de 300 graus, até a pele estalar.",
   "sets": [
    {"letters": "PIMENTA",
@@ -32,8 +29,7 @@
     "grid": "GGEEBB GFEEBB GFFFDB HAAADD HAAACD HHACCC",
     "hints": "amor modo mora moda ramo roda raro doar romã morar morro rodar morador"}
   ]},
- {"id": "ria", "district": "aveiro", "place": 4, "name": "Ria de Aveiro", "title": "Moliceiros na Ria de Aveiro",
-  "picture": "pictures/ria.jpg",
+ {"id": "ria", "season": "verao", "district": "aveiro", "place": 4, "name": "Ria de Aveiro", "title": "Moliceiros na Ria de Aveiro", "picture": "pictures/ria.webp",
   "fact": "Os moliceiros nasceram para apanhar moliço, as plantas da ria que adubavam os campos. Agora passeiam visitantes.",
   "sets": [
    {"letters": "NADADOR",
@@ -43,8 +39,7 @@
     "grid": "DAAAHH DDAAHH DCAAGG BCCGGF BBCEFF BBEEEF",
     "hints": "nova nota nove neto nave ante tona neta então noventa"}
   ]},
- {"id": "costa-nova", "district": "aveiro", "place": 5, "name": "Costa Nova", "title": "Palheiros da Costa Nova",
-  "picture": "pictures/costa-nova.jpg",
+ {"id": "costa-nova", "season": "verao", "district": "aveiro", "place": 5, "name": "Costa Nova", "title": "Palheiros da Costa Nova", "picture": "pictures/costa-nova.jpg",
   "fact": "Estas casas às riscas começaram por ser abrigos onde os pescadores guardavam as redes.",
   "sets": [
    {"letters": "MORADIA",
@@ -54,19 +49,7 @@
     "grid": "DDDEEE DAAEFE DAAAFF CCAAFF CCGBBB CGGGBB",
     "hints": "amor medo cedo doce março ordem comer moeda corda credo madre mercado"}
   ]},
- {"id": "carnaval", "district": "aveiro", "place": 6, "name": "Mealhada", "title": "Carnaval da Mealhada",
-  "picture": "pictures/carnaval.jpg",
-  "fact": "O nome oficial é Carnaval Luso-Brasileiro da Bairrada, e quem desfila são as escolas de samba da terra.",
-  "sets": [
-   {"letters": "PARODIA",
-    "grid": "BBBAAA BGBAAA GGGADD EEFFDD EEFCCD EFFCCC",
-    "hints": "para pior raio roda praia rádio piada prado podia paródia"},
-   {"letters": "MODERNA",
-    "grid": "CCCAAA CBCAAA BBFFFA BBFEDD GGFEDD GGEEED",
-    "hints": "onde nome amor medo ordem menor renda aonde moeda norma ronda madre moderna"}
-  ]},
- {"id": "figueira", "district": "coimbra", "place": 1, "name": "Figueira da Foz", "title": "Praia da Figueira da Foz",
-  "picture": "pictures/figueira.jpg",
+ {"id": "figueira", "season": "verao", "district": "coimbra", "place": 1, "name": "Figueira da Foz", "title": "Praia da Figueira da Foz", "picture": "pictures/figueira.webp",
   "fact": "O areal é tão largo que há mais de 500 metros entre a cidade e o mar.",
   "sets": [
    {"letters": "REMADA",
@@ -76,8 +59,7 @@
     "grid": "EECCDD EECCCD HHHBBD HGFBAA GGFBBA GFFAAA",
     "hints": "cara ação caro raça toca ator rota taça carta troca tocar cartão"}
   ]},
- {"id": "santa-clara", "district": "coimbra", "place": 2, "name": "Santa Clara", "title": "Mosteiro de Santa Clara-a-Velha",
-  "picture": "pictures/santa-clara.jpg",
+ {"id": "santa-clara", "season": "verao", "district": "coimbra", "place": 2, "name": "Santa Clara", "title": "Mosteiro de Santa Clara-a-Velha", "picture": "pictures/santa-clara.jpg",
   "fact": "O Mondego inundou o mosteiro tantas vezes que as freiras o deixaram em 1677, para um convento novo no alto.",
   "sets": [
    {"letters": "CLAREZA",
@@ -87,8 +69,7 @@
     "grid": "GFFBBB GGFFBB GEEEHH CDEAHH CDDAAA CCDAAA",
     "hints": "para área mapa arma paga pega amar maré pegar pagar praga grama paragem"}
   ]},
- {"id": "lousa", "district": "coimbra", "place": 3, "name": "Lousã", "title": "Aldeias do xisto, Lousã",
-  "picture": "pictures/lousa.jpg",
+ {"id": "lousa", "season": "verao", "district": "coimbra", "place": 3, "name": "Lousã", "title": "Aldeias do xisto, Lousã", "picture": "pictures/lousa.jpg",
   "fact": "As casas são de xisto, a pedra escura da serra. A rede das Aldeias do Xisto junta 27 aldeias.",
   "sets": [
    {"letters": "TELHADO",
@@ -98,8 +79,7 @@
     "grid": "CBBDDD CCBBDE CFBEEE FFAAAH GFAAAH GGGAHH",
     "hints": "tiro tira raio ator rota vira voar rato trio votar ativo vitória"}
   ]},
- {"id": "fado-coimbra", "district": "coimbra", "place": 4, "name": "Fado de Coimbra", "title": "Serenata de Coimbra",
-  "picture": "pictures/fado-coimbra.jpg",
+ {"id": "fado-coimbra", "season": "verao", "district": "coimbra", "place": 4, "name": "Fado de Coimbra", "title": "Serenata de Coimbra", "picture": "pictures/fado-coimbra.jpg",
   "fact": "Canta-se de capa e batina, com guitarra e viola. A grande serenata é nas escadas da Sé Velha.",
   "sets": [
    {"letters": "MELODIA",
@@ -109,19 +89,7 @@
     "grid": "HHHBBB GHAABB GGAAAD GFAADD FFEECD FEECCC",
     "hints": "nada toda data nota anda onda dona ator rota torna andar notar ronda tornada"}
   ]},
- {"id": "queima", "district": "coimbra", "place": 5, "name": "Queima das Fitas", "title": "Queima das Fitas, Coimbra",
-  "picture": "pictures/queima.jpg",
-  "fact": "Cada faculdade tem a sua cor. Os estudantes queimam o grelo, uma fita estreita, e passam a usar fitas largas.",
-  "sets": [
-   {"letters": "CARTOLA",
-    "grid": "BBAADD BBAADD BAAAGD CFFFGG CFFEGE CCCEEE",
-    "hints": "cara alto ação alta claro carta troca tocar clara calor calar colar cartola"},
-   {"letters": "MARMOTA",
-    "grid": "BBBCCC BGGDCC BGGDDD FEEEDA FEEAAA FFFAAA",
-    "hints": "amor mata mato toma tomar trama matam moram tomam marmota"}
-  ]},
- {"id": "coimbra", "district": "coimbra", "place": 6, "name": "Coimbra", "title": "Coimbra",
-  "picture": "pictures/coimbra.jpg",
+ {"id": "coimbra", "season": "verao", "district": "coimbra", "place": 6, "name": "Coimbra", "title": "Coimbra", "picture": "pictures/coimbra.webp",
   "fact": "A universidade mudou-se de vez para Coimbra em 1537 e vive num antigo palácio real.",
   "sets": [
    {"letters": "CALOIRO",
@@ -131,8 +99,7 @@
     "grid": "CCCAAA CBBBAA CDBBAA EDDDFF EEGDFF EEGGGF",
     "hints": "raio roda pior pera pedra padre rádio perda podia pedir poder padeiro"}
   ]},
- {"id": "batalha", "district": "leiria", "place": 1, "name": "Batalha", "title": "Mosteiro da Batalha",
-  "picture": "pictures/batalha.jpg",
+ {"id": "batalha", "season": "verao", "district": "leiria", "place": 1, "name": "Batalha", "title": "Mosteiro da Batalha", "picture": "pictures/batalha.webp",
   "fact": "D. João I mandou construí-lo para agradecer a vitória de Aljubarrota, em 1385.",
   "sets": [
    {"letters": "PORTAL",
@@ -142,19 +109,7 @@
     "grid": "DDCCBB DDCCBB HHCEEB HFFFEA HFGAEA GGGAAA",
     "hints": "obra boca cabo caro arco cano nora banco braço barco cobra branco"}
   ]},
- {"id": "nazare", "district": "leiria", "place": 2, "name": "Nazaré", "title": "Ondas da Nazaré",
-  "picture": "pictures/nazare.jpg",
-  "fact": "Um desfiladeiro no fundo do mar faz crescer as ondas. Em 2020 surfou-se aqui uma onda de 26 metros.",
-  "sets": [
-   {"letters": "CORAGEM",
-    "grid": "EEEDCC AAEDDC AAABDC HAABBB HGGBFF HHGGFF",
-    "hints": "amor mora caro moça ramo arco cego coma acre março comer cargo coragem"},
-   {"letters": "MANOBRA",
-    "grid": "CCDAAA CDDAAA CEDFFA BEEEFG BBHHFG BBHHGG",
-    "hints": "amor obra arma mora amar ramo mano nora romã norma barão manobra"}
-  ]},
- {"id": "vidro", "district": "leiria", "place": 3, "name": "Marinha Grande", "title": "Vidro da Marinha Grande",
-  "picture": "pictures/vidro.jpg",
+ {"id": "vidro", "season": "verao", "district": "leiria", "place": 3, "name": "Marinha Grande", "title": "Vidro da Marinha Grande", "picture": "pictures/vidro.jpg",
   "fact": "Havia aqui areia para o vidro e lenha do Pinhal de Leiria para os fornos. Por isso as fábricas nasceram nesta terra.",
   "sets": [
    {"letters": "VIDRACA",
@@ -164,8 +119,7 @@
     "grid": "CDDBBB CCDDBB CEEEHH AAFEHG AAFFHG AAAFGG",
     "hints": "hora chão cair rico raio rica caro cria hino china honra rocha carinho"}
   ]},
- {"id": "obidos", "district": "leiria", "place": 4, "name": "Óbidos", "title": "Muralhas de Óbidos",
-  "picture": "pictures/obidos.jpg",
+ {"id": "obidos", "season": "verao", "district": "leiria", "place": 4, "name": "Óbidos", "title": "Muralhas de Óbidos", "picture": "pictures/obidos.jpg",
   "fact": "Chamam-lhe Vila das Rainhas. D. Afonso II ofereceu-a à rainha D. Urraca, e outras rainhas vieram depois.",
   "sets": [
    {"letters": "TORREAO",
@@ -175,8 +129,7 @@
     "grid": "HHHFFF HGBBEF GGBBEE CGBAAE CDDAAA CCDDAA",
     "hints": "amor maio irmã arma raio mora amar ramo mira maior irmão maioria"}
   ]},
- {"id": "berlengas", "district": "leiria", "place": 5, "name": "Berlengas", "title": "Forte das Berlengas",
-  "picture": "pictures/berlengas.jpg",
+ {"id": "berlengas", "season": "verao", "district": "leiria", "place": 5, "name": "Berlengas", "title": "Forte das Berlengas", "picture": "pictures/berlengas.webp",
   "fact": "D. Manuel I mandou erguer um forte neste ilhéu. Em 1666 ajudou a travar uma armada espanhola.",
   "sets": [
    {"letters": "FAROLIM",
@@ -186,8 +139,7 @@
     "grid": "BBBDEE BBDDDE CCCDEE CACGGG AAAFFG AAAFFF",
     "hints": "amor maio pior irmã maior irmão rádio primo impor prado rompida"}
   ]},
- {"id": "caldas", "district": "leiria", "place": 6, "name": "Caldas da Rainha", "title": "Louça das Caldas da Rainha",
-  "picture": "pictures/caldas.jpg",
+ {"id": "caldas", "season": "verao", "district": "leiria", "place": 6, "name": "Caldas da Rainha", "title": "Louça das Caldas da Rainha", "picture": "pictures/caldas.jpg",
   "fact": "Rafael Bordalo Pinheiro fez aqui louça desde 1884. As folhas de couve tornaram-se famosas.",
   "sets": [
    {"letters": "PINTORA",
@@ -197,8 +149,7 @@
     "grid": "BBDDDC BBDCCC BEDGGC EEFGGA EEFAAA FFFAAA",
     "hints": "arte ator rota rato parte perto porta preto preta prato poeta parto opereta"}
   ]},
- {"id": "belem", "district": "lisboa", "place": 1, "name": "Belém", "title": "Torre de Belém",
-  "picture": "pictures/belem.jpg",
+ {"id": "belem", "season": "verao", "district": "lisboa", "place": 1, "name": "Belém", "title": "Torre de Belém", "picture": "pictures/belem.webp",
   "fact": "Foi construída no início do século XVI para proteger a entrada do porto de Lisboa. É Património Mundial desde 1983.",
   "sets": [
    {"letters": "GLORIA",
@@ -208,8 +159,7 @@
     "grid": "AABCCC AABBCC AABBHH DDDHHG DEFFFG EEEFGG",
     "hints": "nota caro toca ator rota arco rato tona conta torna troca tocar canto contra"}
   ]},
- {"id": "roca", "district": "lisboa", "place": 2, "name": "Cabo da Roca", "title": "Cabo da Roca",
-  "picture": "pictures/roca.jpg",
+ {"id": "roca", "season": "verao", "district": "lisboa", "place": 2, "name": "Cabo da Roca", "title": "Cabo da Roca", "picture": "pictures/roca.jpg",
   "fact": "É o ponto mais ocidental da Europa continental. Camões chamou-lhe o sítio «onde a terra se acaba e o mar começa».",
   "sets": [
    {"letters": "ONDULAR",
@@ -219,8 +169,7 @@
     "grid": "CCBBDD CEBBDD CEBHHH FEEHAA FFGGAA FGGAAA",
     "hints": "nome numa tema nota auto mato toma meta neto então ontem monte manto aumento"}
   ]},
- {"id": "nata", "district": "lisboa", "place": 3, "name": "Pastéis de nata", "title": "Pastéis de nata, Lisboa",
-  "picture": "pictures/nata.jpg",
+ {"id": "nata", "season": "verao", "district": "lisboa", "place": 3, "name": "Pastéis de nata", "title": "Pastéis de nata, Lisboa", "picture": "pictures/nata.webp",
   "fact": "A receita vem do Mosteiro dos Jerónimos. Vendem-se em Belém desde 1837.",
   "sets": [
    {"letters": "DOCARIA",
@@ -230,8 +179,7 @@
     "grid": "AADDDC AAADCC AAFFFC GGFBBB GGHEBB HHHEEE",
     "hints": "onde nada toda data nota anda onda dona neto então aonde anedota"}
   ]},
- {"id": "pena", "district": "lisboa", "place": 4, "name": "Sintra", "title": "Palácio da Pena, Sintra",
-  "picture": "pictures/pena.jpg",
+ {"id": "pena", "season": "verao", "district": "lisboa", "place": 4, "name": "Sintra", "title": "Palácio da Pena, Sintra", "picture": "pictures/pena.webp",
   "fact": "D. Fernando II comprou um convento em ruínas em 1838 e transformou-o neste palácio colorido.",
   "sets": [
    {"letters": "AMARELO",
@@ -241,8 +189,7 @@
     "grid": "FFFAAA FGGAAH GGDAAH BBDDHH BBDCEE BCCCEE",
     "hints": "área irmã meia arma amar mina mira maré areia arena mania maneira"}
   ]},
- {"id": "alfama", "district": "lisboa", "place": 5, "name": "Alfama", "title": "Telhados de Alfama",
-  "picture": "pictures/alfama.jpg",
+ {"id": "alfama", "season": "verao", "district": "lisboa", "place": 5, "name": "Alfama", "title": "Telhados de Alfama", "picture": "pictures/alfama.jpg",
   "fact": "O nome vem do árabe «al-hamma», que quer dizer fonte quente. Boa parte do bairro resistiu ao terramoto de 1755.",
   "sets": [
    {"letters": "AVENIDA",
@@ -252,8 +199,7 @@
     "grid": "CCCFFF CDEEEF CDEGEF DDDGAA BBGGAA BBBAAA",
     "hints": "para área arte tira parte praia etapa preta areia prata terapia"}
   ]},
- {"id": "santo-antonio", "district": "lisboa", "place": 6, "name": "Santo António", "title": "Festas de Santo António",
-  "picture": "pictures/santo-antonio.jpg",
+ {"id": "santo-antonio", "season": "verao", "district": "lisboa", "place": 6, "name": "Santo António", "title": "Festas de Santo António", "picture": "pictures/santo-antonio.jpg",
   "fact": "Na noite de 12 de junho, as marchas dos bairros descem a Avenida da Liberdade. A tradição vem de 1932.",
   "sets": [
    {"letters": "PIMENTO",
@@ -263,8 +209,7 @@
     "grid": "BBBDDD BBGGDD AAAGGE AAAFEE CACFEE CCCFFF",
     "hints": "área arte tira vira areia trava aveia teria tiver reativa"}
   ]},
- {"id": "tomar", "district": "santarem", "place": 1, "name": "Tomar", "title": "Convento de Cristo, Tomar",
-  "picture": "pictures/tomar.jpg",
+ {"id": "tomar", "season": "verao", "district": "santarem", "place": 1, "name": "Tomar", "title": "Convento de Cristo, Tomar", "picture": "pictures/tomar.webp",
   "fact": "Nasceu no século XII como castelo dos Templários. É Património Mundial desde 1983.",
   "sets": [
    {"letters": "PATRIO",
@@ -274,8 +219,7 @@
     "grid": "EAAADD EAAAFD EEGFFD CCGGFB CCGHBB CHHHBB",
     "hints": "real arte tela reta acre cela cera certa terça letra cartel"}
   ]},
- {"id": "almourol", "district": "santarem", "place": 2, "name": "Almourol", "title": "Castelo de Almourol",
-  "picture": "pictures/almourol.jpg",
+ {"id": "almourol", "season": "verao", "district": "santarem", "place": 2, "name": "Almourol", "title": "Castelo de Almourol", "picture": "pictures/almourol.jpg",
   "fact": "Fica numa ilha no meio do Tejo. Foi terminado em 1171 por Gualdim Pais, mestre dos Templários.",
   "sets": [
    {"letters": "REINADO",
@@ -285,8 +229,7 @@
     "grid": "EEEHHH EBFGGH BBFFGG BBFDAA CDDDAA CCCAAA",
     "hints": "amor maio pior irmã raio mora ramo mira romã maior irmão primo impor próxima"}
   ]},
- {"id": "tabuleiros", "district": "santarem", "place": 3, "name": "Festa dos Tabuleiros", "title": "Festa dos Tabuleiros, Tomar",
-  "picture": "pictures/tabuleiros.jpg",
+ {"id": "tabuleiros", "season": "verao", "district": "santarem", "place": 3, "name": "Festa dos Tabuleiros", "title": "Festa dos Tabuleiros, Tomar", "picture": "pictures/tabuleiros.jpg",
   "fact": "Só acontece de quatro em quatro anos. Cada tabuleiro leva 30 pães e é da altura da rapariga que o carrega.",
   "sets": [
    {"letters": "FORNADA",
@@ -296,8 +239,7 @@
     "grid": "CCCGHH CBGGHH BBGFFF BBAEFD AAAEDD AAAEED",
     "hints": "cara área cena raça crer cana acre rara arca carne arena encarar"}
   ]},
- {"id": "castelo-do-bode", "district": "santarem", "place": 4, "name": "Castelo do Bode", "title": "Albufeira de Castelo do Bode",
-  "picture": "pictures/castelo-do-bode.jpg",
+ {"id": "castelo-do-bode", "season": "verao", "district": "santarem", "place": 4, "name": "Castelo do Bode", "title": "Albufeira de Castelo do Bode", "picture": "pictures/castelo-do-bode.jpg",
   "fact": "A barragem ficou pronta em 1951, no rio Zêzere. É daqui que vem água para Lisboa.",
   "sets": [
    {"letters": "BALNEAR",
@@ -307,8 +249,7 @@
     "grid": "EEGFFF EGGAAF EHGAAA DHHHAA DBBBCC DDBBCC",
     "hints": "onde nova toda nota nove onda dona neto nave então venda aonde vontade"}
   ]},
- {"id": "portas-do-sol", "district": "santarem", "place": 5, "name": "Santarém", "title": "Portas do Sol, Santarém",
-  "picture": "pictures/portas-do-sol.jpg",
+ {"id": "portas-do-sol", "season": "verao", "district": "santarem", "place": 5, "name": "Santarém", "title": "Portas do Sol, Santarém", "picture": "pictures/portas-do-sol.webp",
   "fact": "Daqui vês o Tejo e a lezíria. D. Afonso Henriques tomou Santarém numa noite de março de 1147.",
   "sets": [
    {"letters": "ABRUPTO",
@@ -318,8 +259,7 @@
     "grid": "EEGBBB EEGBBA EGGAAA FDDAAA FFDCCC FFDDCC",
     "hints": "amor medo mora moda ordem moeda grade gorda madre rodagem"}
   ]},
- {"id": "campinos", "district": "santarem", "place": 6, "name": "Ribatejo", "title": "Campinos do Ribatejo",
-  "picture": "pictures/campinos.jpg",
+ {"id": "campinos", "season": "verao", "district": "santarem", "place": 6, "name": "Ribatejo", "title": "Campinos do Ribatejo", "picture": "pictures/campinos.jpg",
   "fact": "São os cavaleiros que guiam os touros na lezíria, de barrete verde e colete encarnado. A vara chama-se pampilho.",
   "sets": [
    {"letters": "CORRIDA",
@@ -329,8 +269,7 @@
     "grid": "BBBCDD BBCCCD FFFAAD HHFAAA HGGAAE HGGEEE",
     "hints": "nova alto vale leva nota alvo nove nela tela então volta lento volante"}
   ]},
- {"id": "monsanto", "district": "castelo-branco", "place": 1, "name": "Monsanto", "title": "Aldeia de Monsanto",
-  "picture": "pictures/monsanto.jpg",
+ {"id": "monsanto", "season": "verao", "district": "castelo-branco", "place": 1, "name": "Monsanto", "title": "Aldeia de Monsanto", "picture": "pictures/monsanto.jpg",
   "fact": "Em 1938 ganhou o título de aldeia mais portuguesa de Portugal. O prémio foi um galo de prata.",
   "sets": [
    {"letters": "RACHAO",
@@ -340,8 +279,7 @@
     "grid": "BBHHDD BBHHED BCCEED FCCCEA FGGGAA FFGAAA",
     "hints": "arte caro toca ator rota arco rato reta certo certa corte troca terça acerto"}
   ]},
- {"id": "paco", "district": "castelo-branco", "place": 2, "name": "Castelo Branco", "title": "Jardim do Paço Episcopal",
-  "picture": "pictures/paco.jpg",
+ {"id": "paco", "season": "verao", "district": "castelo-branco", "place": 2, "name": "Castelo Branco", "title": "Jardim do Paço Episcopal", "picture": "pictures/paco.jpg",
   "fact": "As estátuas da escadaria são os reis de Portugal. Repara: os três reis espanhóis são mais pequenos que os outros.",
   "sets": [
    {"letters": "CARDEAL",
@@ -351,8 +289,7 @@
     "grid": "CBBBFF CCBFFG CDBGGG DDHHHA EDHAAA EEEAAA",
     "hints": "nada toda data nota mata mato toma anda onda manto mandato"}
   ]},
- {"id": "rodao", "district": "castelo-branco", "place": 3, "name": "Portas de Ródão", "title": "Portas de Ródão",
-  "picture": "pictures/rodao.jpg",
+ {"id": "rodao", "season": "verao", "district": "castelo-branco", "place": 3, "name": "Portas de Ródão", "title": "Portas de Ródão", "picture": "pictures/rodao.webp",
   "fact": "O Tejo passa apertado entre penhascos de 170 metros. É casa de uma grande colónia de grifos.",
   "sets": [
    {"letters": "LEVITAR",
@@ -362,8 +299,7 @@
     "grid": "EDDAAA EEDDAA EBBBAA CCBBGG CHHGGF CHHFFF",
     "hints": "amor erro mora ramo raro amém maré romã morar mármore"}
   ]},
- {"id": "colchas", "district": "castelo-branco", "place": 4, "name": "Bordado de Castelo Branco", "title": "Colchas de Castelo Branco",
-  "picture": "pictures/colchas.jpg",
+ {"id": "colchas", "season": "verao", "district": "castelo-branco", "place": 4, "name": "Bordado de Castelo Branco", "title": "Colchas de Castelo Branco", "picture": "pictures/colchas.jpg",
   "fact": "São de linho, bordadas com fio de seda natural. Dois pássaros representam os noivos.",
   "sets": [
    {"letters": "BROCADO",
@@ -373,19 +309,7 @@
     "grid": "HHEEDD HHFEED GFFBBD GFBBAA GGCBAA CCCAAA",
     "hints": "como amor mora caro moça ramo arco coma acre março comer coroa remoção"}
   ]},
- {"id": "cerejeiras", "district": "castelo-branco", "place": 5, "name": "Fundão", "title": "Cerejeiras do Fundão",
-  "picture": "pictures/cerejeiras.jpg",
-  "fact": "A zona do Fundão dá cerca de 6 mil toneladas de cerejas por ano. Há quem lhes chame ouro vermelho.",
-  "sets": [
-   {"letters": "NATURAL",
-    "grid": "AAABBB AAAGBB AGGGCC FEEECC FFEDCD FFEDDD",
-    "hints": "luta alta aula lata atual natal lutar anual atuar altar aluna natural"},
-   {"letters": "CADERNO",
-    "grid": "EEEGGG EFEGCC FFDDCC FFADCB AAADDB AAABBB",
-    "hints": "onde cedo cena doce carne renda aonde corda conde credo ronda caderno"}
-  ]},
- {"id": "adufe", "district": "castelo-branco", "place": 6, "name": "Idanha-a-Nova", "title": "Adufeiras de Idanha-a-Nova",
-  "picture": "pictures/adufe.jpg",
+ {"id": "adufe", "season": "verao", "district": "castelo-branco", "place": 6, "name": "Idanha-a-Nova", "title": "Adufeiras de Idanha-a-Nova", "picture": "pictures/adufe.webp",
   "fact": "O adufe é quadrado, tem pele dos dois lados e sementes lá dentro. Nesta região são as mulheres que o tocam.",
   "sets": [
    {"letters": "CANTORA",
@@ -395,8 +319,7 @@
     "grid": "FEEEGG FFEDDG FFEDDG CCCDAA CBBAAA CBBBAA",
     "hints": "tipo copa pior tiro porta troca tocar cópia prato parto citar pátio prático"}
   ]},
- {"id": "marvao", "district": "portalegre", "place": 1, "name": "Marvão", "title": "Castelo de Marvão",
-  "picture": "pictures/marvao.jpg",
+ {"id": "marvao", "season": "verao", "district": "portalegre", "place": 1, "name": "Marvão", "title": "Castelo de Marvão", "picture": "pictures/marvao.jpg",
   "fact": "A vila fica a mais de 800 metros de altitude. D. Sancho II mandou aumentar o castelo em 1226.",
   "sets": [
    {"letters": "APERTO",
@@ -406,8 +329,7 @@
     "grid": "EGGGAA EEGAAA EFFAHH DDFFHH DCCBBB DCCCBB",
     "hints": "cara acha cama arma amar raça maçã arca chama marca achar chamar"}
   ]},
- {"id": "elvas", "district": "portalegre", "place": 2, "name": "Elvas", "title": "Aqueduto da Amoreira, Elvas",
-  "picture": "pictures/elvas.jpg",
+ {"id": "elvas", "season": "verao", "district": "portalegre", "place": 2, "name": "Elvas", "title": "Aqueduto da Amoreira, Elvas", "picture": "pictures/elvas.jpg",
   "fact": "Tem 843 arcos e cerca de 8 quilómetros. A água só chegou à cidade por volta de 1620, quase um século depois.",
   "sets": [
    {"letters": "POTAVEL",
@@ -417,8 +339,7 @@
     "grid": "HHHFFF GGHFBB GAAABB GAAAEB CCADEE CCDDDE",
     "hints": "fora amor fome erro mora ramo raro maré fera forma morar reforma"}
   ]},
- {"id": "montado", "district": "portalegre", "place": 3, "name": "Montado", "title": "Sobreiros do Alto Alentejo",
-  "picture": "pictures/montado.jpg",
+ {"id": "montado", "season": "verao", "district": "portalegre", "place": 3, "name": "Montado", "title": "Sobreiros do Alto Alentejo", "picture": "pictures/montado.webp",
   "fact": "A cortiça só se tira de nove em nove anos. Portugal produz cerca de metade da cortiça do mundo.",
   "sets": [
    {"letters": "CORTICA",
@@ -428,8 +349,7 @@
     "grid": "DDFHHH DFFBGH DFBBGG AABBGC AAAEEC AAEECC",
     "hints": "tipo maio cima copa mato toma toca moça mito campo ótima cópia pátio impacto"}
   ]},
- {"id": "alter", "district": "portalegre", "place": 4, "name": "Alter do Chão", "title": "Cavalos de Alter do Chão",
-  "picture": "pictures/alter.jpg",
+ {"id": "alter", "season": "verao", "district": "portalegre", "place": 4, "name": "Alter do Chão", "title": "Cavalos de Alter do Chão", "picture": "pictures/alter.jpg",
   "fact": "A coudelaria foi fundada em 1748, no reinado de D. João V. É a mais antiga de Portugal.",
   "sets": [
    {"letters": "GALOPAR",
@@ -439,8 +359,7 @@
     "grid": "HHEEED HGEFDD HGGFCD AGFFCC AAABBC AAABBB",
     "hints": "área irmã meia arma amar dama mira maré média drama areia medir madeira"}
   ]},
- {"id": "sao-mamede", "district": "portalegre", "place": 5, "name": "São Mamede", "title": "Serra de São Mamede",
-  "picture": "pictures/sao-mamede.jpg",
+ {"id": "sao-mamede", "season": "verao", "district": "portalegre", "place": 5, "name": "São Mamede", "title": "Serra de São Mamede", "picture": "pictures/sao-mamede.webp",
   "fact": "Com mais de 1000 metros, é a serra mais alta a sul do Tejo. Tem castanheiros, sobreiros, veados e javalis.",
   "sets": [
    {"letters": "CABRITO",
@@ -450,8 +369,7 @@
     "grid": "BBEEFF BBEFFF BEEAAA CCDAAA CDDDGA CCDGGG",
     "hints": "amor nota mata mato tomar torna notar norma trama manto matrona"}
   ]},
- {"id": "campo-maior", "district": "portalegre", "place": 6, "name": "Campo Maior", "title": "Festas do Povo, Campo Maior",
-  "picture": "pictures/campo-maior.jpg",
+ {"id": "campo-maior", "season": "verao", "district": "portalegre", "place": 6, "name": "Campo Maior", "title": "Festas do Povo, Campo Maior", "picture": "pictures/campo-maior.jpg",
   "fact": "As ruas enchem-se de flores de papel feitas pelos moradores. A UNESCO distinguiu a festa em 2021.",
   "sets": [
    {"letters": "VARIADO",
@@ -461,8 +379,7 @@
     "grid": "FFFAAA FDFAAA DDDCCA EDCCCB EEEGBB EGGGBB",
     "hints": "pena arte nota neto parte então norte perto porta torna preto ponte paterno"}
   ]},
- {"id": "templo", "district": "evora", "place": 1, "name": "Évora", "title": "Templo romano de Évora",
-  "picture": "pictures/templo.jpg",
+ {"id": "templo", "season": "verao", "district": "evora", "place": 1, "name": "Évora", "title": "Templo romano de Évora", "picture": "pictures/templo.jpg",
   "fact": "Chamam-lhe Templo de Diana, mas foi feito em honra do imperador Augusto. Até 1836 serviu de talho.",
   "sets": [
    {"letters": "TEATRO",
@@ -472,8 +389,7 @@
     "grid": "FFFEDD FEEEDD CCCGGG ACHHGB ACAHBB AAAHBB",
     "hints": "cair rico raio rica caro cria dica roda rádio ácido corda caído criado"}
   ]},
- {"id": "almendres", "district": "evora", "place": 2, "name": "Almendres", "title": "Cromeleque dos Almendres",
-  "picture": "pictures/almendres.jpg",
+ {"id": "almendres", "season": "verao", "district": "evora", "place": 2, "name": "Almendres", "title": "Cromeleque dos Almendres", "picture": "pictures/almendres.webp",
   "fact": "São 95 pedras, e as primeiras foram postas aqui há mais de 7 mil anos. Só foram descobertas em 1964.",
   "sets": [
    {"letters": "GRANITO",
@@ -483,8 +399,7 @@
     "grid": "BFFFEE BFDDDE BBBDCE HHCCCA HGGAAA HGGAAA",
     "hints": "pela pena alta nela tela anel lata ante neta natal etapa plena planeta"}
   ]},
- {"id": "arraiolos", "district": "evora", "place": 3, "name": "Arraiolos", "title": "Tapetes de Arraiolos",
-  "picture": "pictures/arraiolos.jpg",
+ {"id": "arraiolos", "season": "verao", "district": "evora", "place": 3, "name": "Arraiolos", "title": "Tapetes de Arraiolos", "picture": "pictures/arraiolos.jpg",
   "fact": "São bordados à mão com lã, num ponto cruzado que cobre o pano todo. Já se fala desta arte no fim do século XV.",
   "sets": [
    {"letters": "MATIZAR",
@@ -494,8 +409,7 @@
     "grid": "AAABBB AAHBEE AAHBEF DDHHEF DDCGFF CCCGGG",
     "hints": "nada cada numa cama anda muda dama cana maçã dança cauda mudança"}
   ]},
- {"id": "planicie", "district": "evora", "place": 4, "name": "Alentejo", "title": "Planície alentejana",
-  "picture": "pictures/planicie.jpg",
+ {"id": "planicie", "season": "verao", "district": "evora", "place": 4, "name": "Alentejo", "title": "Planície alentejana", "picture": "pictures/planicie.jpg",
   "fact": "O Alentejo é a maior região do país. Na primavera, a planície enche-se de verde e de papoilas.",
   "sets": [
    {"letters": "CAMPINA",
@@ -505,8 +419,7 @@
     "grid": "GGHAAA GHHHAA GFFEAA FFDEEB CCDEBB CCDDBB",
     "hints": "amor maio irmã raio mora ramo mano mina mini maior irmão norma minoria"}
   ]},
- {"id": "monsaraz", "district": "evora", "place": 5, "name": "Monsaraz", "title": "Monsaraz e o lago de Alqueva",
-  "picture": "pictures/monsaraz.jpg",
+ {"id": "monsaraz", "season": "verao", "district": "evora", "place": 5, "name": "Monsaraz", "title": "Monsaraz e o lago de Alqueva", "picture": "pictures/monsaraz.jpg",
   "fact": "Lá em baixo fica o lago de Alqueva, o maior lago artificial da Europa Ocidental. Começou a encher em 2002.",
   "sets": [
    {"letters": "LAGARTO",
@@ -516,8 +429,7 @@
     "grid": "CCAAAB CCAAAB CGABBB GGGDDD EEFFFD EEEFFD",
     "hints": "para área pedir praia perda padre pedra piada areia padeira"}
   ]},
- {"id": "estremoz", "district": "evora", "place": 6, "name": "Estremoz", "title": "Bonecos de Estremoz",
-  "picture": "pictures/estremoz.jpg",
+ {"id": "estremoz", "season": "verao", "district": "evora", "place": 6, "name": "Estremoz", "title": "Bonecos de Estremoz", "picture": "pictures/estremoz.jpg",
   "fact": "São feitos à mão, em barro, e cada boneco demora vários dias. A UNESCO distinguiu-os em 2017.",
   "sets": [
    {"letters": "MODELAR",
@@ -527,8 +439,7 @@
     "grid": "BGGCCC BBGGCC BBEDDD FEEDAA FEEDAA FFFAAA",
     "hints": "copa pior cair rico rádio cópia ácido corda caído prado picador"}
   ]},
- {"id": "palmela", "district": "setubal", "place": 1, "name": "Palmela", "title": "Castelo de Palmela",
-  "picture": "pictures/palmela.jpg",
+ {"id": "palmela", "season": "verao", "district": "setubal", "place": 1, "name": "Palmela", "title": "Castelo de Palmela", "picture": "pictures/palmela.jpg",
   "fact": "D. Afonso Henriques conquistou-o de vez em 1165. Em dias limpos, da torre avista-se Lisboa.",
   "sets": [
    {"letters": "MONTAR",
@@ -538,8 +449,7 @@
     "grid": "DEEGGG DEECGH DDCCCH AACFHH AAFFBB AAFBBB",
     "hints": "amor arma mora moda amar ramo roda dama drama adora amador"}
   ]},
- {"id": "arrabida", "district": "setubal", "place": 2, "name": "Arrábida", "title": "Serra da Arrábida",
-  "picture": "pictures/arrabida.jpg",
+ {"id": "arrabida", "season": "verao", "district": "setubal", "place": 2, "name": "Arrábida", "title": "Serra da Arrábida", "picture": "pictures/arrabida.jpg",
   "fact": "É parque natural desde 1976 e chega aos 501 metros. O convento, na encosta, é do século XVI.",
   "sets": [
    {"letters": "MARINHO",
@@ -549,8 +459,7 @@
     "grid": "HHGBBB HGGEBB HFGEEE FFFADD CCAAAD CCAAAD",
     "hints": "ação nota cena neto toca taça cana ante tona então conta canto nação atenção"}
   ]},
- {"id": "azeitao", "district": "setubal", "place": 3, "name": "Azeitão", "title": "Queijo e moscatel de Azeitão",
-  "picture": "pictures/azeitao.jpg",
+ {"id": "azeitao", "season": "verao", "district": "setubal", "place": 3, "name": "Azeitão", "title": "Queijo e moscatel de Azeitão", "picture": "pictures/azeitao.webp",
   "fact": "O queijo come-se à temperatura ambiente, bem amanteigado. Vai bem com um copo de vinho da região.",
   "sets": [
    {"letters": "VINAGRE",
@@ -560,8 +469,7 @@
     "grid": "CCCEDD CEEEDD AAABBB AFABHB AFAGHH FFGGGH",
     "hints": "cada cara área ação cedo doce caro raça roda corda credo redação"}
   ]},
- {"id": "espichel", "district": "setubal", "place": 4, "name": "Cabo Espichel", "title": "Santuário do Cabo Espichel",
-  "picture": "pictures/espichel.jpg",
+ {"id": "espichel", "season": "verao", "district": "setubal", "place": 4, "name": "Cabo Espichel", "title": "Santuário do Cabo Espichel", "picture": "pictures/espichel.jpg",
   "fact": "Nas arribas aqui perto há pegadas de dinossauros com cerca de 129 milhões de anos.",
   "sets": [
    {"letters": "FRONTAL",
@@ -571,8 +479,7 @@
     "grid": "GGHHHB GGAHBB AAAFBB AAAFFE CCCDFE CDDDEE",
     "hints": "caro arco cola colo coco coro rolo laço claro calor coroa colar colocar"}
   ]},
- {"id": "sado", "district": "setubal", "place": 5, "name": "Sado", "title": "Golfinhos do Sado",
-  "picture": "pictures/sado.jpg",
+ {"id": "sado", "season": "verao", "district": "setubal", "place": 5, "name": "Sado", "title": "Golfinhos do Sado", "picture": "pictures/sado.jpg",
   "fact": "Em 2013 viviam aqui 28 golfinhos roazes. O Sado é dos poucos rios portugueses que correm de sul para norte.",
   "sets": [
    {"letters": "RAPIDEZ",
@@ -582,8 +489,7 @@
     "grid": "DDEEEG DDDEEG CCCFGG CAAFFB CAAFFB AAABBB",
     "hints": "amor erro mora caro março carro comer morar corre marreco"}
   ]},
- {"id": "carrasqueira", "district": "setubal", "place": 6, "name": "Carrasqueira", "title": "Cais palafítico da Carrasqueira",
-  "picture": "pictures/carrasqueira.jpg",
+ {"id": "carrasqueira", "season": "verao", "district": "setubal", "place": 6, "name": "Carrasqueira", "title": "Cais palafítico da Carrasqueira", "picture": "pictures/carrasqueira.webp",
   "fact": "Os pescadores fizeram este cais com estacas de madeira, para chegarem aos barcos até na maré baixa.",
   "sets": [
    {"letters": "PREGADO",
@@ -593,8 +499,7 @@
     "grid": "BBCCCG BBCGGG BDCFFF EDDAAF EDDAAF EEEAAA",
     "hints": "meio amor maio cima maior março irmão comer micro comeria"}
   ]},
- {"id": "beja", "district": "beja", "place": 1, "name": "Beja", "title": "Torre de Menagem de Beja",
-  "picture": "pictures/beja.jpg",
+ {"id": "beja", "season": "verao", "district": "beja", "place": 1, "name": "Beja", "title": "Torre de Menagem de Beja", "picture": "pictures/beja.jpg",
   "fact": "D. Dinis começou a construí-la em 1310. Com cerca de 40 metros, é a torre de menagem mais alta de Portugal.",
   "sets": [
    {"letters": "BRANDO",
@@ -604,8 +509,7 @@
     "grid": "ECCCGG ECCFGG EEFFFA DDDAAA BDBHAA BBBHHH",
     "hints": "amor medo mora moda ramo roda doar maré ordem moeda madre demora"}
   ]},
- {"id": "mertola", "district": "beja", "place": 2, "name": "Mértola", "title": "Mértola",
-  "picture": "pictures/mertola.jpg",
+ {"id": "mertola", "season": "verao", "district": "beja", "place": 2, "name": "Mértola", "title": "Mértola", "picture": "pictures/mertola.jpg",
   "fact": "A igreja matriz foi antes uma mesquita. Ainda lá está o mihrab, o nicho virado para Meca.",
   "sets": [
    {"letters": "ARABICA",
@@ -615,8 +519,7 @@
     "grid": "FFEAAA FEEEAA FHHBAA HHDBBC GGDBBC GGDDCC",
     "hints": "amor arma mora moda amar ramo roda dama raro drama morar radar rodar armador"}
   ]},
- {"id": "cante", "district": "beja", "place": 3, "name": "Cante alentejano", "title": "Cante alentejano",
-  "picture": "pictures/cante.jpg",
+ {"id": "cante", "season": "verao", "district": "beja", "place": 3, "name": "Cante alentejano", "title": "Cante alentejano", "picture": "pictures/cante.webp",
   "fact": "Canta-se em coro, sem instrumentos. A UNESCO distinguiu-o em 2014.",
   "sets": [
    {"letters": "CANTICO",
@@ -626,8 +529,7 @@
     "grid": "FDDCCC FDDECB FFEEBB AAAEBB AAHHHG AAHGGG",
     "hints": "cara área real ação leão caro cala raça arco claro clara calor calar relação"}
   ]},
- {"id": "sardao", "district": "beja", "place": 4, "name": "Cabo Sardão", "title": "Cegonhas do Cabo Sardão",
-  "picture": "pictures/sardao.jpg",
+ {"id": "sardao", "season": "verao", "district": "beja", "place": 4, "name": "Cabo Sardão", "title": "Cegonhas do Cabo Sardão", "picture": "pictures/sardao.jpg",
   "fact": "Portugal é o único sítio do mundo onde se sabe que as cegonhas fazem ninho em falésias sobre o mar.",
   "sets": [
    {"letters": "PLANEAR",
@@ -637,8 +539,7 @@
     "grid": "GEEECC GGAEAC GBAAAC BBAAFD BBHFFD HHHFDD",
     "hints": "nada área arte data anda reta ante neta tarde andar renda arena entrada"}
   ]},
- {"id": "pulo-do-lobo", "district": "beja", "place": 5, "name": "Pulo do Lobo", "title": "Pulo do Lobo, Guadiana",
-  "picture": "pictures/pulo-do-lobo.jpg",
+ {"id": "pulo-do-lobo", "season": "verao", "district": "beja", "place": 5, "name": "Pulo do Lobo", "title": "Pulo do Lobo, Guadiana", "picture": "pictures/pulo-do-lobo.jpg",
   "fact": "O Guadiana cai aqui de uns 16 metros. Diz a lenda que um lobo saltou de uma margem à outra.",
   "sets": [
    {"letters": "TROPECO",
@@ -648,8 +549,7 @@
     "grid": "AAAFFF AAAEEF ACCEEF CCCEDD BBGGDD BBBGGD",
     "hints": "nada meia anda mina ainda média mania manda anime mediana"}
   ]},
- {"id": "talha", "district": "beja", "place": 6, "name": "Vinho de talha", "title": "Vinho de talha, Vidigueira",
-  "picture": "pictures/talha.jpg",
+ {"id": "talha", "season": "verao", "district": "beja", "place": 6, "name": "Vinho de talha", "title": "Vinho de talha, Vidigueira", "picture": "pictures/talha.jpg",
   "fact": "Faz-se em grandes potes de barro, as talhas, como já faziam os Romanos.",
   "sets": [
    {"letters": "COPEIRA",
@@ -659,8 +559,7 @@
     "grid": "BBGEEE BBGEDD BGGEDD AFFFCD AAAFCC AAAFCC",
     "hints": "nada área arma anda andar renda drama arena madre nadar andarem"}
   ]},
- {"id": "piedade", "district": "faro", "place": 1, "name": "Ponta da Piedade", "title": "Ponta da Piedade, Lagos",
-  "picture": "pictures/piedade.jpg",
+ {"id": "piedade", "season": "verao", "district": "faro", "place": 1, "name": "Ponta da Piedade", "title": "Ponta da Piedade, Lagos", "picture": "pictures/piedade.jpg",
   "fact": "As falésias chegam aos 20 metros e estão cheias de grutas. Podes vê-las de barco ou descer a escadaria.",
   "sets": [
    {"letters": "BURACO",
@@ -670,8 +569,7 @@
     "grid": "DDDCCC DGGHCC GGFHHH FFFAAA BBEEEA BBBEAA",
     "hints": "fora arte ator rota rato reta fera teor forte frota fator afeto oferta"}
   ]},
- {"id": "silves", "district": "faro", "place": 2, "name": "Silves", "title": "Castelo de Silves",
-  "picture": "pictures/silves.jpg",
+ {"id": "silves", "season": "verao", "district": "faro", "place": 2, "name": "Silves", "title": "Castelo de Silves", "picture": "pictures/silves.jpg",
   "fact": "A muralha é de grés vermelho, a pedra da terra. No século XI, Silves foi capital de um reino mouro.",
   "sets": [
    {"letters": "ALCACER",
@@ -681,8 +579,7 @@
     "grid": "FGGGHH FFGHHB FDDBBB EEDABA ECDAAA ECCCAA",
     "hints": "arte erro ator rota teto raro rato reta teor terra torre trato torta retrato"}
   ]},
- {"id": "chamines", "district": "faro", "place": 3, "name": "Algarve", "title": "Chaminés algarvias",
-  "picture": "pictures/chamines.jpg",
+ {"id": "chamines", "season": "verao", "district": "faro", "place": 3, "name": "Algarve", "title": "Chaminés algarvias", "picture": "pictures/chamines.jpg",
   "fact": "Não há duas iguais. O mestre cobrava por dias de trabalho: quanto mais dias, mais bonita a chaminé.",
   "sets": [
    {"letters": "MOLDURA",
@@ -692,8 +589,7 @@
     "grid": "AAACCC AAAECD AFEEDD BFEGGD BFFGGH BBBHHH",
     "hints": "arte tira dita reta terá iria tarde ideia dieta direita"}
   ]},
- {"id": "ria-formosa", "district": "faro", "place": 4, "name": "Ria Formosa", "title": "Ria Formosa",
-  "picture": "pictures/ria-formosa.jpg",
+ {"id": "ria-formosa", "season": "verao", "district": "faro", "place": 4, "name": "Ria Formosa", "title": "Ria Formosa", "picture": "pictures/ria-formosa.webp",
   "fact": "São cerca de 60 quilómetros protegidos por ilhas de areia. É parque natural desde 1987.",
   "sets": [
    {"letters": "CAMARAO",
@@ -703,19 +599,7 @@
     "grid": "CCEAAA CCEDAA FEEDAA FFFDDB HHHGBB HGGGBB",
     "hints": "meio medo maio cima cedo meia doce moda dica média médio moeda ácido comédia"}
   ]},
- {"id": "sao-vicente", "district": "faro", "place": 5, "name": "Cabo de São Vicente", "title": "Farol do Cabo de São Vicente",
-  "picture": "pictures/sao-vicente.jpg",
-  "fact": "O farol acendeu-se em 1846 e a luz vê-se a mais de 50 quilómetros. A lente é uma das maiores do mundo.",
-  "sets": [
-   {"letters": "NORTEAR",
-    "grid": "BBCCCD BBCCDD BAAEDD AAAEEE AAGFEF GGGFFF",
-    "hints": "arte nota erro neto então terra norte torna torre notar nortear"},
-   {"letters": "CORTINA",
-    "grid": "AAABBB AADBBC AADDDC GEDCCC GEEEFF GGEFFF",
-    "hints": "nota tiro cair rico conta torna troca tocar canto notar citar cinto cortina"}
-  ]},
- {"id": "cataplana", "district": "faro", "place": 6, "name": "Cataplana", "title": "Cataplana algarvia",
-  "picture": "pictures/cataplana.jpg",
+ {"id": "cataplana", "season": "verao", "district": "faro", "place": 6, "name": "Cataplana", "title": "Cataplana algarvia", "picture": "pictures/cataplana.jpg",
   "fact": "São duas metades que fecham como uma concha. O marisco coze devagar lá dentro, bem tapado.",
   "sets": [
    {"letters": "TEMPERO",
@@ -725,8 +609,7 @@
     "grid": "FFBBBG FFEBGG FEEBCG AEEDCC AAADCC AAADDD",
     "hints": "amor arte tema erro terra tomar termo morar torre metro retomar"}
   ]},
- {"id": "santana", "district": "madeira", "place": 1, "name": "Santana", "title": "Casas de Santana",
-  "picture": "pictures/santana.jpg",
+ {"id": "santana", "season": "verao", "district": "madeira", "place": 1, "name": "Santana", "title": "Casas de Santana", "picture": "pictures/santana.jpg",
   "fact": "São casas em triângulo, cobertas de palha. Tornaram-se uma das imagens da Madeira.",
   "sets": [
    {"letters": "PRONTA",
@@ -736,8 +619,7 @@
     "grid": "CCCFFF GCCHEF GHHHEE GGAAEB DDAAAB DDABBB",
     "hints": "cara ação obra boca cabo caro raça arco braço barco cobra barão abraço"}
   ]},
- {"id": "levada", "district": "madeira", "place": 2, "name": "Levadas", "title": "Levadas da Madeira",
-  "picture": "pictures/levada.jpg",
+ {"id": "levada", "season": "verao", "district": "madeira", "place": 2, "name": "Levadas", "title": "Levadas da Madeira", "picture": "pictures/levada.jpg",
   "fact": "Levam a água da serra até aos campos desde o século XV. Ao todo, são mais de 2 mil quilómetros.",
   "sets": [
    {"letters": "RAMAGEM",
@@ -747,8 +629,7 @@
     "grid": "FEEEBB FFEBBB FGGDDD GGADCC AAAHHC AAAHHC",
     "hints": "área arma amar maré eram gama grama grega garagem"}
   ]},
- {"id": "cestos", "district": "madeira", "place": 3, "name": "Monte", "title": "Carros de cesto do Monte",
-  "picture": "pictures/cestos.jpg",
+ {"id": "cestos", "season": "verao", "district": "madeira", "place": 3, "name": "Monte", "title": "Carros de cesto do Monte", "picture": "pictures/cestos.webp",
   "fact": "Desde meados do século XIX que dois carreiros empurram cada cesto pela ladeira do Monte abaixo.",
   "sets": [
    {"letters": "LADEIRA",
@@ -758,8 +639,7 @@
     "grid": "GGGAAA GBBAAA FBBBAE FFHHEE CFHHDE CCCDDD",
     "hints": "meio amor maio irmã meia raio mora ramo amém maior irmão memória"}
   ]},
- {"id": "sao-tiago", "district": "madeira", "place": 4, "name": "Funchal", "title": "Forte de São Tiago, Funchal",
-  "picture": "pictures/sao-tiago.jpg",
+ {"id": "sao-tiago", "season": "verao", "district": "madeira", "place": 4, "name": "Funchal", "title": "Forte de São Tiago, Funchal", "picture": "pictures/sao-tiago.jpg",
   "fact": "Ficou pronto em 1614 para defender o lado nascente da cidade. Depois até foi museu de arte.",
   "sets": [
    {"letters": "COMANDO",
@@ -769,8 +649,7 @@
     "grid": "BBDDAA BBDAAA BEDACA EEHHCC FEHHCG FFFGGG",
     "hints": "cara ação caro raça caça arco coco coro arca coroa caçar coração"}
   ]},
- {"id": "arieiro", "district": "madeira", "place": 5, "name": "Pico do Arieiro", "title": "Pico do Arieiro",
-  "picture": "pictures/arieiro.jpg",
+ {"id": "arieiro", "season": "verao", "district": "madeira", "place": 5, "name": "Pico do Arieiro", "title": "Pico do Arieiro", "picture": "pictures/arieiro.webp",
   "fact": "Com 1818 metros, é o terceiro pico mais alto da Madeira. Um trilho com túneis liga-o ao Pico Ruivo.",
   "sets": [
    {"letters": "PEDONAL",
@@ -780,19 +659,7 @@
     "grid": "EEEDDD EAADDC EAACCC FAAACG FFBBGG FFBBBG",
     "hints": "arte ator rota voar parte perto prova porta verão preto votar preta proveta"}
   ]},
- {"id": "flor", "district": "madeira", "place": 6, "name": "Festa da Flor", "title": "Festa da Flor, Funchal",
-  "picture": "pictures/flor.jpg",
-  "fact": "É assim que o Funchal festeja a chegada da primavera, com carros e tapetes feitos de flores.",
-  "sets": [
-   {"letters": "CORTEJA",
-    "grid": "BBDDDG BBCDDG BCCCGG FFFCAA FEEAAA FEEEAA",
-    "hints": "arte caro toca ator certo certa corte troca terça tocar terço corteja"},
-   {"letters": "EMERITO",
-    "grid": "BBBFFF BABFFG AAAEGG AAAEEG DDEECC DDDCCC",
-    "hints": "meio tiro mito trio termo ritmo temer meter metro emérito"}
-  ]},
- {"id": "sete-cidades", "district": "acores", "place": 1, "name": "Sete Cidades", "title": "Lagoa das Sete Cidades",
-  "picture": "pictures/sete-cidades.jpg",
+ {"id": "sete-cidades", "season": "verao", "district": "acores", "place": 1, "name": "Sete Cidades", "title": "Lagoa das Sete Cidades", "picture": "pictures/sete-cidades.jpg",
   "fact": "Diz a lenda que uma princesa e um pastor choraram tanto que nasceram duas lagoas, uma verde e outra azul.",
   "sets": [
    {"letters": "REMOTA",
@@ -802,8 +669,7 @@
     "grid": "DDDEFF BDEEEF BBBGHF BGGGHC AAAHHC AAACCC",
     "hints": "caro toca ator rota arco raro rato carro troca tocar cortar"}
   ]},
- {"id": "portas-da-cidade", "district": "acores", "place": 2, "name": "Ponta Delgada", "title": "Portas da Cidade, Ponta Delgada",
-  "picture": "pictures/portas-da-cidade.jpg",
+ {"id": "portas-da-cidade", "season": "verao", "district": "acores", "place": 2, "name": "Ponta Delgada", "title": "Portas da Cidade, Ponta Delgada", "picture": "pictures/portas-da-cidade.jpg",
   "fact": "São de 1783 e tornaram-se o símbolo de Ponta Delgada. A praça à volta estava aberta ao mar.",
   "sets": [
    {"letters": "PORTICO",
@@ -813,8 +679,7 @@
     "grid": "CCCAAA DCGAAA DDGAHH DFGGHH FFEEBB FEEBBB",
     "hints": "cada cara ação caro raça roda arco raro rara carro corda radar rodar acordar"}
   ]},
- {"id": "furnas", "district": "acores", "place": 3, "name": "Furnas", "title": "Cozido das Furnas",
-  "picture": "pictures/furnas.jpg",
+ {"id": "furnas", "season": "verao", "district": "acores", "place": 3, "name": "Furnas", "title": "Cozido das Furnas", "picture": "pictures/furnas.webp",
   "fact": "A panela vai para debaixo da terra e o calor do vulcão faz o resto. A carne demora 5 a 6 horas.",
   "sets": [
    {"letters": "CALORAO",
@@ -824,8 +689,7 @@
     "grid": "CBBDDD CCBBDE CFBAAE FFAAEE HFAAAG HHHGGG",
     "hints": "arte nota cena caro neto toca ator rota arco então conta certo norte corante"}
   ]},
- {"id": "pico", "district": "acores", "place": 4, "name": "Pico", "title": "Montanha e vinhas do Pico",
-  "picture": "pictures/pico.jpg",
+ {"id": "pico", "season": "verao", "district": "acores", "place": 4, "name": "Pico", "title": "Montanha e vinhas do Pico", "picture": "pictures/pico.jpg",
   "fact": "Com 2351 metros, é a montanha mais alta de Portugal. Os muros de pedra protegem as vinhas do vento e do mar.",
   "sets": [
    {"letters": "VIDEIRA",
@@ -835,8 +699,7 @@
     "grid": "EHHAAA EHHAAA EEGGAC BBBGCC BFBGCD FFFDDD",
     "hints": "área real arte alta tela reta leal lata letra altar lateral"}
   ]},
- {"id": "angra", "district": "acores", "place": 5, "name": "Angra do Heroísmo", "title": "Angra do Heroísmo",
-  "picture": "pictures/angra.jpg",
+ {"id": "angra", "season": "verao", "district": "acores", "place": 5, "name": "Angra do Heroísmo", "title": "Angra do Heroísmo", "picture": "pictures/angra.jpg",
   "fact": "Chama-se «do Heroísmo» desde 1837, por vontade de D. Maria II. Já tinha sido capital do reino em 1830.",
   "sets": [
    {"letters": "PATRONO",
@@ -846,19 +709,7 @@
     "grid": "EEEFFF EDECFF DDDCCC GDAACB GGAABB GAAABB",
     "hints": "onde nome meio medo média médio aonde moeda anime mediano"}
   ]},
- {"id": "imperios", "district": "acores", "place": 6, "name": "Terceira", "title": "Impérios do Espírito Santo",
-  "picture": "pictures/imperios.jpg",
-  "fact": "Cada freguesia tem a sua capelinha colorida, o império. Nas festas distribui-se pão e carne por todos.",
-  "sets": [
-   {"letters": "CONVITE",
-    "grid": "DDDAAA DCDAAA CCCAEE CBFEEG BBFFEG BBFFGG",
-    "hints": "veio nove neto noite vinte cento ícone cinto convite"},
-   {"letters": "CORRETA",
-    "grid": "EEFFAA EEFAAA EDFFAA DDCCBB GDDCBB GGGCCB",
-    "hints": "arte erro caro toca certo terra carro certa corte troca terça tocar correta"}
-  ]},
- {"id": "santa-luzia", "district": "viana", "place": 1, "name": "Viana do Castelo", "title": "Santuário de Santa Luzia",
-  "picture": "pictures/santa-luzia.jpg",
+ {"id": "santa-luzia", "season": "verao", "district": "viana", "place": 1, "name": "Viana do Castelo", "title": "Santuário de Santa Luzia", "picture": "pictures/santa-luzia.jpg",
   "fact": "As obras começaram em 1904 e só acabaram em 1959. Lembra a basílica do Sacré-Coeur, em Paris.",
   "sets": [
    {"letters": "VOLTAR",
@@ -868,8 +719,7 @@
     "grid": "HHHFFF CHGFBB CCGGBB CCGEEB AAAEDD AAAEDD",
     "hints": "amor mata mato toma arma mora amar ator tomar trama marota"}
   ]},
- {"id": "ponte-de-lima", "district": "viana", "place": 2, "name": "Ponte de Lima", "title": "Ponte de Lima",
-  "picture": "pictures/ponte-de-lima.jpg",
+ {"id": "ponte-de-lima", "season": "verao", "district": "viana", "place": 2, "name": "Ponte de Lima", "title": "Ponte de Lima", "picture": "pictures/ponte-de-lima.jpg",
   "fact": "É a vila mais antiga de Portugal, com foral de 1125. Uma parte da ponte ainda é romana.",
   "sets": [
    {"letters": "TRAJETO",
@@ -879,8 +729,7 @@
     "grid": "GGFEEE GFFDDE GFDDBB AAHBBB AAHHCC AAAHCC",
     "hints": "arte cair tira rica cria reta acre cera certa terça ética citar receita"}
   ]},
- {"id": "agonia", "district": "viana", "place": 3, "name": "Romaria da Agonia", "title": "Trajes de Viana do Castelo",
-  "picture": "pictures/agonia.jpg",
+ {"id": "agonia", "season": "verao", "district": "viana", "place": 3, "name": "Romaria da Agonia", "title": "Trajes de Viana do Castelo", "picture": "pictures/agonia.webp",
   "fact": "A romaria faz-se à volta do dia 20 de agosto. As mulheres vestem o traje da terra e levam o ouro ao peito.",
   "sets": [
    {"letters": "MINHOTA",
@@ -890,8 +739,7 @@
     "grid": "CDDEEE CCDDEF CAAFFF BAAAHH BAAGGH BBBGGH",
     "hints": "onde dado onda dona dedo roda dano doar doer renda aonde ronda redonda"}
   ]},
- {"id": "garranos", "district": "viana", "place": 4, "name": "Garranos", "title": "Garranos da serra",
-  "picture": "pictures/garranos.jpg",
+ {"id": "garranos", "season": "verao", "district": "viana", "place": 4, "name": "Garranos", "title": "Garranos da serra", "picture": "pictures/garranos.jpg",
   "fact": "São cavalos pequenos, com menos de 1,35 metros, e vivem quase à solta nas serras do Minho.",
   "sets": [
    {"letters": "RELVADO",
@@ -901,8 +749,7 @@
     "grid": "HHHGAA HGGGAA BBBAAA FBBDDD FEEECD FFECCC",
     "hints": "arte tira reta ante neta terá teria inteira"}
   ]},
- {"id": "soajo", "district": "viana", "place": 5, "name": "Soajo", "title": "Espigueiros do Soajo",
-  "picture": "pictures/soajo.jpg",
+ {"id": "soajo", "season": "verao", "district": "viana", "place": 5, "name": "Soajo", "title": "Espigueiros do Soajo", "picture": "pictures/soajo.jpg",
   "fact": "Os espigueiros guardam o milho longe dos ratos e dos pássaros. As frestas deixam passar o vento para o secar.",
   "sets": [
    {"letters": "PRIVADO",
@@ -912,8 +759,7 @@
     "grid": "BBCCCD BBBCCD EEGDDD EEGGAA EFFGAA FFFAAA",
     "hints": "teor certo comer corte termo temer meter metro creme cometer"}
   ]},
- {"id": "moledo", "district": "viana", "place": 6, "name": "Moledo", "title": "Praia de Moledo",
-  "picture": "pictures/moledo.jpg",
+ {"id": "moledo", "season": "verao", "district": "viana", "place": 6, "name": "Moledo", "title": "Praia de Moledo", "picture": "pictures/moledo.jpg",
   "fact": "Na ilha em frente há um forte, a uns 200 metros da praia, com um poço de água doce no meio do mar.",
   "sets": [
    {"letters": "ENTORNA",
@@ -923,8 +769,7 @@
     "grid": "BBBFFF CBBAAF CCAAAF CCAAEE DDDGGE DDGGEE",
     "hints": "amor arte tema mato tempo parte porém perto tomar porta preto termo têmpora"}
   ]},
- {"id": "bom-jesus", "district": "braga", "place": 1, "name": "Bom Jesus", "title": "Bom Jesus do Monte, Braga",
-  "picture": "pictures/bom-jesus.jpg",
+ {"id": "bom-jesus", "season": "verao", "district": "braga", "place": 1, "name": "Bom Jesus", "title": "Bom Jesus do Monte, Braga", "picture": "pictures/bom-jesus.jpg",
   "fact": "São mais de 570 degraus até lá acima. Se te cansares, há um elevador de 1882 que ainda funciona a água.",
   "sets": [
    {"letters": "FOLGAR",
@@ -934,8 +779,7 @@
     "grid": "ACCCFF AACCEF AAAEEF BDDDEG BBDHHG BBHHGG",
     "hints": "arte erro ator rota raro rato reta teor terra torre reator"}
   ]},
- {"id": "guimaraes", "district": "braga", "place": 2, "name": "Guimarães", "title": "Castelo de Guimarães",
-  "picture": "pictures/guimaraes.jpg",
+ {"id": "guimaraes", "season": "verao", "district": "braga", "place": 2, "name": "Guimarães", "title": "Castelo de Guimarães", "picture": "pictures/guimaraes.jpg",
   "fact": "A condessa Mumadona Dias começou-o no século X. Diz a tradição que D. Afonso Henriques nasceu aqui.",
   "sets": [
    {"letters": "CRIACAO",
@@ -945,8 +789,7 @@
     "grid": "HHHFEE GHFFFE GGGBBE CAABBD CAAABD CCAADD",
     "hints": "cada acha ação cama chão moda moça dama coma chama machado"}
   ]},
- {"id": "galo", "district": "braga", "place": 3, "name": "Barcelos", "title": "Galo de Barcelos",
-  "picture": "pictures/galo.jpg",
+ {"id": "galo", "season": "verao", "district": "braga", "place": 3, "name": "Barcelos", "title": "Galo de Barcelos", "picture": "pictures/galo.webp",
   "fact": "Um peregrino acusado sem culpa disse que um galo assado ia cantar por ele. O galo cantou, e ele salvou-se.",
   "sets": [
    {"letters": "MILAGRE",
@@ -956,8 +799,7 @@
     "grid": "CCEDDD CFEEGD CFEGGG FFHHAA BBHHAA BBBAAA",
     "hints": "cara ação caro raça toca ator rota taça arco carta troca tocar atração"}
   ]},
- {"id": "lencos", "district": "braga", "place": 4, "name": "Vila Verde", "title": "Lenços dos namorados",
-  "picture": "pictures/lencos.jpg",
+ {"id": "lencos", "season": "verao", "district": "braga", "place": 4, "name": "Vila Verde", "title": "Lenços dos namorados", "picture": "pictures/lencos.jpg",
   "fact": "A rapariga bordava o lenço para o rapaz de quem gostava. Se ele o usasse em público, estavam a namorar.",
   "sets": [
    {"letters": "NAMORAR",
@@ -967,8 +809,7 @@
     "grid": "HHHFFF HGAAAF GGAAAD GBBADD BBEECD BEECCC",
     "hints": "nome amor cena mora caro moça ramo mano arco março comer menor carne romance"}
   ]},
- {"id": "arado", "district": "braga", "place": 5, "name": "Gerês", "title": "Cascata do Arado, Gerês",
-  "picture": "pictures/arado.jpg",
+ {"id": "arado", "season": "verao", "district": "braga", "place": 5, "name": "Gerês", "title": "Cascata do Arado, Gerês", "picture": "pictures/arado.webp",
   "fact": "A cascata fica no Parque Nacional da Peneda-Gerês, criado em 1971. É o único parque nacional do país.",
   "sets": [
    {"letters": "ROLANTE",
@@ -978,8 +819,7 @@
     "grid": "FFFDDD FEEDDA FEEAAA GGEAAA GCCBBB GCCCBB",
     "hints": "amor arte tema mato tomar termo temer meter metro aéreo teorema"}
   ]},
- {"id": "canicada", "district": "braga", "place": 6, "name": "Caniçada", "title": "Albufeira da Caniçada",
-  "picture": "pictures/canicada.jpg",
+ {"id": "canicada", "season": "verao", "district": "braga", "place": 6, "name": "Caniçada", "title": "Albufeira da Caniçada", "picture": "pictures/canicada.webp",
   "fact": "A barragem ficou pronta em 1955 e guarda aqui as águas do rio Cávado, entre as serras.",
   "sets": [
    {"letters": "PILOTAR",
@@ -989,8 +829,7 @@
     "grid": "BBCAAA BCCAAA BBCCDA FFEEDD FFEGDD FEEGGG",
     "hints": "nome amor arte tema então norte ontem tomar monte menor torna termo materno"}
   ]},
- {"id": "ribeira", "district": "porto", "place": 1, "name": "Ribeira do Porto", "title": "Ribeira e Ponte Luís I",
-  "picture": "pictures/ribeira.jpg",
+ {"id": "ribeira", "season": "verao", "district": "porto", "place": 1, "name": "Ribeira do Porto", "title": "Ribeira e Ponte Luís I", "picture": "pictures/ribeira.jpg",
   "fact": "A ponte abriu em 1886 e foi desenhada por Théophile Seyrig, antigo sócio de Eiffel. Tem dois tabuleiros.",
   "sets": [
    {"letters": "REMATE",
@@ -1000,8 +839,7 @@
     "grid": "AAABDD AEABDD AEBBBF CEEHFF CHHHGF CCCGGG",
     "hints": "nada cada cara anda raça cana arca andar dança nadar dançar"}
   ]},
- {"id": "clerigos", "district": "porto", "place": 2, "name": "Clérigos", "title": "Torre dos Clérigos",
-  "picture": "pictures/clerigos.jpg",
+ {"id": "clerigos", "season": "verao", "district": "porto", "place": 2, "name": "Clérigos", "title": "Torre dos Clérigos", "picture": "pictures/clerigos.jpg",
   "fact": "É obra do italiano Nicolau Nasoni e ficou pronta em 1763. São mais de 200 degraus até ao topo da torre.",
   "sets": [
    {"letters": "CLERIGO",
@@ -1011,8 +849,7 @@
     "grid": "FFFDDD FEEECD AAECCC AAAGGB HAAGGB HHHBBB",
     "hints": "cada cara amor ação cama arma mora moda caro março marca drama corda mordaça"}
   ]},
- {"id": "sao-joao", "district": "porto", "place": 3, "name": "São João", "title": "São João do Porto",
-  "picture": "pictures/sao-joao.jpg",
+ {"id": "sao-joao", "season": "verao", "district": "porto", "place": 3, "name": "São João", "title": "São João do Porto", "picture": "pictures/sao-joao.webp",
   "fact": "Na noite de São João toda a gente leva marteladas de plástico na cabeça. Antes usava-se alho-porro.",
   "sets": [
    {"letters": "MARTELO",
@@ -1022,8 +859,7 @@
     "grid": "HHHFFF HBBGFD BBBGGD AAEGDD AAEEEC AAACCC",
     "hints": "erro cair rico raio rica caro cria arco raro carro criar correia"}
   ]},
- {"id": "foz", "district": "porto", "place": 4, "name": "Foz do Douro", "title": "Farol de Felgueiras, Foz do Douro",
-  "picture": "pictures/foz.jpg",
+ {"id": "foz", "season": "verao", "district": "porto", "place": 4, "name": "Foz do Douro", "title": "Farol de Felgueiras, Foz do Douro", "picture": "pictures/foz.jpg",
   "fact": "O farol é de 1886 e feito de granito. No inverno, as ondas chegam a passar-lhe por cima.",
   "sets": [
    {"letters": "BALANCO",
@@ -1033,8 +869,7 @@
     "grid": "BBDDDE BCCCDE BBCFEE HHFFAA HGGFAA HGGAAA",
     "hints": "cada cara ação caro raça caça roda arco doar corda caçar caçador"}
   ]},
- {"id": "rabelos", "district": "porto", "place": 5, "name": "Barcos rabelos", "title": "Barcos rabelos no Douro",
-  "picture": "pictures/rabelos.jpg",
+ {"id": "rabelos", "season": "verao", "district": "porto", "place": 5, "name": "Barcos rabelos", "title": "Barcos rabelos no Douro", "picture": "pictures/rabelos.jpg",
   "fact": "Traziam as pipas de vinho do Porto rio abaixo até Gaia. Agora fazem uma regata no São João.",
   "sets": [
    {"letters": "REMADOR",
@@ -1044,8 +879,7 @@
     "grid": "BBBAAA GBBAAA GGEECA GEEDCC FFEDCC FFFDDD",
     "hints": "amor maio irmã raio maior irmão rádio norma ronda dominar"}
   ]},
- {"id": "senhor-da-pedra", "district": "porto", "place": 6, "name": "Senhor da Pedra", "title": "Capela do Senhor da Pedra",
-  "picture": "pictures/senhor-da-pedra.jpg",
+ {"id": "senhor-da-pedra", "season": "verao", "district": "porto", "place": 6, "name": "Senhor da Pedra", "title": "Capela do Senhor da Pedra", "picture": "pictures/senhor-da-pedra.jpg",
   "fact": "Está num rochedo da praia há mais de 250 anos. Antes dela, já se rezava aqui a deuses antigos.",
   "sets": [
    {"letters": "PERDOAR",
@@ -1055,8 +889,7 @@
     "grid": "FFBBBG FFBBGG FAAADG EAADDC EAADDC EEECCC",
     "hints": "nome meio neto mito noite ontem monte cento ícone cinto cimento"}
   ]},
- {"id": "mateus", "district": "vila-real", "place": 1, "name": "Mateus", "title": "Casa de Mateus, Vila Real",
-  "picture": "pictures/mateus.jpg",
+ {"id": "mateus", "season": "verao", "district": "vila-real", "place": 1, "name": "Mateus", "title": "Casa de Mateus, Vila Real", "picture": "pictures/mateus.jpg",
   "fact": "A casa é da primeira metade do século XVIII. Pensa-se que o desenho é de Nicolau Nasoni.",
   "sets": [
    {"letters": "FORMAL",
@@ -1066,8 +899,7 @@
     "grid": "DDEEEF DCCEFF DCCGGF BBCAGG BAAAHH BBAAHH",
     "hints": "tiro tira raio agir gato ator rota giro grito trigo trago grato grita artigo"}
   ]},
- {"id": "chaves", "district": "vila-real", "place": 2, "name": "Chaves", "title": "Ponte romana de Chaves",
-  "picture": "pictures/chaves.jpg",
+ {"id": "chaves", "season": "verao", "district": "vila-real", "place": 2, "name": "Chaves", "title": "Ponte romana de Chaves", "picture": "pictures/chaves.jpg",
   "fact": "Os Romanos fizeram-na há quase 2 mil anos, e ainda se passa por ela a pé.",
   "sets": [
    {"letters": "LIGACAO",
@@ -1077,19 +909,7 @@
     "grid": "AAAEBB AAEEBB AAEFHB DDFFHH CDDFHG CCCGGG",
     "hints": "ação copa cama peça capa mapa moça coma maçã campo época poema campeão"}
   ]},
- {"id": "vindima", "district": "vila-real", "place": 3, "name": "Vindima", "title": "Vindima no Douro",
-  "picture": "pictures/vindima.jpg",
-  "fact": "No Douro, a vindima começa em setembro e pode ir até outubro. As uvas cortam-se à mão, socalco a socalco.",
-  "sets": [
-   {"letters": "BACELAR",
-    "grid": "FFBCCC FEBBBC FEEBDD AAEGDD AAGGGH AAAHHH",
-    "hints": "cara área real bela cala raça bala acre cela clara árabe calar bacelar"},
-   {"letters": "PALACIO",
-    "grid": "AABBFF AAABBF AAEBGF CEEGGG CCEDHH CDDDHH",
-    "hints": "ação copa capa cala cola pico laço palco cópia lição placa palácio"}
-  ]},
- {"id": "fisgas", "district": "vila-real", "place": 4, "name": "Alvão", "title": "Fisgas de Ermelo",
-  "picture": "pictures/fisgas.jpg",
+ {"id": "fisgas", "season": "verao", "district": "vila-real", "place": 4, "name": "Alvão", "title": "Fisgas de Ermelo", "picture": "pictures/fisgas.jpg",
   "fact": "O rio Olo cai aqui uns 200 metros, de degrau em degrau. É uma das maiores quedas de água de Portugal.",
   "sets": [
    {"letters": "MEDONHA",
@@ -1099,8 +919,7 @@
     "grid": "BBGGGH BBGFHH CBFFFH CCCAEE DDAAAE DDAAAE",
     "hints": "irmã meia mina mini mira maré anime mineira"}
   ]},
- {"id": "douro", "district": "vila-real", "place": 5, "name": "Douro", "title": "Socalcos do Douro, Pinhão",
-  "picture": "pictures/douro.jpg",
+ {"id": "douro", "season": "verao", "district": "vila-real", "place": 5, "name": "Douro", "title": "Socalcos do Douro, Pinhão", "picture": "pictures/douro.jpg",
   "fact": "A região foi demarcada em 1756 para proteger o vinho do Porto. É Património Mundial desde 2001.",
   "sets": [
    {"letters": "DIRECAO",
@@ -1110,8 +929,7 @@
     "grid": "AAABBC AAABCC AGGBBC HGFFFD HGEEFD HHEEDD",
     "hints": "arte tema irmã meia tira meta mina reta ante teria mentira"}
   ]},
- {"id": "bisalhaes", "district": "vila-real", "place": 6, "name": "Bisalhães", "title": "Barro preto de Bisalhães",
-  "picture": "pictures/bisalhaes.jpg",
+ {"id": "bisalhaes", "season": "verao", "district": "vila-real", "place": 6, "name": "Bisalhães", "title": "Barro preto de Bisalhães", "picture": "pictures/bisalhaes.jpg",
   "fact": "O barro sai preto do forno. A UNESCO distinguiu esta arte em 2016, para que não se perca.",
   "sets": [
    {"letters": "MATERIA",
@@ -1121,8 +939,7 @@
     "grid": "FFAABB FFAABB FAAAGB EDDGGG EDDDCC EEECCC",
     "hints": "onde onda dona roda renda aonde negar grade gorda ronda engorda"}
   ]},
- {"id": "braganca", "district": "braganca", "place": 1, "name": "Bragança", "title": "Castelo de Bragança",
-  "picture": "pictures/braganca.jpg",
+ {"id": "braganca", "season": "verao", "district": "braganca", "place": 1, "name": "Bragança", "title": "Castelo de Bragança", "picture": "pictures/braganca.jpg",
   "fact": "A torre tem mais de 30 metros. A Torre da Princesa, ao lado, tem a sua lenda de amor.",
   "sets": [
    {"letters": "CANTAO",
@@ -1132,8 +949,7 @@
     "grid": "BAAACC BBAACC EBBACH EEGGGH EDGFHH DDDFFF",
     "hints": "cara ação caro cala raça arco cola laço claro clara calor calar colar alocar"}
   ]},
- {"id": "mirandela", "district": "braganca", "place": 2, "name": "Mirandela", "title": "Ponte de Mirandela",
-  "picture": "pictures/mirandela.jpg",
+ {"id": "mirandela", "season": "verao", "district": "braganca", "place": 2, "name": "Mirandela", "title": "Ponte de Mirandela", "picture": "pictures/mirandela.jpg",
   "fact": "Os arcos não são todos iguais. São mais de 230 metros de pedra sobre o rio Tua, só para quem anda a pé.",
   "sets": [
    {"letters": "COMPRAR",
@@ -1143,19 +959,7 @@
     "grid": "AAAHHH AAABGH ABBBGG CBFFGD CFFEDD CCEEED",
     "hints": "amor maio irmã arma raio mora amar ramo raro maior irmão morar armário"}
   ]},
- {"id": "caretos", "district": "braganca", "place": 3, "name": "Podence", "title": "Caretos de Podence",
-  "picture": "pictures/caretos.jpg",
-  "fact": "Os fatos são de franjas de lã e levam chocalhos à cintura. No Carnaval correm a aldeia a chocalhar quem passa.",
-  "sets": [
-   {"letters": "MATRACA",
-    "grid": "BBBAAA HBBAAA HHEEDA GHEDDD GGEFCC GFFFCC",
-    "hints": "cara cama mata arma amar raça taça maçã arca marca carta trama matraca"},
-   {"letters": "CREDITO",
-    "grid": "CCFAAA CGFAAA CGFFEA GGBBEE HBBBED HHHDDD",
-    "hints": "cedo tiro doce dito rico trio doer teor certo corte terço credo crédito"}
-  ]},
- {"id": "douro-internacional", "district": "braganca", "place": 4, "name": "Miranda do Douro", "title": "Arribas do Douro",
-  "picture": "pictures/douro-internacional.jpg",
+ {"id": "douro-internacional", "season": "verao", "district": "braganca", "place": 4, "name": "Miranda do Douro", "title": "Arribas do Douro", "picture": "pictures/douro-internacional.jpg",
   "fact": "O Douro corre entre arribas altíssimas e faz de fronteira com Espanha. Aqui vivem grifos e cegonhas-pretas.",
   "sets": [
    {"letters": "CAVERNA",
@@ -1165,8 +969,7 @@
     "grid": "AAAGGG AAFGHH AAFFHH DDFEEB CDDEBB CCCEBB",
     "hints": "cena cair rico raio rica caro cria arco acre reino carne ícone cenário"}
   ]},
- {"id": "rio-de-onor", "district": "braganca", "place": 5, "name": "Rio de Onor", "title": "Rio de Onor",
-  "picture": "pictures/rio-de-onor.jpg",
+ {"id": "rio-de-onor", "season": "verao", "district": "braganca", "place": 5, "name": "Rio de Onor", "title": "Rio de Onor", "picture": "pictures/rio-de-onor.webp",
   "fact": "A fronteira passa pelo meio: metade da aldeia é portuguesa, metade é espanhola. O forno é de todos.",
   "sets": [
    {"letters": "ERMITAO",
@@ -1176,8 +979,7 @@
     "grid": "FFFDBB FFDDBB GGGDDB EGAACC EEAAAC EEAACC",
     "hints": "tiro rico neto trio noite certo norte corte reino cento ícone terço incerto"}
   ]},
- {"id": "pauliteiros", "district": "braganca", "place": 6, "name": "Pauliteiros", "title": "Pauliteiros de Miranda",
-  "picture": "pictures/pauliteiros.jpg",
+ {"id": "pauliteiros", "season": "verao", "district": "braganca", "place": 6, "name": "Pauliteiros", "title": "Pauliteiros de Miranda", "picture": "pictures/pauliteiros.webp",
   "fact": "São oito dançadores, cada um com dois paus. A música é de gaita-de-foles, caixa e bombo.",
   "sets": [
    {"letters": "PERNADA",
@@ -1187,8 +989,7 @@
     "grid": "EEEGGF DDEGGF DDEFFF DCCAAA BBCCAA BBBCAA",
     "hints": "arte obra boca cabo certo certa corte troca obter terça tocar bater coberta"}
   ]},
- {"id": "guarda", "district": "guarda", "place": 1, "name": "Guarda", "title": "Sé da Guarda",
-  "picture": "pictures/guarda.jpg",
+ {"id": "guarda", "season": "verao", "district": "guarda", "place": 1, "name": "Guarda", "title": "Sé da Guarda", "picture": "pictures/guarda.jpg",
   "fact": "É a cidade mais alta de Portugal, a 1056 metros. Chamam-lhe forte, farta, fria, fiel e formosa.",
   "sets": [
    {"letters": "ENTOAR",
@@ -1198,8 +999,7 @@
     "grid": "BBEEED BBEDDD BGGGHH AAAGHH AAFFCC AFFCCC",
     "hints": "cara área raça acre arca cera árabe acabe cabaré"}
   ]},
- {"id": "almeida", "district": "guarda", "place": 2, "name": "Almeida", "title": "Fortaleza de Almeida",
-  "picture": "pictures/almeida.jpg",
+ {"id": "almeida", "season": "verao", "district": "guarda", "place": 2, "name": "Almeida", "title": "Fortaleza de Almeida", "picture": "pictures/almeida.jpg",
   "fact": "Vista do ar, a muralha parece uma estrela. Começou a ser construída em 1641.",
   "sets": [
    {"letters": "TRACADO",
@@ -1209,8 +1009,7 @@
     "grid": "EDDDBB EEDBBC FEGBCC FFGAAC FHGGAA HHHAAA",
     "hints": "cara área ação caro raça arco cego acre grão agora graça cargo carga geração"}
   ]},
- {"id": "cao", "district": "guarda", "place": 3, "name": "Cão da Serra", "title": "Cão da Serra da Estrela",
-  "picture": "pictures/cao.jpg",
+ {"id": "cao", "season": "verao", "district": "guarda", "place": 3, "name": "Cão da Serra", "title": "Cão da Serra da Estrela", "picture": "pictures/cao.webp",
   "fact": "É uma das raças mais antigas da Península. Protege os rebanhos dos lobos e dos ladrões.",
   "sets": [
    {"letters": "GUARDIA",
@@ -1220,19 +1019,7 @@
     "grid": "CCGEEE CCGGEF HHGFFF BHAAAD BHAAAD BBBADD",
     "hints": "cara área cima irmã cama meia cair arma rica acima marca areia maceira"}
   ]},
- {"id": "estrela", "district": "guarda", "place": 4, "name": "Serra da Estrela", "title": "Neve na Serra da Estrela",
-  "picture": "pictures/estrela.jpg",
-  "fact": "O ponto mais alto tem 1993 metros. Fizeram lá uma torre de pedra para chegar aos 2000.",
-  "sets": [
-   {"letters": "GRANIZO",
-    "grid": "HHGCCC HGGCBB HFGBBB FFDDAA FEDDAA EEEAAA",
-    "hints": "zona raio agir raiz giro gira grão nora nariz gozar granizo"},
-   {"letters": "NORDICA",
-    "grid": "DDDHHH EEDHBB EAAABB EAAFGB CAAFGG CCCFFG",
-    "hints": "cair rico raio rica onda caro cria dona dica rádio ácido corda caído nórdica"}
-  ]},
- {"id": "zezere", "district": "guarda", "place": 5, "name": "Manteigas", "title": "Vale do Zêzere, Manteigas",
-  "picture": "pictures/zezere.jpg",
+ {"id": "zezere", "season": "verao", "district": "guarda", "place": 5, "name": "Manteigas", "title": "Vale do Zêzere, Manteigas", "picture": "pictures/zezere.jpg",
   "fact": "Um glaciar desenhou este vale em forma de U. Quando o gelo derreteu, ficou o rio Zêzere.",
   "sets": [
    {"letters": "PERDIDA",
@@ -1242,8 +1029,7 @@
     "grid": "EDDDBB EEEDBB EAADBG FAAAGG FAACCG FFFCCC",
     "hints": "nome além alto tema então ontem monte metal lento manto lamento"}
   ]},
- {"id": "queijo", "district": "guarda", "place": 6, "name": "Queijo da Serra", "title": "Queijo Serra da Estrela",
-  "picture": "pictures/queijo.jpg",
+ {"id": "queijo", "season": "verao", "district": "guarda", "place": 6, "name": "Queijo da Serra", "title": "Queijo Serra da Estrela", "picture": "pictures/queijo.webp",
   "fact": "É feito com leite de ovelha e flor de cardo. Fica a curar pelo menos 60 dias.",
   "sets": [
    {"letters": "COALHAR",
@@ -1253,8 +1039,7 @@
     "grid": "FFFAAA FFEEAA GGEEAA GGECBB DDCCBB DDDCCB",
     "hints": "para área arte data parte tarde perda padre pedra etapa preta prata trepada"}
   ]},
- {"id": "viseu", "district": "viseu", "place": 1, "name": "Viseu", "title": "Sé de Viseu",
-  "picture": "pictures/viseu.jpg",
+ {"id": "viseu", "season": "verao", "district": "viseu", "place": 1, "name": "Viseu", "title": "Sé de Viseu", "picture": "pictures/viseu.webp",
   "fact": "As abóbadas são do tempo dos Descobrimentos. O pintor Grão Vasco trabalhou para esta Sé.",
   "sets": [
    {"letters": "MERITO",
@@ -1264,8 +1049,7 @@
     "grid": "BCCCHH BBCHHG BBCGGG DDEEEA FDDEAA FFFAAA",
     "hints": "obra tiro tira raio ator rota rato trio tribo botar órbita"}
   ]},
- {"id": "remedios", "district": "viseu", "place": 2, "name": "Lamego", "title": "Santuário dos Remédios, Lamego",
-  "picture": "pictures/remedios.jpg",
+ {"id": "remedios", "season": "verao", "district": "viseu", "place": 2, "name": "Lamego", "title": "Santuário dos Remédios, Lamego", "picture": "pictures/remedios.webp",
   "fact": "São 686 degraus até ao santuário. A obra começou em 1750 e só acabou em 1905.",
   "sets": [
    {"letters": "DEVOTAR",
@@ -1275,8 +1059,7 @@
     "grid": "CCCGGG DCHGFF DDHHHF EDBBAF EEBAAA EBBAAA",
     "hints": "amor mora caro moça ramo arco coma acre maré cerca março comer cerco começar"}
   ]},
- {"id": "sao-mateus", "district": "viseu", "place": 3, "name": "Feira de São Mateus", "title": "Feira de São Mateus, Viseu",
-  "picture": "pictures/sao-mateus.jpg",
+ {"id": "sao-mateus", "season": "verao", "district": "viseu", "place": 3, "name": "Feira de São Mateus", "title": "Feira de São Mateus, Viseu", "picture": "pictures/sao-mateus.jpg",
   "fact": "D. João I criou esta feira em 1392. Já lá vão mais de 600 anos de festa em Viseu.",
   "sets": [
    {"letters": "RODINHA",
@@ -1286,8 +1069,7 @@
     "grid": "DDBBCC DDBBEC HHHBEC HAAEEF AAAGFF AAGGGF",
     "hints": "cada cara área cair rica cria raça dica acre areia cadeira"}
   ]},
- {"id": "dao", "district": "viseu", "place": 4, "name": "Dão", "title": "Vinhas do Dão",
-  "picture": "pictures/dao.jpg",
+ {"id": "dao", "season": "verao", "district": "viseu", "place": 4, "name": "Dão", "title": "Vinhas do Dão", "picture": "pictures/dao.webp",
   "fact": "A região foi demarcada em 1908. As serras à volta protegem as vinhas do vento do mar.",
   "sets": [
    {"letters": "COLHIDA",
@@ -1297,8 +1079,7 @@
     "grid": "DBBBCC DDDBCC GHHBEE GGHEEA GFHAAA FFFAAA",
     "hints": "real arte cena nela tela anel reta acre ante certa terça carne letra central"}
   ]},
- {"id": "pena-aldeia", "district": "viseu", "place": 5, "name": "Aldeia da Pena", "title": "Aldeia da Pena, São Pedro do Sul",
-  "picture": "pictures/pena-aldeia.jpg",
+ {"id": "pena-aldeia", "season": "verao", "district": "viseu", "place": 5, "name": "Aldeia da Pena", "title": "Aldeia da Pena, São Pedro do Sul", "picture": "pictures/pena-aldeia.jpg",
   "fact": "Chamam-lhe a aldeia onde o morto matou o vivo: num funeral, o caixão caiu em cima de quem o levava.",
   "sets": [
    {"letters": "APERTAO",
@@ -1308,15 +1089,1514 @@
     "grid": "EEEDDD EAAGDD EAAGGG FAAABB FFCCBB FFCCCB",
     "hints": "lado cair rico raio claro rádio lidar calor lição ácido colar loira cordial"}
   ]},
- {"id": "lazarim", "district": "viseu", "place": 6, "name": "Lazarim", "title": "Máscaras de Lazarim",
-  "picture": "pictures/lazarim.jpg",
-  "fact": "As máscaras são de madeira de amieiro. No Entrudo leem-se testamentos cheios de graça sobre toda a gente.",
+ {"id": "barra", "season": "verao", "district": "aveiro", "place": 6, "name": "Barra", "title": "Praia da Barra", "replaces": "carnaval", "picture": "pictures/barra.webp",
+  "fact": "O farol tem 62 metros de altura.",
   "sets": [
-   {"letters": "VAMPIRO",
-    "grid": "BBBAAA BBGAAA CCGGFA CCGFFF CDDEFE DDDEEE",
-    "hints": "amor maio pior irmã maior irmão prova primo vapor impor vampiro"},
-   {"letters": "TRAGICO",
-    "grid": "FEEGGG FFEGDD FFEEDD AACCCD AACBCB AAABBB",
-    "hints": "tiro cair rico tira troca cargo tocar grito citar trigo trago grato trágico"}
+   {"letters": "EMPATAR",
+    "grid": "AAADDE AADDDE AACEEE BCCFFF BCCFGG BBBFGG",
+    "hints": "para área arte tema parte matar etapa preta prata marta trama empatar"},
+   {"letters": "TEORICA",
+    "grid": "CCCAAA CBBBAA CDBBAA DDEFGG DDEFGG EEEFFF",
+    "hints": "arte tiro cair rico certo certa corte troca terça tocar ética citar teórica"}
+  ]},
+ {"id": "canoagem", "season": "verao", "district": "coimbra", "place": 5, "name": "Mondego", "title": "Canoagem no Mondego", "replaces": "queima", "picture": "pictures/canoagem.webp",
+  "fact": "Na descida do Mondego, as canoas saem de Penacova e vão com a corrente até Coimbra.",
+  "sets": [
+   {"letters": "APONTAR",
+    "grid": "EEEFFF DEEGGF DDAGGF DDAAAB CCAAAB CCCBBB",
+    "hints": "para nota ator rota porta torna ponta prata prato parto notar tropa apontar"},
+   {"letters": "TORCIDA",
+    "grid": "EEECCC EEDCBB GGDCBB GDDDAB GFFAAA FFFAAA",
+    "hints": "toda tiro cair dito rádio troca tocar ácido corda citar caído odiar torcida"}
+  ]},
+ {"id": "praia-nazare", "season": "verao", "district": "leiria", "place": 2, "name": "Nazaré", "title": "Praia da Nazaré", "replaces": "nazare", "picture": "pictures/praia-nazare.webp",
+  "fact": "As barracas de praia ficam em filas, viradas umas para as outras e não para o mar.",
+  "sets": [
+   {"letters": "PASSEIO",
+    "grid": "DDCCCB DDECBB FEEGBB FFEGAA HFGGAA HHHAAA",
+    "hints": "isso essa após pois sopa seio sapo posse passeio"},
+   {"letters": "CARATER",
+    "grid": "CDDDEE CCCDEE HBBFFF HHBBFA HGBAAA GGGAAA",
+    "hints": "cara área arte raça taça crer reta acre rara terra certa carta terça caráter"}
+  ]},
+ {"id": "pego", "season": "verao", "district": "castelo-branco", "place": 5, "name": "Penha Garcia", "title": "Praia do Pego, Penha Garcia", "replaces": "cerejeiras", "picture": "pictures/pego.webp",
+  "fact": "Um açude segura aqui a água do rio Ponsul e faz um lago bom para nadar nos dias quentes.",
+  "sets": [
+   {"letters": "ESCUTAR",
+    "grid": "FFFCCC EFFCBB EEECBB GEDDAB GGDAAA GDDAAA",
+    "hints": "três usar arte trás estar certa terça césar secar cesta turca escutar"},
+   {"letters": "COLEIRA",
+    "grid": "BBBAAA BBEDAA EEEDAA FEDDDC FFGGCC FFGGCC",
+    "hints": "real cair rico leão claro calor lição colar loira coral licor loiça coleira"}
+  ]},
+ {"id": "marinha", "season": "verao", "district": "faro", "place": 5, "name": "Praia da Marinha", "title": "Praia da Marinha", "replaces": "sao-vicente", "picture": "pictures/marinha.webp",
+  "fact": "Os Sete Vales Suspensos são um caminho de 6 quilómetros pelas falésias, que liga a Marinha a outras praias.",
+  "sets": [
+   {"letters": "OCULTAR",
+    "grid": "DDDBBB DGGGBB DEGCCC EEECCA FEFAAA FFFAAA",
+    "hints": "alto luta auto caro outra claro autor troca tocar lutar calor louca ocultar"},
+   {"letters": "IMORTAL",
+    "grid": "BBBAAA BCCCAA BDCCAA DDDEEF DGEEEF GGGFFF",
+    "hints": "amor alto maio irmã maior irmão tomar moral ótima morta ritmo loira imortal"}
+  ]},
+ {"id": "porto-santo", "season": "verao", "district": "madeira", "place": 6, "name": "Porto Santo", "title": "Praia do Porto Santo", "replaces": "flor", "picture": "pictures/porto-santo.webp",
+  "fact": "O areal dourado do Porto Santo tem cerca de nove quilómetros.",
+  "sets": [
+   {"letters": "ESCAPAR",
+    "grid": "BBCCCD BBBCCD GGGDDD GFEEAA FFEEAA FFEAAA",
+    "hints": "para cara área peça praça casar césar perca persa secar pesar escapar"},
+   {"letters": "ADENTRO",
+    "grid": "DDEBBB DDEEBB DCCEEG AACCGG AACFFG AAAFFF",
+    "hints": "onde toda arte nota então tarde norte torna renda aonde notar ronda adentro"}
+  ]},
+ {"id": "biscoitos", "season": "verao", "district": "acores", "place": 6, "name": "Biscoitos", "title": "Piscinas naturais dos Biscoitos", "replaces": "imperios", "picture": "pictures/biscoitos.webp",
+  "fact": "As piscinas são de lava. Ficam na costa norte da ilha Terceira.",
+  "sets": [
+   {"letters": "ROBUSTA",
+    "grid": "AAABBB AAABBC ADDDCC EDGDCC EEGFFF EEGGFF",
+    "hints": "usar obra trás auto outra autor sabor bruto botar astro robusta"},
+   {"letters": "MATADOR",
+    "grid": "DDEEFF DDEFFG CDEEFG CCCAGG CBBAAA BBBAAA",
+    "hints": "toda amor data mata tomar matar morta drama marta trama matador"}
+  ]},
+ {"id": "pedras-salgadas", "season": "verao", "district": "vila-real", "place": 3, "name": "Pedras Salgadas", "title": "Parque de Pedras Salgadas", "replaces": "vindima", "picture": "pictures/pedras-salgadas.webp",
+  "fact": "O parque tem 20 hectares, com fontes históricas, um lago e trilhos entre as árvores.",
+  "sets": [
+   {"letters": "TERMINO",
+    "grid": "HGFFFE HGGGFE HHDDEE AADDCC AAABBC AABBBC",
+    "hints": "nome meio tiro trem neto mito trio item teor noite morte norte ontem término"},
+   {"letters": "ACEITAR",
+    "grid": "AACCCD AAACDD AAHHDE GGGHEE GBBHFE BBBFFF",
+    "hints": "cara área arte cair tira rica cria raça taça certa carta terça areia aceitar"}
+  ]},
+ {"id": "azibo", "season": "verao", "district": "braganca", "place": 3, "name": "Azibo", "title": "Praia do Azibo", "replaces": "caretos", "picture": "pictures/azibo.webp",
+  "fact": "A água da praia da Fraga da Pegada costuma passar dos 22 graus.",
+  "sets": [
+   {"letters": "CASEIRO",
+    "grid": "FEEECC FFGEDC FGGGDC AAHHDD AAHHBB AAABBB",
+    "hints": "sair cair rosa rico raio rica caro cria arco coisa sério crise césar caseiro"},
+   {"letters": "TALENTO",
+    "grid": "GHHAAA GGHHAA GEFFAA EEFCCC EDFBBC DDDBBB",
+    "hints": "alto nota nela tela leão neto teto anel ante então tanto total lento talento"}
+  ]},
+ {"id": "loriga", "season": "verao", "district": "guarda", "place": 4, "name": "Loriga", "title": "Praia fluvial de Loriga", "replaces": "estrela", "picture": "pictures/loriga.webp",
+  "fact": "A praia fica num antigo vale glaciar. Alguns dos blocos de pedra foram trazidos pelo gelo.",
+  "sets": [
+   {"letters": "ENCOSTA",
+    "grid": "CEEEBB CCEBBB CDDHHH AADGGH AADGFF AAAGFF",
+    "hints": "nota cena neto toca ante cota sena tona cano então conta nesta costa encosta"},
+   {"letters": "COMBATE",
+    "grid": "AAADGG AADDEG AADEEG CCCFEH BBCFFH BBBFHH",
+    "hints": "boca tema cabo mato toma meta toca moça coma batom combate"}
+  ]},
+ {"id": "ecopista", "season": "verao", "district": "viseu", "place": 6, "name": "Ecopista", "title": "Ecopista do Dão", "replaces": "lazarim", "picture": "pictures/ecopista.webp",
+  "fact": "Vai de Santa Comba Dão a Viseu, em 49 quilómetros. O piso é azul, depois verde e, em Viseu, vermelho.",
+  "sets": [
+   {"letters": "MOCHILA",
+    "grid": "CCCAAA CDDDAA CEDDAA BEEFFG BEEFFG BBBFGG",
+    "hints": "maio cima ilha chão clima lição milho macho limão loiça mochila"},
+   {"letters": "ORIUNDA",
+    "grid": "BBBGGG BBFFFG CCFAAA CCFAAA CDDEEA DDDEEE",
+    "hints": "raio onda dura dona união rádio áudio odiar ronda oriunda"}
+  ]},
+ {"id": "lagar-outono", "season": "outono", "district": "vila-real", "place": 1, "name": "Lagar do Douro", "title": "Pisa das uvas no Douro", "picture": "pictures/lagar-outono.webp",
+  "fact": "As uvas pisam-se descalço, em lagares de granito, muitas vezes ao som da concertina.",
+  "sets": [
+   {"letters": "ACORDEAO",
+    "grid": "BBBCAAA BBCCAAA BFGCCAA FFGGEEE DFGIIIE DHHHIJE DDDHJJJ",
+    "hints": "cada cara área ação cedo doce caro raça coroa corda credo acordo reação oração recado acordeão"},
+   {"letters": "COMPARAR",
+    "grid": "FGGGEEE FFGIEED CFCIIDD CCCIHDD AAABHHH AAABBJJ AABBBJJ",
+    "hints": "para cara amor ação copa cama capa mapa março campo carro parar marca praça compra marcar comparar"}
+  ]},
+ {"id": "chaves-outono", "season": "outono", "district": "vila-real", "place": 2, "name": "Chaves", "title": "Ponte romana de Chaves", "picture": "pictures/chaves-outono.webp",
+  "fact": "As duas colunas da ponte têm inscrições do tempo dos Romanos.",
+  "sets": [
+   {"letters": "MEDIEVAL",
+    "grid": "AAABBJJ AABBBJJ AAABCII DDCCCIH DDFFCIH DEEFGHH EEEFGGG",
+    "hints": "vida além dela vale leva meia vila lima média ideal email deviam medieval"},
+   {"letters": "CAMINHAR",
+    "grid": "BBBDDEE CBBDEEE CBDDJJJ CCCIIIJ GGHHIAA GHHFAAA GFFFAAA",
+    "hints": "cara acha cima irmã cama cair arma rica minha manhã acima chama china marca chamar rainha marcha caminhar"}
+  ]},
+ {"id": "mateus-outono", "season": "outono", "district": "vila-real", "place": 3, "name": "Mateus", "title": "Casa de Mateus, Vila Real", "picture": "pictures/mateus-outono.webp",
+  "fact": "À beira do lago há uma escultura de João Cutileiro, e ali perto uma mata de castanheiros e carvalhos.",
+  "sets": [
+   {"letters": "MORDOMIA",
+    "grid": "FFGGGJJ EFFGHHJ EEEHHIJ EDDDIII CDDBAAA CCBBBAA CCBBAAA",
+    "hints": "amor maio modo irmã raio ódio mora moda maior irmão rádio odiar marido mordomia"},
+   {"letters": "INFORMAR",
+    "grid": "BBIIAAA BBHIAAA BBHIAJA DDHHJJJ CDDGGGF CCDEEGF CCEEEFF",
+    "hints": "fora amor maio irmã frio raio mora fria forma maior irmão morar norma firma formar informar"}
+  ]},
+ {"id": "fisgas-outono", "season": "outono", "district": "vila-real", "place": 4, "name": "Alvão", "title": "Fisgas de Ermelo", "picture": "pictures/fisgas-outono.webp",
+  "fact": "O trilho das Fisgas começa em Ermelo, uma aldeia de casas de xisto e ardósia.",
+  "sets": [
+   {"letters": "VIBRANTE",
+    "grid": "AAAHHHJ AAAGHJJ AAFGGIJ FFFGIII EEDDBBB EEDCCCB EDDCCBB",
+    "hints": "arte tira anti vira nave reta beta ante bater vinte verba evitar enviar vibrante"},
+   {"letters": "RADIACAO",
+    "grid": "IIIJAAA HHIJAAA HGJJDAA HGBBDDD EGGBBDC EEFBBCC EEFFFCC",
+    "hints": "cada cara ação cair rico raio rica caro rádio ácido corda caído odiar criado criada adição radiação"}
+  ]},
+ {"id": "vindima-outono", "season": "outono", "district": "vila-real", "place": 5, "name": "Vindima", "title": "Vindima no Douro", "picture": "pictures/vindima-outono.webp",
+  "fact": "Vindima-se muitas vezes ao nascer do sol, para fugir ao calor. Em outubro, as noites já arrefecem depressa.",
+  "sets": [
+   {"letters": "COLHEITA",
+    "grid": "BBCCDDD BBCCCDD BBHHGGG IHHFFFG IIJJFAA EIEJAAA EEEJAAA",
+    "hints": "alto ilha chão tela leão toca cola cela hotel cheio cheia lição ética chato aceito colheita"},
+   {"letters": "CONTAGEM",
+    "grid": "AABBBEE AAABBEE AAACBEF JJCCCFF IJJCGFD IHHHGDD IIHGGDD",
+    "hints": "nome tema nota cena mato toma gato meta então conta ontem monte canto cento menção contagem"}
+  ]},
+ {"id": "bisalhaes-outono", "season": "outono", "district": "vila-real", "place": 6, "name": "Bisalhães", "title": "Barro preto de Bisalhães", "picture": "pictures/bisalhaes-outono.webp",
+  "fact": "A louça coze em fornos abertos na terra, com giesta e caruma. É a terra escura que lhe dá a cor preta.",
+  "sets": [
+   {"letters": "CERAMICA",
+    "grid": "HHEEEJJ HIEEGJJ HIFGGCC IIFFGCC AAFDBBC AAADDBB AAADDBB",
+    "hints": "cara área cima irmã cama meia cair arma cerca acima crime marca areia caçar acerca cerâmica"},
+   {"letters": "REDENCAO",
+    "grid": "AAAHHII AAAGHHI AAGGEJI CCGEEJJ BCCEEJD BBCFDDD BBBFFFD",
+    "hints": "onde cedo cena doce onda caro dona roda carne renda aonde aéreo corda conde doença recado redenção"}
+  ]},
+ {"id": "douro-outono", "season": "outono", "district": "vila-real", "place": 7, "name": "Douro", "title": "Socalcos do Douro, Pinhão", "picture": "pictures/douro-outono.webp",
+  "fact": "No outono, as vinhas parecem escadas coloridas a subir do rio.",
+  "sets": [
+   {"letters": "DEGUSTAR",
+    "grid": "GGEEJJJ GHEEEIJ GHFIIID HHFFFDD AAABBDD AAABBCC AABBCCC",
+    "hints": "três duas usar arte trás grau dura reta estar tarde adeus deusa grade detrás degustar"},
+   {"letters": "OPERACAO",
+    "grid": "AAACBBB AAACBBB AACCCDD EEIIIDD EEEIGDF JJHGGGF JJHHHFF",
+    "hints": "para cara área ação copa peça capa caro corpo época preço praça opção coroa reação oração porção operação"}
+  ]},
+ {"id": "braganca-outono", "season": "outono", "district": "braganca", "place": 1, "name": "Bragança", "title": "Castelo de Bragança", "picture": "pictures/braganca-outono.webp",
+  "fact": "Desde 1936, a torre de menagem guarda o Museu Militar, com armaduras, espadas e documentos.",
+  "sets": [
+   {"letters": "CASTELAO",
+    "grid": "CCCEEEH CFIEEHH CFIIIJH FFGGJJJ DGGBAAA DDBBBAA DDBBAAA",
+    "hints": "alto ação sala alta tela leão cala toca costa casal salão acaso lesão atlas escola castelão"},
+   {"letters": "EXTRACAO",
+    "grid": "EEEIAAA EEIIAAA HJJIABA HHJJBBB HGGGBCB DDGFFCC DDDFFCC",
+    "hints": "cara área ação arte caro raça toca ator certo certa corte carta troca terça cartão reação acerto extração"}
+  ]},
+ {"id": "mirandela-outono", "season": "outono", "district": "braganca", "place": 2, "name": "Mirandela", "title": "Ponte de Mirandela", "picture": "pictures/mirandela-outono.webp",
+  "fact": "O Tua parece um espelho: nele se veem a Ponte Velha, o centro histórico e os jardins.",
+  "sets": [
+   {"letters": "OLIVEIRA",
+    "grid": "JJDDDCC JBBDDCC JBBFFFC IBBFGGG IIAAAEG HIAAAEE HHHAAEE",
+    "hints": "real vale veio leva vila alvo leão raio levar livre valor verão valer loira vieira alívio oliveira"},
+   {"letters": "CARTORIO",
+    "grid": "EEEDHHH EEDDJHI GGDDJII GAAAJJI GAAACCB FAACCBB FFFCBBB",
+    "hints": "oito tiro cair rico tira raio rica caro carro tirar criar troca tocar coroa cortar trocar cartório"}
+  ]},
+ {"id": "castanhas-outono", "season": "outono", "district": "braganca", "place": 3, "name": "Vinhais", "title": "Castanhas de Vinhais", "picture": "pictures/castanhas-outono.webp",
+  "fact": "O assador de castanhas de Vinhais é tão grande que está no Guinness desde 2007. «Quentes e boas!»",
+  "sets": [
+   {"letters": "FOGUEIRA",
+    "grid": "GGJJICC FGJIICC FGJIDCD FFHHDDD EHHBAAA EEBBBAA EEBBAAA",
+    "hints": "fora frio raio grau guia agir fria fuga fugir fúria feira região fogueira"},
+   {"letters": "LEOPARDO",
+    "grid": "CCDDBBB CCDJBBB CDDJEEE HIIJJEE HHIFFAA HGIFAAA GGGFAAA",
+    "hints": "pelo pela lado dela real leão óleo roda poder perda padre pedra dólar apelo perdão leopardo"}
+  ]},
+ {"id": "azibo-outono", "season": "outono", "district": "braganca", "place": 4, "name": "Azibo", "title": "Praia do Azibo", "picture": "pictures/azibo-outono.webp",
+  "fact": "No outono, garças e outras aves param aqui a meio da migração.",
+  "sets": [
+   {"letters": "OBSERVAR",
+    "grid": "CCCDFFF CCDDHHF BBDDHGG BBBIHGG ABAIIEE AAAIJJE AAAJJEE",
+    "hints": "base obra erro rosa raro voar erva vaso saber verão sabor bravo verbo verba versão árvore observar"},
+   {"letters": "NOVIDADE",
+    "grid": "AAAEEBB AAAEEBB AAFEDBB GFFHDDD GGFHHDC GIIJHCC IIJJJCC",
+    "hints": "onde vida nova veio dado nove onda dona vídeo idade venda aonde navio vinda devido novidade"}
+  ]},
+ {"id": "pauliteiros-outono", "season": "outono", "district": "braganca", "place": 5, "name": "Pauliteiros", "title": "Pauliteiros de Miranda", "picture": "pictures/pauliteiros-outono.webp",
+  "fact": "As danças chamam-se «lhaços», em mirandês. É o gaiteiro que dá o sinal de entrada.",
+  "sets": [
+   {"letters": "HARMONIA",
+    "grid": "EEBBDDD EEEBDDC JBBBFCC JJIFFCC JIIIFAA HHHGAAA HGGGAAA",
+    "hints": "hora amor maio irmã arma raio mora amar minha maior manhã irmão honra norma rainha romana harmonia"},
+   {"letters": "INTEGRAR",
+    "grid": "IHHHBBB IHGGGBB IIJGFFB JJJEEFF AAEECDD AAAECCD AAACCDD",
+    "hints": "arte tira anti agir reta gira ante neta terra tirar negra gerar negar tigre entrar gritar reagir integrar"}
+  ]},
+ {"id": "douro-internacional-outono", "season": "outono", "district": "braganca", "place": 6, "name": "Miranda do Douro", "title": "Arribas do Douro", "picture": "pictures/douro-internacional-outono.webp",
+  "fact": "Mesmo ao lado do miradouro de São João das Arribas há um castro da Idade do Ferro e uma capela.",
+  "sets": [
+   {"letters": "PENHASCO",
+    "grid": "BBDDDJJ BBDEDJJ BBCEEEI CCCFEII AACFFHI AAAFGHH AAAGGGH",
+    "hints": "após pena copa cena chão peça sopa pano época senão senha censo penha pensão penhasco"},
+   {"letters": "MANTEIGA",
+    "grid": "JJJBBEE JIBBBEE GIIIBEC GGHHCCC GFHHCAA FFDDAAA FDDDAAA",
+    "hints": "tema meia mata anti meta maia mina ante magia mania amiga antiga manteiga"}
+  ]},
+ {"id": "rio-de-onor-outono", "season": "outono", "district": "braganca", "place": 7, "name": "Rio de Onor", "title": "Rio de Onor", "picture": "pictures/rio-de-onor-outono.webp",
+  "fact": "As ruas são estreitas e as casas, de xisto escuro, ficaram como eram, sem pinturas novas.",
+  "sets": [
+   {"letters": "CALMARIA",
+    "grid": "AAAFGGG AAAFFFG AACCIII DCCCIJJ DDEHBJJ DDEHBBB EEEHHBB",
+    "hints": "cara cima irmã cama alma lima cair arma acima marca clima clara calar câmara racial calmaria"},
+   {"letters": "OPERANDO",
+    "grid": "CBBBAAA CBBBAAA CCCGFAA HGGGFFF HHIEEDD HJIIEED JJJIEDD",
+    "hints": "onde pena dono onda dona roda dano pano poder perda padre pedra renda aonde perdão operando"}
+  ]},
+ {"id": "guarda-outono", "season": "outono", "district": "guarda", "place": 1, "name": "Guarda", "title": "Sé da Guarda", "picture": "pictures/guarda-outono.webp",
+  "fact": "As obras da Sé foram demoradas: começaram no século XIV e só acabaram no século XVI.",
+  "sets": [
+   {"letters": "CATEDRAL",
+    "grid": "IIIDAAA EEIDAAA EEDDDAA HEJJCCC HHJJCCB HGFFFBB GGGFBBB",
+    "hints": "cada cara área dela real arte data alta tarde certa carta terça clara letra alerta cartel catedral"},
+   {"letters": "INFORMAL",
+    "grid": "AAAEEFF AAAEEEF AACHGGF CCCHHGG BBCDHII BBDDJII BBDDJJJ",
+    "hints": "fora amor maio irmã frio lima raio mora forma maior final irmão moral loira normal formal filmar informal"}
+  ]},
+ {"id": "cao-outono", "season": "outono", "district": "guarda", "place": 2, "name": "Cão da Serra", "title": "Cão da Serra da Estrela", "picture": "pictures/cao-outono.webp",
+  "fact": "Há cães da Serra da Estrela de pelo comprido e de pelo curto. Estes têm o pelo comprido.",
+  "sets": [
+   {"letters": "GUARDIAO",
+    "grid": "DDIIIHH DDIIHHG DEFFHGG EEEFFGG AAEFBCC AAABBCC AAABBBC",
+    "hints": "agora rádio áudio droga gorda odiar águia guarda dragão guardião"},
+   {"letters": "PREGADOR",
+    "grid": "EEHHIII EEHHIBI EDDHBBB DDGGGBB DCFGGAA CCFFAAA CCFFAAA",
+    "hints": "poder pegar redor perda padre pedra droga gerar grade gorda perdão operar pregador"}
+  ]},
+ {"id": "queijo-outono", "season": "outono", "district": "guarda", "place": 3, "name": "Queijo da Serra", "title": "Queijo Serra da Estrela", "picture": "pictures/queijo-outono.webp",
+  "fact": "A casca é amarelo-palha. Por dentro é branco-marfim, amanteigado e quase sem buracos.",
+  "sets": [
+   {"letters": "DIGESTAO",
+    "grid": "AAAEDDD AAAEDCD AAEEECC FFHHHCC FFHHIBB FGGIIBB GGGIIBB",
+    "hints": "dieta gesto estão desta gosta disto odeia gestão digestão"},
+   {"letters": "LECIONAR",
+    "grid": "DDDCAAA DDCCAAA HHCCEAA HHHEEEF BBIEFFF BBIIFGG BBIIGGG",
+    "hints": "claro reino carne calor lance lição colar loira ícone coral colina lecionar"}
+  ]},
+ {"id": "loriga-outono", "season": "outono", "district": "guarda", "place": 4, "name": "Loriga", "title": "Praia fluvial de Loriga", "picture": "pictures/loriga-outono.webp",
+  "fact": "Foram precisas gerações para fazer os socalcos de Loriga e cultivar um vale cheio de pedras.",
+  "sets": [
+   {"letters": "LENTIDAO",
+    "grid": "CBBBAAA CBBBAAA CCCIHAA DDIIHHH DDIIHGG DEEFFGG EEEFFFG",
+    "hints": "então noite linda lindo aonde lenda ideal dieta lento delta diante latino lentidão"},
+   {"letters": "PELICANO",
+    "grid": "IIGGFFF IIGGFEF IHHGEEE HHHDDDE CCCDDAA CBBBAAA CBBBAAA",
+    "hints": "plano época palco penal cópia lance pleno lição plena piano pânico painel colina pelicano"}
+  ]},
+ {"id": "almeida-outono", "season": "outono", "district": "guarda", "place": 5, "name": "Almeida", "title": "Fortaleza de Almeida", "picture": "pictures/almeida-outono.webp",
+  "fact": "As casamatas abrigavam o povo durante os ataques. Depois foram prisão, e hoje são um museu.",
+  "sets": [
+   {"letters": "MARECHAL",
+    "grid": "CCIIAAA CCIIAAA CCFFBAA GGGFBBB GGDFFBB DDDHEEE DDHHHEE",
+    "hints": "além cara área real acha chama marca achar clara calar alemã chamar marcha charme alarme calhar marechal"},
+   {"letters": "FAVORITA",
+    "grid": "FFBBBAA FFBBAAA EFGBAAA EGGGIII EEEGHHI CCCDDHI CCDDDHH",
+    "hints": "favor raiva avião votar frota ativo fator trava ativar favorita"}
+  ]},
+ {"id": "zezere-outono", "season": "outono", "district": "guarda", "place": 6, "name": "Manteigas", "title": "Vale do Zêzere, Manteigas", "picture": "pictures/zezere-outono.webp",
+  "fact": "O vale tem 13 quilómetros. É um dos maiores vales glaciares da Europa.",
+  "sets": [
+   {"letters": "PASTORAL",
+    "grid": "CCCGGBB CCGGGBB CHAAABB HHAAAEE HDAIAEE DDDIFFE DDIIFFF",
+    "hints": "para após alto sala alta atrás porta solar salão prata prato portal pastor postar soltar sapato patrão pastoral"},
+   {"letters": "ATRIBUEM",
+    "grid": "FFFGAAA FFGGAAA IIHGGAA IIHHHBB DIHEBBB DDEECBC DDEECCC",
+    "hints": "muita bater turma teria abriu beira bateu teriam atribuem"}
+  ]},
+ {"id": "faias-outono", "season": "outono", "district": "guarda", "place": 7, "name": "Manteigas", "title": "Faias de São Lourenço, Manteigas", "picture": "pictures/faias-outono.webp",
+  "fact": "Plantaram-se estas faias no início do século XX. Em novembro ficam amarelas, douradas e cor de laranja.",
+  "sets": [
+   {"letters": "FLORESTA",
+    "grid": "EDDDAAA EDDDAAA EEEIIAA GGGIIHH GGBCHHF BBBCCFF BBCCCFF",
+    "hints": "três fora real fato alto estar forte festa sorte setor frase oferta relato soltar sertão floresta"},
+   {"letters": "MATERIAL",
+    "grid": "EBBBAAA EEBBAAA EEFBCAA GFFFCCC GGFDCIC HGGDDII HHHDDDI",
+    "hints": "além área real arte alta matar letra areia metal email alemã alerta alarme teriam material"}
+  ]},
+ {"id": "viseu-outono", "season": "outono", "district": "viseu", "place": 1, "name": "Viseu", "title": "Sé de Viseu", "picture": "pictures/viseu-outono.webp",
+  "fact": "Na fachada estão os quatro evangelistas, São Teotónio e Nossa Senhora da Assunção.",
+  "sets": [
+   {"letters": "ESPIRITO",
+    "grid": "EEFFAAA EEEFAAA CCGFJAA CCGGJJJ CBGHIID BBHHIDD BBBHIDD",
+    "hints": "três tipo pois site isto pior tiro trio perto sério sorte preto setor sítio repito espírito"},
+   {"letters": "MELHORAR",
+    "grid": "EJJJCCC EEJICCB EEIIBBB GGIHHBB FGGHHAA FFDDAAA FDDDAAA",
+    "hints": "além hora amor real erro leão mora ramo olhar moral morar rolar melhor orelha melhorar"}
+  ]},
+ {"id": "dao-outono", "season": "outono", "district": "viseu", "place": 2, "name": "Dão", "title": "Vinhas do Dão", "picture": "pictures/dao-outono.webp",
+  "fact": "As vinhas crescem em solo de granito. A Touriga Nacional, a rainha das uvas portuguesas, nasceu aqui.",
+  "sets": [
+   {"letters": "PRODUCAO",
+    "grid": "DDHHAAA DDHHAAA EDHICAA EEIICCC EEIICBB GGGFFBB GGFFFBB",
+    "hints": "pouco corpo roupa opção pouca coroa corda porco couro prado acordo ocupar porção produção"},
+   {"letters": "AMOLECER",
+    "grid": "DDEEEII DDDEEII CCBBBHI CCBBHHH CAABHFF AAAGGGF AAAGGFF",
+    "hints": "claro março comer moral calor recém aéreo colar creme coral mereço amolecer"}
+  ]},
+ {"id": "ucanha-outono", "season": "outono", "district": "viseu", "place": 3, "name": "Ucanha", "title": "Ponte fortificada de Ucanha", "picture": "pictures/ucanha-outono.webp",
+  "fact": "Quem passava a ponte pagava aos monges de Salzedas. Dizem que foi a primeira portagem de Portugal.",
+  "sets": [
+   {"letters": "PECULIAR",
+    "grid": "FFGGIII FGGHBII FFGHBBB EEHHHBB EECCAAA EDDCAAA DDDCCAA",
+    "hints": "perca cruel pular pilar liceu culpa parei culpar peculiar"},
+   {"letters": "NOGUEIRA",
+    "grid": "DDDEAAA DDEEAAA FEEIIAA FFIIIBB FFHHCBB GGHHCBB GGGHCCC",
+    "hints": "união reino negro negra negar gerou negou região nogueira"}
+  ]},
+ {"id": "macas-outono", "season": "outono", "district": "viseu", "place": 4, "name": "Armamar", "title": "Maçãs de Armamar", "picture": "pictures/macas-outono.webp",
+  "fact": "Chamam-lhes maçãs de montanha, porque crescem a mais de 800 metros de altitude.",
+  "sets": [
+   {"letters": "MACIEIRA",
+    "grid": "BBBCAAA BBBCAAA DDCCCAA DDEEEHH DFGEEHH FFGGIIH FFGGIII",
+    "hints": "acima crime marca areia ceará iriam criei caíram macieira"},
+   {"letters": "EXPORTAR",
+    "grid": "BBEEECC BBEEFCC BBFFFDC HHHFDDD GHHIDAA GGIIAAA GGIIAAA",
+    "hints": "parte terra perto porta preto preta extra torre prato poeta operar aperto exportar"}
+  ]},
+ {"id": "ecopista-outono", "season": "outono", "district": "viseu", "place": 5, "name": "Ecopista", "title": "Ecopista do Dão", "picture": "pictures/ecopista-outono.webp",
+  "fact": "Na antiga estação de Torredeita ainda se vê uma locomotiva a vapor de 1911.",
+  "sets": [
+   {"letters": "INSPETOR",
+    "grid": "AAABEEE AABBBEF AAABBEF HGGGFFF HGGDDCC HHIDDDC IIIDCCC",
+    "hints": "três tipo pois site isto noite norte perto sério sorte preto sentir treino inseto pintor inspetor"},
+   {"letters": "ROBOTICA",
+    "grid": "AAADFFF AAADDDF AAEDEGF BBEEEGG BBCIGGH BBCIIHH CCCIIHH",
+    "hints": "troca tocar braço coroa barco cobra botão tribo citar troco órbita robótica"}
+  ]},
+ {"id": "remedios-outono", "season": "outono", "district": "viseu", "place": 6, "name": "Lamego", "title": "Santuário dos Remédios, Lamego", "picture": "pictures/remedios-outono.webp",
+  "fact": "As festas são em setembro. O momento mais importante é a Procissão do Triunfo.",
+  "sets": [
+   {"letters": "CALVARIO",
+    "grid": "BBDDAAA BBBDAAA CBDDDAA CCEEEFF CCCEEFF GGGIIHF GGIIHHH",
+    "hints": "cara ação vila alvo cair claro valor clara calor raiva avião cavalo carvão racial calvário"},
+   {"letters": "PROTECAO",
+    "grid": "AAACCCD AAACCDD ABACDDD BBBHHGG BBFHHGG EEFFIIG EEEFFII",
+    "hints": "copa arte peça caro topo parte certo corpo perto porto época pacote portão porção acerto aperto proteção"}
+  ]},
+ {"id": "pena-aldeia-outono", "season": "outono", "district": "viseu", "place": 7, "name": "Aldeia da Pena", "title": "Aldeia da Pena, São Pedro do Sul", "picture": "pictures/pena-aldeia-outono.webp",
+  "fact": "Fica a uns 600 metros de altitude e tem só dez casas habitadas, de xisto e ardósia.",
+  "sets": [
+   {"letters": "REGIONAL",
+    "grid": "HHCCCDD GHHCCDD GGICDDF GGIIIFF AAABFFE AABBBEE AAABBEE",
+    "hints": "algo real liga nela leão geral longe longa reino negro ligar região glória legião genial regional"},
+   {"letters": "PALHEIRO",
+    "grid": "AAAIIIB AAAIBBB AAEIHBB CCEEHHH CCEEHGG CDDFFFG DDDFFGG",
+    "hints": "pirão olhar herói loira apelo ópera pilar hélio poeira orelha palheiro"}
+  ]},
+ {"id": "figueira-outono", "season": "outono", "district": "coimbra", "place": 1, "name": "Figueira da Foz", "title": "Praia da Figueira da Foz", "picture": "pictures/figueira-outono.webp",
+  "fact": "A Torre do Relógio vê-se de quase toda a praia. À beira-mar passeia-se o ano inteiro.",
+  "sets": [
+   {"letters": "DESCANSO",
+    "grid": "DEEEHHH DDDEHII CCDEIIB CCFFBBB ACAFGBB AAAFGJJ AAAGGJJ",
+    "hints": "onde essa cedo cena doce onda dona dano nossa nessa aonde senão senso censo doença senado descanso"},
+   {"letters": "RECLAMAR",
+    "grid": "GGGHCCC JJGHCBB JIHHCBB JIIIFBB EEFFFAA EDDDAAA EEDDAAA",
+    "hints": "além cara área real cama alma arma amar marca clara calar alemã marcar alarme reclamar"}
+  ]},
+ {"id": "santa-clara-outono", "season": "outono", "district": "coimbra", "place": 2, "name": "Santa Clara", "title": "Mosteiro de Santa Clara-a-Velha", "picture": "pictures/santa-clara-outono.webp",
+  "fact": "Foi a Rainha Santa Isabel que o mandou construir, em 1314, à beira do Mondego.",
+  "sets": [
+   {"letters": "APOSENTO",
+    "grid": "BIIIAAA BBIIAAA BBBFDAA HHFFDDD HHFFDCC HGGEECC GGGEEEC",
+    "hints": "então ponto nesta santo ponte ponta senão poeta tensão pensão aposento"},
+   {"letters": "FORMATAR",
+    "grid": "GGGIHHH GFGIIHH FFFIIBB FEEEBBB DDECAAB DDECAAA DCCCAAA",
+    "hints": "forma tomar matar morta morar frota fator marta trama formar formatar"}
+  ]},
+ {"id": "canoagem-outono", "season": "outono", "district": "coimbra", "place": 3, "name": "Mondego", "title": "Canoagem no Mondego", "picture": "pictures/canoagem-outono.webp",
+  "fact": "Perto de Penacova há rochas que parecem livros numa estante. Chamam-lhes a Livraria do Mondego.",
+  "sets": [
+   {"letters": "PRATICAR",
+    "grid": "FFIIHHH FFIIIHH FEECBBB EECCCBB EDGCABA DDGGAAA DDGGAAA",
+    "hints": "parar tirar criar praia carta praça prata citar trair partir atrair pátria atirar praticar"},
+   {"letters": "CAUTELAR",
+    "grid": "BBEEEGG BBBEFGG BCCEFGH CCCFFFH AADDHHH AAADIII AAADDII",
+    "hints": "atual certa carta terça clara lutar letra atuar calar cruel altura alerta cartel cautelar"}
+  ]},
+ {"id": "fado-coimbra-outono", "season": "outono", "district": "coimbra", "place": 4, "name": "Fado de Coimbra", "title": "Serenata de Coimbra", "picture": "pictures/fado-coimbra-outono.webp",
+  "fact": "A Latada, a festa dos estudantes no outono, abre à meia-noite com uma serenata. Ouve-se em silêncio.",
+  "sets": [
+   {"letters": "CANTORIA",
+    "grid": "AABBBDD AAABBDD AAABEED IIIFFEE HHIGFFE HHIGFCC HGGGCCC",
+    "hints": "conta carta torna troca tocar canto nação notar citar cinto contra contar cartão cantar cantoria"},
+   {"letters": "MULTIDAO",
+    "grid": "EEFFGGG EEEFFGG CDDDFII CCCDIII AACDHBB AAAHHBB AAAHHBB",
+    "hints": "muito muita ótima áudio limão latim matou última último adulto multidão"}
+  ]},
+ {"id": "veados-outono", "season": "outono", "district": "coimbra", "place": 5, "name": "Serra da Lousã", "title": "Veados da Serra da Lousã", "picture": "pictures/veados-outono.webp",
+  "fact": "Em setembro e outubro é a brama: os machos bramam alto para atrair as fêmeas e afastar os rivais.",
+  "sets": [
+   {"letters": "ESPANTAR",
+    "grid": "AAABBBC AAABBCC AADBCCC DDDEEII DDEEEHI FFGGGHI FFFGGHH",
+    "hints": "para três área pena arte parte estar atrás nesta santa etapa apenas apesar pensar sentar espantar"},
+   {"letters": "ELUCIDAR",
+    "grid": "AAAFFFG AAAFGGG CAAFIIG CCCHHII CDEHHIB DDEEHBB DDEEBBB",
+    "hints": "líder lidar ideal cruel liceu cuida cuide cuidar educar elucidar"}
+  ]},
+ {"id": "coimbra-outono", "season": "outono", "district": "coimbra", "place": 6, "name": "Coimbra", "title": "Coimbra", "picture": "pictures/coimbra-outono.webp",
+  "fact": "É a universidade mais antiga de Portugal: nasceu em 1290. Os estudantes ainda usam capa preta.",
+  "sets": [
+   {"letters": "MESTRADO",
+    "grid": "HHFFEEE HGFFFEE HGGDDII GGDDDII CCCBDAA CCBBAAA CBBBAAA",
+    "hints": "três toda amor medo arte estar tarde morte ordem tomar sorte demora sertão detrás mestrado"},
+   {"letters": "OPORTUNA",
+    "grid": "FEEECCC FFFECBB FGGECBB GGDDDBB GHHDDAA IIHHAAA IIIHAAA",
+    "hints": "outro outra ponto porto porta autor torna roupa torno ponta pronto pronta portão oportuna"}
+  ]},
+ {"id": "lousa-outono", "season": "outono", "district": "coimbra", "place": 7, "name": "Lousã", "title": "Aldeias do xisto, Lousã", "picture": "pictures/lousa-outono.webp",
+  "fact": "Foi no Talasnal que nasceram os talasnicos, uns bolos de mel e castanha.",
+  "sets": [
+   {"letters": "ENCOSTAR",
+    "grid": "HHHIIDD GGHIIDD GGFFDDE GFFFEEE AACCCEB AAACBBB AAACCBB",
+    "hints": "três arte trás nota cena então estar conta certo norte nesta contra centro contar cantor tensão sentar encostar"},
+   {"letters": "PLENARIO",
+    "grid": "IIDDCCC IIDDDCC IGFFFEE GGFFEEE HGGBAAA HHBBAAA HHBBBAA",
+    "hints": "pirão plano reino penal perna pleno plena loira piano apelo painel poeira plenário"}
+  ]},
+ {"id": "batalha-outono", "season": "outono", "district": "leiria", "place": 1, "name": "Batalha", "title": "Mosteiro da Batalha", "picture": "pictures/batalha-outono.webp",
+  "fact": "Na Casa do Capítulo está o túmulo do Soldado Desconhecido. Ao lado arde a Chama da Pátria.",
+  "sets": [
+   {"letters": "GLORIOSA",
+    "grid": "BBBCAAA BBCCAAA BCCDDAA EEEDDDF JEEHHHF JJIHGFF JIIIGGG",
+    "hints": "algo sair logo liga solo rosa raio agir ligar solar órgão largo loira sigla glória gloriosa"},
+   {"letters": "PARCERIA",
+    "grid": "EDDDBBB EEDCCCB EEDCCBB FFFJJGG AAFIJJG AAAIIHG AAAIHHH",
+    "hints": "para cara área peça cair capa rica cria parar criar praia praça areia perca pareça parceria"}
+  ]},
+ {"id": "vidro-outono", "season": "outono", "district": "leiria", "place": 2, "name": "Marinha Grande", "title": "Vidro da Marinha Grande", "picture": "pictures/vidro-outono.webp",
+  "fact": "O vidro sai do forno a 1150 graus. São precisos muitos anos para aprender esta arte.",
+  "sets": [
+   {"letters": "FORMACAO",
+    "grid": "AAABBII AABBBII AAACBIH DCCCHHH DDECHGG DDEFFGG EEEFFFG",
+    "hints": "forma março marca coroa fraco fraca focar oração formação"},
+   {"letters": "AUMENTAR",
+    "grid": "CCDDDII CCCDDII BBEEEIH BBBEHHH AABEGGH AAAGGFF AAAGFFF",
+    "hints": "matar turma arena atuar marta trama entra manter trauma aumentar"}
+  ]},
+ {"id": "praia-nazare-outono", "season": "outono", "district": "leiria", "place": 3, "name": "Nazaré", "title": "Praia da Nazaré", "picture": "pictures/praia-nazare-outono.webp",
+  "fact": "O peixe seca ao sol, em paneiros. É um saber sobretudo de mulheres, que passa de geração em geração.",
+  "sets": [
+   {"letters": "PESCARIA",
+    "grid": "AAABBCC AAABBCC AABBDDC FFFGDDD EFGGIII EFGGHHI EEEHHHI",
+    "hints": "praia crise praça casar areia césar perca persa secar pesar apesar pescaria"},
+   {"letters": "ANTERIOR",
+    "grid": "AAAHGGG AAAHHGG AACHHII CCCDIII BCDDEFF BBDDEFF BBBEEEF",
+    "hints": "então noite terra norte tirar torna reino torre notar trair entrar tornar teoria treino anterior"}
+  ]},
+ {"id": "caldas-outono", "season": "outono", "district": "leiria", "place": 4, "name": "Caldas da Rainha", "title": "Louça das Caldas da Rainha", "picture": "pictures/caldas-outono.webp",
+  "fact": "Quase todas as peças são pintadas à mão. No fim batem em cada uma: se o som for limpo, não está rachada.",
+  "sets": [
+   {"letters": "CERAMICO",
+    "grid": "HHIIAAA HHIIAAA HGGIBAA FGGGBBB FFFDBCB FEEDCCC EEEDDDC",
+    "hints": "maior cerca março irmão comer crime micro circo cerco começa cerâmico"},
+   {"letters": "COMPLETA",
+    "grid": "AABBBGG AAABBGG AAABHGI FFFHHHI EFFHIII EEDDDCC EEDDCCC",
+    "hints": "tempo campo época palco metal poeta poema amplo apelo pacto pacote templo completa"}
+  ]},
+ {"id": "berlengas-outono", "season": "outono", "district": "leiria", "place": 5, "name": "Berlengas", "title": "Forte das Berlengas", "picture": "pictures/berlengas-outono.webp",
+  "fact": "Milhares de aves marinhas fazem aqui ninho. Só se chega de barco, a partir de Peniche.",
+  "sets": [
+   {"letters": "COMANDAR",
+    "grid": "IIIHHEE GIHHEEE GGFFFDD GGFFDDD AAABBCD AAABCCC AABBBCC",
+    "hints": "nada cada cara amor ação março marca andar dança nação drama mandar dançar amador morada romana comandar"},
+   {"letters": "ADVERBIO",
+    "grid": "HHIIIBB HHGIIBB EHGGGBB EEEGFFF AAEDDFC AAADDFC AAADCCC",
+    "hints": "vídeo rádio verão vidro diabo bravo odiar borda verbo verba deriva advérbio"}
+  ]},
+ {"id": "obidos-outono", "season": "outono", "district": "leiria", "place": 6, "name": "Óbidos", "title": "Muralhas de Óbidos", "picture": "pictures/obidos-outono.webp",
+  "fact": "A ginja de Óbidos é um licor. Dizem que sabe ainda melhor num copo de chocolate.",
+  "sets": [
+   {"letters": "PORTARIA",
+    "grid": "BBFFFHH BBFFHHG BBEIIGG EEEIIGG CEDDDAA CCDDAAA CCCDAAA",
+    "hints": "para tipo pior tiro tira pirão parar tirar porta praia prata partir apoiar atrair pátria atirar piorar portaria"},
+   {"letters": "COMBATER",
+    "grid": "HCCCAAA HCCBAAA HHCBBAA GGGBBBE GGDDEEE IIDDFFE IIDDFFF",
+    "hints": "amor arte obra boca tema morte certo março tomar comer certa embora aberto acerto combater"}
+  ]},
+ {"id": "alcobaca-outono", "season": "outono", "district": "leiria", "place": 7, "name": "Alcobaça", "title": "Mosteiro de Alcobaça", "picture": "pictures/alcobaca-outono.webp",
+  "fact": "Em novembro há em Alcobaça uma mostra de doces e licores conventuais. Faz-se desde 1999.",
+  "sets": [
+   {"letters": "MOSTEIRO",
+    "grid": "AAADFFF AAADDFF AABDDDI BBBGGGI BCBGGII CCCEEHH CCEEEHH",
+    "hints": "três meio site isto oito morte sério sorte morto rosto ótimo mérito remoto sétimo mosteiro"},
+   {"letters": "PORCARIA",
+    "grid": "EEEIIHH DDEIHHH DDEIIBB DCCCBBB AACCGBF AAAGGGF AAAGFFF",
+    "hints": "pirão carro parar criar praia praça cópia apoiar piorar copiar porcaria"}
+  ]},
+ {"id": "belem-outono", "season": "outono", "district": "lisboa", "place": 1, "name": "Belém", "title": "Torre de Belém", "picture": "pictures/belem-outono.webp",
+  "fact": "A torre foi construída sobre uma rocha que era uma ilhota no Tejo. Mais tarde serviu de prisão.",
+  "sets": [
+   {"letters": "IMPERIAL",
+    "grid": "AAACCDD AACCCDD AAAFFDE JJFFEEE JJIIIEG BBBIHGG BBBHHHG",
+    "hints": "pela além real irmã meia lima lema mira email pilar parem limpar imperial"},
+   {"letters": "CALCARIO",
+    "grid": "IIBBCCC EIIBBCC EEHBBJJ EEHHGJJ AAHGGDD AAAGFDD AAAFFFD",
+    "hints": "cara ação cair rico raio rica caro cria claro clara calor ciclo lição calar racial calcário"}
+  ]},
+ {"id": "nata-outono", "season": "outono", "district": "lisboa", "place": 2, "name": "Pastéis de nata", "title": "Pastéis de nata, Lisboa", "picture": "pictures/nata-outono.webp",
+  "fact": "Comem-se quentes, com açúcar e canela. De preferência aos pares, e com uma bica.",
+  "sets": [
+   {"letters": "ADOCANTE",
+    "grid": "IIEEEDD IIEEDDD GICCBBB GGGCCBB GHFCABA HHFFAAA HHFFAAA",
+    "hints": "então conta dança canto aonde nação cento conde doença caneta adoçante"},
+   {"letters": "ARTICULA",
+    "grid": "AABBBCC AAABBCC AAABDDC HHGGGDD HHGFGDE HIIFEEE IIIFFFE",
+    "hints": "atual carta clara lutar atuar calar citar ultra altar turca altura ritual racial articula"}
+  ]},
+ {"id": "roca-outono", "season": "outono", "district": "lisboa", "place": 3, "name": "Cabo da Roca", "title": "Cabo da Roca", "picture": "pictures/roca-outono.webp",
+  "fact": "O farol acendeu-se em 1772. Agora também há aqui um centro para visitar.",
+  "sets": [
+   {"letters": "VERTICAL",
+    "grid": "AAABBBC AAABBBC AAGGCCC EEGGHHH DEEGHHI DDEFFII DDFFFII",
+    "hints": "levar livre certa terça letra ética valer vital citar rival evitar cartel vertical"},
+   {"letters": "METALICA",
+    "grid": "GGGHHII GFGHIII FFHHBBB FFCCCBB EEDCABA EEDCAAA EDDDAAA",
+    "hints": "acima clima metal email ética alemã malta latim aceita metálica"}
+  ]},
+ {"id": "eletrico-outono", "season": "outono", "district": "lisboa", "place": 4, "name": "Elétrico 28", "title": "Elétrico 28, Lisboa", "picture": "pictures/eletrico-outono.webp",
+  "fact": "O 28 anda desde 1914. Passa pela Graça, por Alfama, pela Sé, pela Baixa e pela Estrela.",
+  "sets": [
+   {"letters": "ELETRICA",
+    "grid": "BBIIFFF BBIIFEF BBIDEEE HHHDDDE GHHCDAA GGGCAAA GCCCAAA",
+    "hints": "certa terça letra elite ética citar teria eleita aceite cartel elétrica"},
+   {"letters": "REVOLTAR",
+    "grid": "CBBBAAA CBBBAAA CCCIHAA DDIIHHH DDIIHGG DEEFFGG EEEFFFG",
+    "hints": "volta terra levar valor verão letra votar torre valer rolar voltar árvore relato revoltar"}
+  ]},
+ {"id": "alfama-outono", "season": "outono", "district": "lisboa", "place": 5, "name": "Alfama", "title": "Telhados de Alfama", "picture": "pictures/alfama-outono.webp",
+  "fact": "Num painel de azulejos do miradouro vê-se o Terreiro do Paço como era antes do terramoto de 1755.",
+  "sets": [
+   {"letters": "ADORAVEL",
+    "grid": "DDDCIII DGDCICF GGDCCCF GGHHFFF BEEHHAA BBEEAAA BBBEAAA",
+    "hints": "lado área dela real vale levar valor verão lavar valer dólar ladrão levado levada adorável"},
+   {"letters": "ALCATRAO",
+    "grid": "IIHHFFF IIHHFFE GIHDEEE GGGDDDE GCCCDAA BBBCAAA BBBCAAA",
+    "hints": "claro carta troca tocar clara calor calar colar coral altar cartão atacar alcatrão"}
+  ]},
+ {"id": "pena-outono", "season": "outono", "district": "lisboa", "place": 6, "name": "Sintra", "title": "Palácio da Pena, Sintra", "picture": "pictures/pena-outono.webp",
+  "fact": "O parque à volta do palácio tem cedros, sequoias e fetos gigantes. D. Fernando II mandou plantá-los.",
+  "sets": [
+   {"letters": "SEDUTORA",
+    "grid": "BBBCAAA BBCCAAA BECCCAA EEEIHHH EFIIIGH FFDDDGG FFDDDGG",
+    "hints": "tudo três toda duas usar estar outra tarde autor sorte setor sertão detrás estado sedutora"},
+   {"letters": "PARCEIRO",
+    "grid": "AAABBEE AABBBEE AAABFFE DDDFFFG CDDIIGG CCDIHGG CCCIHHH",
+    "hints": "copa pior erro peça cair pirão carro época criar preço cópia operar piorar poeira copiar parceiro"}
+  ]},
+ {"id": "assadas-outono", "season": "outono", "district": "lisboa", "place": 7, "name": "Castanhas", "title": "Castanhas assadas em Lisboa", "picture": "pictures/assadas-outono.webp",
+  "fact": "Vendem-se à dúzia, em cartuchos de papel. O dia mais forte é o São Martinho, a 11 de novembro.",
+  "sets": [
+   {"letters": "MERCADOR",
+    "grid": "IHHHDDD IHAAADD IIAAADE GGGAAEE BBGFEEC BBGFFCC BBFFCCC",
+    "hints": "amor medo cedo erro doce março carro ordem comer redor moeda demora recado errado mercador"},
+   {"letters": "RELATIVA",
+    "grid": "AAACBBB AAACCBB AACCCEB IIFFEEE HIFFFGE HIDDDGG HHDDDGG",
+    "hints": "área real vale arte alta levar livre raiva letra areia lavar evitar alerta ativar relativa"}
+  ]},
+ {"id": "almourol-outono", "season": "outono", "district": "santarem", "place": 1, "name": "Almourol", "title": "Castelo de Almourol", "picture": "pictures/almourol-outono.webp",
+  "fact": "Não há ponte para o castelo. Só se chega lá de barco.",
+  "sets": [
+   {"letters": "APARICAO",
+    "grid": "FFFDAAA CFDDDAA CCIDAAA CCIIJJJ BBIEJEH BBGEEEH BBGGGHH",
+    "hints": "para cara ação copa pior cair rico capa pirão praia praça cópia apoiar copiar aparição"},
+   {"letters": "TERCEIRA",
+    "grid": "HHIFEEE HIIFEED HIGFFDD JJGGGDD JJCCCAA BBBCAAA BBBCAAA",
+    "hints": "arte cair tira rica cria crer reta acre terra tirar criar certa terça ética aceite terceira"}
+  ]},
+ {"id": "campinos-outono", "season": "outono", "district": "santarem", "place": 2, "name": "Ribatejo", "title": "Campinos do Ribatejo", "picture": "pictures/campinos-outono.webp",
+  "fact": "Ao campino jovem, que ainda está a aprender, chama-se anujeiro.",
+  "sets": [
+   {"letters": "VETERANO",
+    "grid": "IIIHGGG IIHHGFG BHHEFFF BBBEEEF BBCEAAA DDCCCAA DDDCAAA",
+    "hints": "então norte verão torna votar aéreo notar evento veterano"},
+   {"letters": "PATRICIO",
+    "grid": "AAADDCC AAAEDDC AAEEDCC FFFEEII GFFHIII GGGHBBB GHHHBBB",
+    "hints": "pirão porta troca tocar cópia prato parto citar pátio tropa típico típica copiar patrício"}
+  ]},
+ {"id": "dornes-outono", "season": "outono", "district": "santarem", "place": 3, "name": "Dornes", "title": "Dornes, à beira do Zêzere", "picture": "pictures/dornes-outono.webp",
+  "fact": "A torre tem cinco lados, e não se conhece outra igual em Portugal. Hoje é a torre dos sinos da igreja.",
+  "sets": [
+   {"letters": "CALMANTE",
+    "grid": "DDIIIHH DDIIHHH DEFFGGG EEEFFGG AAEFCCC AAABBBC AAABBBC",
+    "hints": "canal natal lança metal lance alemã malta mental caneta calmante"},
+   {"letters": "PROJETAR",
+    "grid": "AAAGEEE AAAGGGE AADGFFE DDDHFFF CDHHHBB CCHIIBB CCIIIBB",
+    "hints": "parte terra perto porta preto preta torre prato poeta parto operar aperto projetar"}
+  ]},
+ {"id": "castelo-do-bode-outono", "season": "outono", "district": "santarem", "place": 4, "name": "Castelo do Bode", "title": "Albufeira de Castelo do Bode", "picture": "pictures/castelo-do-bode-outono.webp",
+  "fact": "Nos anos 60, a alta sociedade passava férias na ilha do Lombo, no meio da albufeira. Hoje está abandonada.",
+  "sets": [
+   {"letters": "DESLOCAR",
+    "grid": "AAACCDD AACCDDE AAACDEE GGGHHEE FGGHHBB FFIIHBB FFIIIBB",
+    "hints": "claro calor solar césar colar corda lesão dólar coral credo escola recado deslocar"},
+   {"letters": "NUMERICA",
+    "grid": "FFAAIJJ FAAAIJJ FAAAIIH EEGGGHH DEECGHB DDECCBB DDCCBBB",
+    "hints": "numa cima irmã meia cena ruim cair rica única crime carne cinema numérica"}
+  ]},
+ {"id": "portas-do-sol-outono", "season": "outono", "district": "santarem", "place": 5, "name": "Santarém", "title": "Portas do Sol, Santarém", "picture": "pictures/portas-do-sol-outono.webp",
+  "fact": "No meio do jardim há uma estátua de bronze de D. Afonso Henriques, o primeiro rei de Portugal.",
+  "sets": [
+   {"letters": "RADIANTE",
+    "grid": "AAAECCC AAAEECC ABAEEFC BBBHFFF BBDHHHF IIDDDGG IIDDGGG",
+    "hints": "nada área arte data tira ainda tarde andar renda areia arena diante direta deitar editar radiante"},
+   {"letters": "AFRICANO",
+    "grid": "HDDDAAA HDDDAAA HHCCCAA GGGCCEE BBGICEE BBGIFFE BBIIFFF",
+    "hints": "cara fora ação frio cair ficar nação fraco fraca focar franco franca fiança africano"}
+  ]},
+ {"id": "tomar-outono", "season": "outono", "district": "santarem", "place": 6, "name": "Tomar", "title": "Convento de Cristo, Tomar", "picture": "pictures/tomar-outono.webp",
+  "fact": "Ao lado fica a Mata dos Sete Montes. No meio das árvores esconde-se uma capelinha, a Charolinha.",
+  "sets": [
+   {"letters": "CLAUSTRO",
+    "grid": "EEEHHHI EEFFHII DDFFGGI DDDFGGG DCCBAAA CCBBAAA CCBBBAA",
+    "hints": "usar alto luta trás auto outra claro autor costa troca tocar soltar custar castro claustro"},
+   {"letters": "ACRONIMO",
+    "grid": "AAAIJJJ AAAIJBB AAEIIBB CCEEEBB CCEFFHH CDDFGHH DDDFGGG",
+    "hints": "como amor maio cima irmã cair rico raio maior março irmão coroa noção micro romano acrónimo"}
+  ]},
+ {"id": "golega-outono", "season": "outono", "district": "santarem", "place": 7, "name": "Golegã", "title": "Feira do Cavalo, Golegã", "picture": "pictures/golega-outono.webp",
+  "fact": "A Golegã é a capital do cavalo. A primeira Feira de São Martinho foi em 1571.",
+  "sets": [
+   {"letters": "MONTARIA",
+    "grid": "GGCCAAA GGCCAAA IGCCABA IIIFBBB DDDFFBB DHHFFEE DDHHEEE",
+    "hints": "amor maio nota irmã mata maior irmão tomar matar torna ótima rotina montar romana montaria"},
+   {"letters": "PONDERAR",
+    "grid": "DDDBBFF CDDBBFG CCHBBFG CCHHJGG AAHJJII AAAJEEI AAAEEEI",
+    "hints": "onde pena erro onda dona roda raro dano poder redor perda padre pedra renda perdão operar ponderar"}
+  ]},
+ {"id": "paco-outono", "season": "outono", "district": "castelo-branco", "place": 1, "name": "Castelo Branco", "title": "Jardim do Paço Episcopal", "picture": "pictures/paco-outono.webp",
+  "fact": "O jardim tem cinco lagos. Diz-se que representam as cinco chagas de Cristo.",
+  "sets": [
+   {"letters": "ESTATICO",
+    "grid": "AAAFDDD AAAFFDD AACFIIJ CCCIIJJ CHHHBBJ GGHEEBB GGEEEBB",
+    "hints": "site isto toca teto cota seio coisa costa ética cesta aceito estático"},
+   {"letters": "GRATUITO",
+    "grid": "CCCFAAA CGCFAAA GGFFAAB HGJJBBB HHJEEBB HIJEEDD IIIEDDD",
+    "hints": "auto tiro tira raio grau guia agir gato outra autor grito trato trigo torta artigo gratuito"}
+  ]},
+ {"id": "adufe-outono", "season": "outono", "district": "castelo-branco", "place": 2, "name": "Idanha-a-Nova", "title": "Adufeiras de Idanha-a-Nova", "picture": "pictures/adufe-outono.webp",
+  "fact": "As Adufeiras de Idanha-a-Nova gravaram um disco com 25 cantigas. Chama-se «Dá-me cá esse adufe».",
+  "sets": [
+   {"letters": "VIBRACAO",
+    "grid": "HHHIIGG HHIIIGF DDEEGGF DDEEFFF BDECCAA BBCCAAA BBBCAAA",
+    "hints": "raiva braço avião barco cobra bacia bravo brava barão abraço carvão vibração"},
+   {"letters": "COMENTAR",
+    "grid": "CCCIIHH BCCIIHH BBBDIHG BBDDGGG AADDFFG AAAFFEE AAAFEEE",
+    "hints": "então conta morte certo norte março ontem tomar comer monte contra centro manter contar comentar"}
+  ]},
+ {"id": "pego-outono", "season": "outono", "district": "castelo-branco", "place": 3, "name": "Penha Garcia", "title": "Praia do Pego, Penha Garcia", "picture": "pictures/pego-outono.webp",
+  "fact": "Nas rochas da Rota dos Fósseis há marcas muito antigas. O povo chama-lhes cobras pintadas.",
+  "sets": [
+   {"letters": "DESCRITO",
+    "grid": "GGIIIHH GGIIHHH GFFCBBB FFCCCBB EFCDABA EDDDAAA EEEDAAA",
+    "hints": "certo sério sorte corte crise setor terço credo direto editor tecido sector descrito"},
+   {"letters": "CARTEIRA",
+    "grid": "BBBIIIH BBGIIHH BCGGGHH CCCGFFF AACDDEF AAADEEF AAADDEE",
+    "hints": "terra tirar criar certa carta terça areia ética citar trair atrair atirar carteira"}
+  ]},
+ {"id": "colchas-outono", "season": "outono", "district": "castelo-branco", "place": 4, "name": "Bordado de Castelo Branco", "title": "Colchas de Castelo Branco", "picture": "pictures/colchas-outono.webp",
+  "fact": "Bordam-se colchas em Castelo Branco desde o século XVI.",
+  "sets": [
+   {"letters": "COSTURAR",
+    "grid": "BBBCAAA BBBCAAA IICCCAA IIGGEEE HIGFEED HGGFFFD HHHFDDD",
+    "hints": "outra carro autor costa troca tocar curar turco turca astro cortar trocar custar costurar"},
+   {"letters": "COMBINAR",
+    "grid": "AACCDDD AAACCDD AAACGGH FFFGGGH FFIIHHH EEIIBBB EEEIBBB",
+    "hints": "maior março irmão banco braço barco cobra micro norma branco câmbio combinar"}
+  ]},
+ {"id": "rodao-outono", "season": "outono", "district": "castelo-branco", "place": 5, "name": "Portas de Ródão", "title": "Portas de Ródão", "picture": "pictures/rodao-outono.webp",
+  "fact": "No alto fica o castelo do rei Wamba, uma torre pequena. Dali veem-se bem as aves.",
+  "sets": [
+   {"letters": "COMPADRE",
+    "grid": "IIIHHFF GIHHFFF GGEEDDD GGEEEDD AAABBDC AABBBCC AAABCCC",
+    "hints": "amor medo copa cedo peça poder porém março campo ordem época compra perdão pedaço demora recado compadre"},
+   {"letters": "CAXEMIRA",
+    "grid": "BBCCAAA BBCCAAA BBDCFAA DDDFFFG EDIIIGG EEJJIGH EEJJHHH",
+    "hints": "cara área cima irmã cama meia cair arma acima crime marca caixa areia xícara caxemira"}
+  ]},
+ {"id": "miscaros-outono", "season": "outono", "district": "castelo-branco", "place": 6, "name": "Alcaide", "title": "Míscaros do Alcaide, Fundão", "picture": "pictures/miscaros-outono.webp",
+  "fact": "Em novembro, a aldeia do Alcaide faz uma festa do cogumelo, com passeios para os apanhar.",
+  "sets": [
+   {"letters": "PERIGOSA",
+    "grid": "CCBBBAA CCBBAAA DCCBAAA DDDHGGG DDHHHGG EEEFFII EEFFFII",
+    "hints": "após pois sair pior rosa pirão sério pegar persa ópera pesar região prisão poesia poeira perigosa"},
+   {"letters": "FLORACAO",
+    "grid": "AAABBBC AAABBCC AAFFBCC EEEFGGG DEEFGHH DDJJHHI DDJJIII",
+    "hints": "cara fora ação caro flor cala raça oral falar claro clara calor coroa fraco oração falcão floração"}
+  ]},
+ {"id": "monsanto-outono", "season": "outono", "district": "castelo-branco", "place": 7, "name": "Monsanto", "title": "Aldeia de Monsanto", "picture": "pictures/monsanto-outono.webp",
+  "fact": "Há casas que têm um único penedo a fazer de telhado. Chamam-lhes casas de uma só telha.",
+  "sets": [
+   {"letters": "ESCALADO",
+    "grid": "EEFFIII EEFFIHH EDDFGGH DDDGGGH AADCCCB AAACCBB AAACBBB",
+    "hints": "cada lado dela ação sala casal salão acaso lesão escola escada adesão escalado"},
+   {"letters": "PORTATIL",
+    "grid": "GGFFEEE GGFFFEE GHHDDDC HHHDCCC IBBDACA IIBBAAA IIBBAAA",
+    "hints": "pirão total porta prato parto loira pátio trato tropa torta portal triplo portátil"}
+  ]},
+ {"id": "marvao-outono", "season": "outono", "district": "portalegre", "place": 1, "name": "Marvão", "title": "Castelo de Marvão", "picture": "pictures/marvao-outono.webp",
+  "fact": "Do alto do castelo avista-se quase toda a Estremadura espanhola.",
+  "sets": [
+   {"letters": "ESTREITA",
+    "grid": "GGIIAAA GIIJAAA GHJJCAA HHHJCCC BBFEEEC BBFEEDD BBFFDDD",
+    "hints": "este três sair site arte sete trás tira estar série treta triste testar estreita"},
+   {"letters": "MARATONA",
+    "grid": "JJHEEDD JHHHEED JIIGEDD IIGGFFF CCCGFAA CBBBAAA CBBBAAA",
+    "hints": "amor nota mata mato toma arma mora amar tomar matar torna morta notar norma montar romana maratona"}
+  ]},
+ {"id": "alter-outono", "season": "outono", "district": "portalegre", "place": 2, "name": "Alter do Chão", "title": "Cavalos de Alter do Chão", "picture": "pictures/alter-outono.webp",
+  "fact": "À tarde, as éguas saem para o pasto. Muitas levam os poldros ao lado.",
+  "sets": [
+   {"letters": "LUSITANO",
+    "grid": "AAACCDD AAACEDD AACCEED BBBGGEE BBBHGGF IIIHGFF IIHHHFF",
+    "hints": "união santo sinal aluno usina nisto sinto latino ilusão lusitano"},
+   {"letters": "PARECIDO",
+    "grid": "DDEEAAA DDEEAAA DFGECAA FFGGCCC FFGGHHC BBBHHII BBBHIII",
+    "hints": "pirão poder época pedir rádio preço perda padre pedra cópia edição rápido criado prédio parecido"}
+  ]},
+ {"id": "castelo-de-vide-outono", "season": "outono", "district": "portalegre", "place": 3, "name": "Castelo de Vide", "title": "Castelo de Vide", "picture": "pictures/castelo-de-vide-outono.webp",
+  "fact": "Entre o castelo e a Fonte da Vila fica a antiga judiaria, com a sinagoga.",
+  "sets": [
+   {"letters": "AMIGAVEL",
+    "grid": "BBHHGGG BBIHGFG BBIHHFF IIICCFF EEDCCAA EDDCAAA EEDDAAA",
+    "hints": "email magia alemã aveia amiga levam valem viagem amigável"},
+   {"letters": "CUIDADOR",
+    "grid": "GGBBBAA GGBBAAA GHHBAAA IIHHCCC IIIHCDC EEEFFDD EEFFFDD",
+    "hints": "rádio áudio ácido corda caído odiar doida criado cuidar cuidador"}
+  ]},
+ {"id": "elvas-outono", "season": "outono", "district": "portalegre", "place": 4, "name": "Elvas", "title": "Aqueduto da Amoreira, Elvas", "picture": "pictures/elvas-outono.webp",
+  "fact": "Os primeiros 1300 metros do aqueduto não se veem: vão debaixo da terra.",
+  "sets": [
+   {"letters": "INTEGRAL",
+    "grid": "FFFGIII FFGGIHH CGGBIHH CCCBBBH ACADBBE AAADDDE AAADEEE",
+    "hints": "geral ligar negra letra negar tigre grita gentil genial integral"},
+   {"letters": "IMEDIATO",
+    "grid": "BBFFIII BBFFIIH BBFGGHH DDGGGHH CDDEAAA CCDEAAA CCEEEAA",
+    "hints": "ideia média médio ótima moeda dieta odeia idiota idioma imediato"}
+  ]},
+ {"id": "sao-mamede-outono", "season": "outono", "district": "portalegre", "place": 5, "name": "São Mamede", "title": "Serra de São Mamede", "picture": "pictures/sao-mamede-outono.webp",
+  "fact": "No outono, carvalhos e castanheiros enfeitam a serra, e as vinhas ficam amarelas e vermelhas.",
+  "sets": [
+   {"letters": "TOUPEIRA",
+    "grid": "BBBDEEE BBDDDEF BCCDDEF CCCHFFF AACHHGG AAAHIGG AAAIIIG",
+    "hints": "tipo arte pior auto tiro pirão parte outra perto porta autor teoria poeira aperto toupeira"},
+   {"letters": "ADVERTIR",
+    "grid": "AAABBGG AABBBGG AAABCCH FFFCCHH FDEECHI DDEJJJI DDEEJII",
+    "hints": "vida arte tira vira dita reta erva veia tarde terra tirar virar dieta trair evitar direta deitar editar advertir"}
+  ]},
+ {"id": "montado-outono", "season": "outono", "district": "portalegre", "place": 6, "name": "Montado", "title": "Sobreiros do Alto Alentejo", "picture": "pictures/montado-outono.webp",
+  "fact": "A azinheira dá bolotas e o sobreiro dá landes. No outono, os porcos comem-nas debaixo das árvores.",
+  "sets": [
+   {"letters": "PERDIGAO",
+    "grid": "DDDHBBB DDCHHBB DCCCHEB GGCCEEE GGGFEAA IFFFAAA IIIFAAA",
+    "hints": "pior raio agir pago pega pirão poder pedir pegar rádio perda região rápido prédio perdão poeira perdigão"},
+   {"letters": "RETOMADA",
+    "grid": "BBBCAAA BBCCAAA BCCCEAA GGGHEEE GGHHHFE DDDIIFF DDDIIFF",
+    "hints": "toda amor área medo arte tarde morte ordem tomar matar termo tomada demora amador adotar morada retomada"}
+  ]},
+ {"id": "azeitona-outono", "season": "outono", "district": "portalegre", "place": 7, "name": "Azeitona", "title": "Apanha da azeitona, Campo Maior", "picture": "pictures/azeitona-outono.webp",
+  "fact": "A azeitona apanha-se no fim do outono. Bate-se nos ramos com uma vara, por cima de panos.",
+  "sets": [
+   {"letters": "AGRIDOCE",
+    "grid": "CCBBAAA CCCBAAA CDBBBAA DDDIHHH DDGIIIH FFGGGEE FFFGEEE",
+    "hints": "cedo cair doce rico raio rádio cargo droga ácido corda credo região edição criado recado agridoce"},
+   {"letters": "MANIVELA",
+    "grid": "HHEEFFF GHHEEDF GIIIEDD GGIJJDD AAJJCCC AAABBBC AAABBBC",
+    "hints": "além vale leva meia vila alma lima nela nível email alemã naval mania aveia animal lâmina manivela"}
+  ]},
+ {"id": "templo-outono", "season": "outono", "district": "evora", "place": 1, "name": "Évora", "title": "Templo romano de Évora", "picture": "pictures/templo-outono.webp",
+  "fact": "Restam 14 colunas, de granito e mármore. A base tem 25 metros por 15.",
+  "sets": [
+   {"letters": "RELIGIAO",
+    "grid": "GGGHJJJ DDGHJEE DDHHIIE DBBBIEE AABBIFF AAABCCF AAACCCF",
+    "hints": "algo real liga leão raio agir gelo lago geral ligar largo loira grilo região glória legião religião"},
+   {"letters": "INFLAMAR",
+    "grid": "AAAGGGH AAAFFGH AAFFCHH JJDDCCC EJJDCBB EEIDDBB EEIIIBB",
+    "hints": "irmã alma lima arma amar fila fria maia falar final firma mania afinal animal filmar lâmina inflamar"}
+  ]},
+ {"id": "arraiolos-outono", "season": "outono", "district": "evora", "place": 2, "name": "Arraiolos", "title": "Tapetes de Arraiolos", "picture": "pictures/arraiolos-outono.webp",
+  "fact": "Ao lado do pelourinho, um centro conta a história dos tapetes de Arraiolos.",
+  "sets": [
+   {"letters": "DESFILAR",
+    "grid": "FFFIHHH DDFIIHG DDFIIHG DBBBGGG AABBCEE AAABCEE AAACCCE",
+    "hints": "líder lidar frase ideal laser seria feira ferida desfilar"},
+   {"letters": "COLETIVA",
+    "grid": "AAAEDDD AAAEEDD AACEEHH CCCIIHH BBCIIIH BBFFFGG BBFFGGG",
+    "hints": "volta lição ética ativo vital vilão vocal leito loiça aceito coletiva"}
+  ]},
+ {"id": "almendres-outono", "season": "outono", "district": "evora", "place": 3, "name": "Almendres", "title": "Cromeleque dos Almendres", "picture": "pictures/almendres-outono.webp",
+  "fact": "A uns 3 quilómetros há outro monumento: uma pedra enorme, de pé e sozinha, o Menir dos Almendres.",
+  "sets": [
+   {"letters": "MISTERIO",
+    "grid": "BBBECCC HBBEEEC HHBIEDC HHIIDDD GGIIDAA GFFFAAA GGFFAAA",
+    "hints": "morte sério sorte termo setor sítio ritmo metro misto sírio mérito sétimo emitir mistério"},
+   {"letters": "TERMINAL",
+    "grid": "BBBIHHH BBBIHGH FFIIIGG FFDDDGG FEDDAAA EECCAAA EECCCAA",
+    "hints": "letra metal email latim teria entra anime manter mental mentir terminal"}
+  ]},
+ {"id": "estremoz-outono", "season": "outono", "district": "evora", "place": 4, "name": "Estremoz", "title": "Bonecos de Estremoz", "picture": "pictures/estremoz-outono.webp",
+  "fact": "Os primeiros bonecos eram santos. Depois vieram as cenas do Alentejo: ceifeiras, pastores e mulheres à janela.",
+  "sets": [
+   {"letters": "ESCULTOR",
+    "grid": "BBBCDDD BBBCCDE IIICCDE IIHHEEE AAHHGGF AAAHGFF AAAGGFF",
+    "hints": "certo sorte corte setor culto cruel terço turco útero século escuro sector escultor"},
+   {"letters": "IMPORTAR",
+    "grid": "HHHIAAA HGIIAAA HGIIBAA GGGFBBB DFFFEBB DFEEECC DDDECCC",
+    "hints": "pirão maior irmão tomar tirar porta ótima morta primo morar partir piorar importar"}
+  ]},
+ {"id": "planicie-outono", "season": "outono", "district": "evora", "place": 5, "name": "Alentejo", "title": "Planície alentejana", "picture": "pictures/planicie-outono.webp",
+  "fact": "O sobreiro não perde as folhas no inverno. Por isso há sempre verde na planície.",
+  "sets": [
+   {"letters": "AGRICOLA",
+    "grid": "IHHHEEE IHDDEEC IIDDCCC GGGDDCC FGGBAAA FFBBBAA FFBBAAA",
+    "hints": "cara algo ação liga cair agora claro graça cargo clara ligar glória lógica racial agrícola"},
+   {"letters": "RELATIVO",
+    "grid": "EEEDAAA EEDDAAA IHDDDAA IHHHBBB IIGGCBB FFGGCCB FFFGCCC",
+    "hints": "real alto vale arte veio volta levar livre valor verão letra voltar evitar teoria leitor relato relativo"}
+  ]},
+ {"id": "evoramonte-outono", "season": "outono", "district": "evora", "place": 6, "name": "Évoramonte", "title": "Castelo de Évoramonte", "picture": "pictures/evoramonte-outono.webp",
+  "fact": "Em 1834 assinou-se aqui a paz entre D. Pedro e D. Miguel. D. Miguel partiu para o exílio.",
+  "sets": [
+   {"letters": "REALISTA",
+    "grid": "CCCBAAA CCBBAAA ECBBBAA EEIIIFF EEIDDFF GGDDDHF GGGDHHH",
+    "hints": "três área sair site real estar atrás letra areia atlas laser alerta estará relata realista"},
+   {"letters": "PARECIAM",
+    "grid": "EBBBAAA EBBBAAA EEEFFAA CCCFHHH DCCFFIH DDCGGII DDDGGGI",
+    "hints": "para cara área cima irmã acima praia crime marca praça areia campeã pareça caíram pareciam"}
+  ]},
+ {"id": "monsaraz-outono", "season": "outono", "district": "evora", "place": 7, "name": "Monsaraz", "title": "Monsaraz e o lago de Alqueva", "picture": "pictures/monsaraz-outono.webp",
+  "fact": "No outono, os campos à volta ficam cor de ocre. É também o tempo das vindimas.",
+  "sets": [
+   {"letters": "CAMPONES",
+    "grid": "CCCEEDD CCCEDDD FFIEEHD FFIIHHH GFIBAAA GGBBBAA GGBBAAA",
+    "hints": "nome após pena copa cena menos campo época senão poema censo menção pensão espaço camponês"},
+   {"letters": "IMPACTAR",
+    "grid": "BBEEDDD BBEEDDC BBEIICC HHIIICC HHGGGAA FHFGAAA FFFGAAA",
+    "hints": "acima praia marca carta matar praça prata marta trama citar pátria pirata impactar"}
+  ]},
+ {"id": "palmela-outono", "season": "outono", "district": "setubal", "place": 1, "name": "Palmela", "title": "Castelo de Palmela", "picture": "pictures/palmela-outono.webp",
+  "fact": "Palmela foi uma das sedes mais importantes da Ordem de Santiago. O antigo convento é hoje uma pousada.",
+  "sets": [
+   {"letters": "SALVADOR",
+    "grid": "AAACCBB AAACCBB AADCDBB IHDDDFF IHHHFFE IIJGGEE JJJGGEE",
+    "hints": "lado sala alvo rosa roda oral voar doar valor solar salão lavar dólar salvar ladrão salvador"},
+   {"letters": "OBRIGADO",
+    "grid": "EEIICCC EEIIJCC HEJJJBB HHGGBBB DHFGABA DDFGAAA DDFFAAA",
+    "hints": "obra raio ódio agir roda giro gira doar rádio droga órgão bordo diabo gordo abrigo obrigado"}
+  ]},
+ {"id": "sado-outono", "season": "outono", "district": "setubal", "place": 2, "name": "Sado", "title": "Golfinhos do Sado", "picture": "pictures/sado-outono.webp",
+  "fact": "Cada golfinho do Sado tem um nome. Distinguem-se uns dos outros pela barbatana das costas.",
+  "sets": [
+   {"letters": "MAMIFERO",
+    "grid": "CCCDAAA CCDDAAA GGDDEAA GGFFEEE GBFFHIE BBBFHII BBHHHII",
+    "hints": "forma maior irmão firma foram feira forem marfim mamífero"},
+   {"letters": "DIRETORA",
+    "grid": "AAAHGGG AAAHGGF AACHHHF CCCIFFF BCIIEEE BBIIDDE BBBDDDE",
+    "hints": "tarde terra tirar rádio redor torre dieta odiar trair rodar teoria direto editor direta diretora"}
+  ]},
+ {"id": "azeitao-outono", "season": "outono", "district": "setubal", "place": 3, "name": "Azeitão", "title": "Queijo e moscatel de Azeitão", "picture": "pictures/azeitao-outono.webp",
+  "fact": "É feito com leite cru de ovelha e flor de cardo. Cura entre 20 e 40 dias.",
+  "sets": [
+   {"letters": "SOCIAVEL",
+    "grid": "FFAAADD FFAAADD CFAAIDE CCIIIEE CCIHHEE BBBHGGG BBBHHGG",
+    "hints": "coisa visão lição lesão vilão selva vocal loiça escola social sociável"},
+   {"letters": "PARECIDA",
+    "grid": "CCCEDDD BBCEEDD BBCEEGG BBFFFGG AAFFIIG AAAIIHH AAAIHHH",
+    "hints": "pedir praia praça perda padre pedra piada areia perca criada cadeia rápida parecida"}
+  ]},
+ {"id": "espichel-outono", "season": "outono", "district": "setubal", "place": 4, "name": "Cabo Espichel", "title": "Santuário do Cabo Espichel", "picture": "pictures/espichel-outono.webp",
+  "fact": "Perto do santuário há uma capelinha, a Ermida da Memória. Os azulejos contam a lenda da Senhora do Cabo.",
+  "sets": [
+   {"letters": "LENDARIO",
+    "grid": "EEIIIHH EEIIGHH EFFGGGH FFFGDDD AACCCDD AAACBBB AAACBBB",
+    "hints": "rádio líder linda lindo lidar reino renda aonde lenda ideal adorei lendário"},
+   {"letters": "TRADUCAO",
+    "grid": "EEEFFHH DEEFHHH DDFFGII DDGGGII AACCGIB AAACCBB AAACBBB",
+    "hints": "outra autor carta troca tocar atuar corda turco turca cauda cartão autora adotar tradução"}
+  ]},
+ {"id": "carrasqueira-outono", "season": "outono", "district": "setubal", "place": 5, "name": "Carrasqueira", "title": "Cais palafítico da Carrasqueira", "picture": "pictures/carrasqueira-outono.webp",
+  "fact": "O cais fez-se nos anos 50 e 60, com estacas de madeira tortas. Muita gente vem ver o pôr do sol.",
+  "sets": [
+   {"letters": "PESCADOR",
+    "grid": "BBBFFEE BBBFFEE DDHFCCE DDHHCCC DDHGCAA IIGGAAA IIGGAAA",
+    "hints": "após copa cedo peça doce poder época preço perda padre pedra perdão pedaço recado pescador"},
+   {"letters": "DIAMETRO",
+    "grid": "EEEFCCC EEFFFCC BBFDDDC BBBDDII ABADHII AAAHHGG AAAHGGG",
+    "hints": "toda meio amor medo maio maior tarde morte irmão ordem tomar marido teoria direto editor direta demora diâmetro"}
+  ]},
+ {"id": "flamingos-outono", "season": "outono", "district": "setubal", "place": 6, "name": "Alcochete", "title": "Flamingos do Tejo, Alcochete", "picture": "pictures/flamingos-outono.webp",
+  "fact": "Nas salinas do Samouco, em Alcochete, veem-se flamingos, garças e pernilongos.",
+  "sets": [
+   {"letters": "MIGRACAO",
+    "grid": "CCEEFFF CCCEEFF BCBEGGH BBBGGGH ABAIDHH AAAIDDD AAAIIDD",
+    "hints": "cara amor maio cima ação agora maior março irmão acima marca mágico mágica magoar migração"},
+   {"letters": "TEMATICO",
+    "grid": "HHHIIDD HBBBIDD GBBBICD GGJJCCC FGJJCAA FFEEAAA FEEEAAA",
+    "hints": "meio maio cima tema meia mato toma meta ótima ética tomei comité temático"}
+  ]},
+ {"id": "arrabida-outono", "season": "outono", "district": "setubal", "place": 7, "name": "Arrábida", "title": "Serra da Arrábida", "picture": "pictures/arrabida-outono.webp",
+  "fact": "Para chegar à Lapa de Santa Margarida descem-se mais de 200 degraus. A gruta tem uma capela lá dentro.",
+  "sets": [
+   {"letters": "ESPREITA",
+    "grid": "EEBBAAA EEBBBAA ECCBAAA CCCFFGG DDCFFFG DIIIHGG DDDIHHH",
+    "hints": "este três sair site arte parte estar série pista preta persa espera presta preste espreita"},
+   {"letters": "MARCANTE",
+    "grid": "CCBBAAA CCCBBAA CEBBAAA EEEDDGG FEDDDGG FFDIIHG FFIIHHH",
+    "hints": "cara área arte tema cama certa marca carta matar terça carne manter cantar caneta marcante"}
+  ]},
+ {"id": "beja-outono", "season": "outono", "district": "beja", "place": 1, "name": "Beja", "title": "Torre de Menagem de Beja", "picture": "pictures/beja-outono.webp",
+  "fact": "São cerca de 200 degraus até ao alto da torre. Lá de cima vê-se tudo à volta.",
+  "sets": [
+   {"letters": "MOURARIA",
+    "grid": "DDFFIII DDFAAAI CDFAAAE CCCAAEE CBJJEEH BBJJGHH BBBGGGH",
+    "hints": "amor maio irmã ruim arma raio mora amar maior irmão morar moura aurora mouraria"},
+   {"letters": "DELICADO",
+    "grid": "CCCFDDD BBCFDDE BBCFFEE BBJJJEE AAJIIIG AAAHHIG AAAHHGG",
+    "hints": "lado dela cedo dado doce leão dedo dica idade ideal lição ácido caído doida cidade edição delicado"}
+  ]},
+ {"id": "cante-outono", "season": "outono", "district": "beja", "place": 2, "name": "Cante alentejano", "title": "Cante alentejano", "picture": "pictures/cante-outono.webp",
+  "fact": "Há cada vez mais jovens a cantar. Nas tabernas, ainda se canta às vezes depois do trabalho.",
+  "sets": [
+   {"letters": "VERONICA",
+    "grid": "BBBCAAA BBBCAAA HHCCCAA HIIIEEE HHIIFED GGFFFED GGGFDDD",
+    "hints": "verão reino carne navio ícone creio noiva enviar acervo verónica"},
+   {"letters": "ALIMENTO",
+    "grid": "AAADDEE AAADDDE AABBBEE GGBBIII FGBHHII FGGHHCC FFFHCCC",
+    "hints": "então noite ontem monte ótima metal email lento limão manto mental latino alimento"}
+  ]},
+ {"id": "mertola-outono", "season": "outono", "district": "beja", "place": 3, "name": "Mértola", "title": "Mértola", "picture": "pictures/mertola-outono.webp",
+  "fact": "A torre de menagem guarda peças do tempo em que a Ordem de Santiago vivia em Mértola.",
+  "sets": [
+   {"letters": "MERCANTE",
+    "grid": "AAAHHCC AAAGHCC AAGGHHC DDGGIII DDFFFII DEEFBBB EEEFBBB",
+    "hints": "certa terça carne recém temer meter creme manter mercante"},
+   {"letters": "ORIENTAL",
+    "grid": "FEEEAAA FFFEAAA GGFECAA GGIICCC HGIICBB HHIDDBB HHDDDBB",
+    "hints": "então noite norte torna reino letra notar loira lento leito teoria treino rotina leitor oriental"}
+  ]},
+ {"id": "sardao-outono", "season": "outono", "district": "beja", "place": 4, "name": "Cabo Sardão", "title": "Cegonhas do Cabo Sardão", "picture": "pictures/sardao-outono.webp",
+  "fact": "Estes ninhos eram das águias-pesqueiras. Agora vivem neles as cegonhas.",
+  "sets": [
+   {"letters": "VISTORIA",
+    "grid": "EEEFAAA EEFFAAA IIFFABA IIGGBBB IGGDBCB HHGDCCC HHHDDDC",
+    "hints": "visão sítio votar síria ativo vasto astro sírio visita vistoria"},
+   {"letters": "HUMORADA",
+    "grid": "AAAFFFG AAACCFG AACCHGG BBCHHHI JBBEEII JBBEDDI JJEEDDD",
+    "hints": "hora amor arma mora moda dura amar muda mudar humor drama moura amador morada maduro humorada"}
+  ]},
+ {"id": "talha-outono", "season": "outono", "district": "beja", "place": 5, "name": "Vinho de talha", "title": "Vinho de talha, Vidigueira", "picture": "pictures/talha-outono.webp",
+  "fact": "No dia 11 de novembro, o São Martinho, abrem-se as primeiras talhas para provar o vinho novo.",
+  "sets": [
+   {"letters": "TRADICAO",
+    "grid": "HHHIDDD EHIIDDD EEFIFGG EEFFFGG BBCCAAG BBBCAAA BCCCAAA",
+    "hints": "cada toda cara ação data rádio carta troca tocar ácido corda criado criada cartão adotar adição tradição"},
+   {"letters": "PATRONAL",
+    "grid": "AAACCJJ AAACCJJ AABBCII EEBBBHI DEEBHHI DDEFFHG DDFFGGG",
+    "hints": "para alto alta nota ator rota oral rato plano porta natal torna ponta prata portal planta pronta patrão patronal"}
+  ]},
+ {"id": "pulo-do-lobo-outono", "season": "outono", "district": "beja", "place": 6, "name": "Pulo do Lobo", "title": "Pulo do Lobo, Guadiana", "picture": "pictures/pulo-do-lobo-outono.webp",
+  "fact": "O Guadiana traz muita argila. Por isso a água parece turva.",
+  "sets": [
+   {"letters": "TREMENDO",
+    "grid": "BCCCGGG BBBCGGI BBCCHII FFFHHHI FDFEEAA DDDEAAA DDEEAAA",
+    "hints": "onde nome medo trem neto morte norte ontem ordem monte menor dentro enorme dentre doente mentor tremendo"},
+   {"letters": "COMPETIR",
+    "grid": "BBBDIII BBDDDHI CBDDGHH CCCGGGH CCFFGAA EEFFAAA EEEFAAA",
+    "hints": "meio tipo pior tiro rico tempo morte certo porém perto comer prémio mérito comité competir"}
+  ]},
+ {"id": "porco-preto-outono", "season": "outono", "district": "beja", "place": 7, "name": "Barrancos", "title": "Porco preto no montado, Barrancos", "picture": "pictures/porco-preto-outono.webp",
+  "fact": "De novembro a março, os porcos andam no montado. Comem 7 a 10 quilos de bolotas e ervas por dia.",
+  "sets": [
+   {"letters": "MALANDRO",
+    "grid": "AAAEEFF AAAEEEF BAACCFF BBCCCII BBBCIIH DDDGGGH DDDGGHH",
+    "hints": "nada lado amor alma arma andar moral drama norma dólar ronda normal mandar ladrão amador morada romana malandro"},
+   {"letters": "ROTULADO",
+    "grid": "AAACCCE AAABCEE AABBCEE DBBBJJJ DDGGGIJ DDFGHII FFFHHHI",
+    "hints": "tudo todo toda lado alto luta auto dura outro outra autor lutar dólar ultra doutor adulto rotulado"}
+  ]},
+ {"id": "piedade-outono", "season": "outono", "district": "faro", "place": 1, "name": "Ponta da Piedade", "title": "Ponta da Piedade, Lagos", "picture": "pictures/piedade-outono.webp",
+  "fact": "O farol da Ponta da Piedade é de 1913.",
+  "sets": [
+   {"letters": "LUMINOSA",
+    "grid": "FEEEAAA FFEBAAA FGEBBAA GGGBBBC IHHHDCC IHJJDCC IIJJDDD",
+    "hints": "numa maio lima mano mina lisa sino mona união sinal aluno usina limão ilusão luminosa"},
+   {"letters": "IMPLANTE",
+    "grid": "FFDDDEE FHHDDEE FGHHJBE GGGJJBB AAAJBBB AAACCII AACCCII",
+    "hints": "pela além pena tema meia lima nela tela penal metal email plena latim mental painel implante"}
+  ]},
+ {"id": "chamines-outono", "season": "outono", "district": "faro", "place": 2, "name": "Algarve", "title": "Chaminés algarvias", "picture": "pictures/chamines-outono.webp",
+  "fact": "Quase todas são brancas, da cal, mas também há chaminés cor de ocre e azuis.",
+  "sets": [
+   {"letters": "CHARMOSA",
+    "grid": "IHHHGGG IIHFGGE IIHFFFE DDDFEEE DBDCCAA BBCCAAA BBBCAAA",
+    "hints": "março chama marca achar casar acaso rocha macho chamar marcha charmosa"},
+   {"letters": "FERROVIA",
+    "grid": "EIIIAAA EEEIAAA HEGJJAA HHGJJBB HGGFCBB DDFFCBB DDDFCCC",
+    "hints": "fora veio erro frio raio fria vira raro favor verão virar ferir árvore ferrovia"}
+  ]},
+ {"id": "ria-formosa-outono", "season": "outono", "district": "faro", "place": 3, "name": "Ria Formosa", "title": "Ria Formosa", "picture": "pictures/ria-formosa-outono.webp",
+  "fact": "Outubro e novembro são os melhores meses para ver as aves que passam na migração.",
+  "sets": [
+   {"letters": "ESTUARIO",
+    "grid": "AAAGGGH AAAGGHH AACFHHI CCCFFII BCEFFII BBEEEDD BBBEDDD",
+    "hints": "estar outra sério autor sorte setor úteis útero astro teoria sertão estuário"},
+   {"letters": "MALDICAO",
+    "grid": "CCCHHII BBCHHHI BBCGGII BBGGFFF AAGEEFD AAAEEFD AAAEDDD",
+    "hints": "acima clima lição ácido limão caído loiça comida adição maldição"}
+  ]},
+ {"id": "cataplana-outono", "season": "outono", "district": "faro", "place": 4, "name": "Cataplana", "title": "Cataplana algarvia", "picture": "pictures/cataplana-outono.webp",
+  "fact": "Não se abre para mexer: agita-se a cataplana fechada, e o que está lá dentro mistura-se.",
+  "sets": [
+   {"letters": "LINGUADO",
+    "grid": "AAAEEFF AAAEEFG AADEFFG DDDHGGG DCHHHBB CCHIIBB CCIIIBB",
+    "hints": "união linda igual lindo longa áudio aluno língua ângulo linguado"},
+   {"letters": "CONTADOR",
+    "grid": "BBBHHII BBBHHII FFFHGGI FFEEGGG CEEDDAA CEDDAAA CCCDAAA",
+    "hints": "conta torna troca torno tocar canto coroa noção notar corda contra acordo contar cantor contador"}
+  ]},
+ {"id": "silves-outono", "season": "outono", "district": "faro", "place": 5, "name": "Silves", "title": "Castelo de Silves", "picture": "pictures/silves-outono.webp",
+  "fact": "No castelo há uma cisterna moura com 5 metros de fundo e uma estátua de bronze de D. Sancho I.",
+  "sets": [
+   {"letters": "PODEROSA",
+    "grid": "GGGHAAA EGGHAAA EEHHBAA EEFFBBB CFFIIBB CCFIDDD CCCIDDD",
+    "hints": "após rosa roda sopa doar poder perda padre pedra persa ópera perdão poderá pesado poderosa"},
+   {"letters": "DECLINAR",
+    "grid": "HHHFFEE IHHFFFE IIGGGEE IIGGDDD AAABBCD AABBCCD AAABBCC",
+    "hints": "líder linda lidar carne renda lenda ideal lance lidera declinar"}
+  ]},
+ {"id": "medronho-outono", "season": "outono", "district": "faro", "place": 6, "name": "Monchique", "title": "Medronhos de Monchique", "picture": "pictures/medronho-outono.webp",
+  "fact": "Em Monchique, os medronhos apanham-se de outubro a dezembro. A aguardente faz-se na primavera.",
+  "sets": [
+   {"letters": "TENTADOR",
+    "grid": "AAADCCC AAADDCC AAFDDDC HHFFEEE HFFGEEB HIGGGBB IIIGBBB",
+    "hints": "onde toda arte nota onda então tanto tarde norte torna renda dentro tentar teatro tentador"},
+   {"letters": "PROXIMAL",
+    "grid": "DCCCAAA DDCBAAA DDCBBAA IIBBBFF IIIGFFE HHHGFEE HHGGGEE",
+    "hints": "pirão maior irmão moral primo amplo loira limão impor pilar limpar proximal"}
+  ]},
+ {"id": "sao-vicente-outono", "season": "outono", "district": "faro", "place": 7, "name": "Cabo de São Vicente", "title": "Farol do Cabo de São Vicente", "picture": "pictures/sao-vicente-outono.webp",
+  "fact": "Em 1587, o corsário Francis Drake atacou o cabo, e a torre do farol foi destruída. Refez-se em 1606.",
+  "sets": [
+   {"letters": "TORMENTA",
+    "grid": "AAAICCC AAAIIIC AABHHCC BBBHHGG EBBFDGG EFFFDDG EEEFDDD",
+    "hints": "nome amor arte tema nota então tanto morte norte ontem tomar manter tentar teatro montar morena mentor tormenta"},
+   {"letters": "ANIMADOR",
+    "grid": "EEECDDD EECCDDD BBCCCGG BBBIIGG AABIIGH AAAFFHH AAAFFFH",
+    "hints": "nada amor maio irmã arma ainda maior irmão rádio andar drama marido mandar amador morada romana animador"}
+  ]},
+ {"id": "santana-outono", "season": "outono", "district": "madeira", "place": 1, "name": "Santana", "title": "Casas de Santana", "picture": "pictures/santana-outono.webp",
+  "fact": "A palha do telhado é de trigo ou centeio. No sótão guardava-se a colheita.",
+  "sets": [
+   {"letters": "ACOLHIDA",
+    "grid": "JJDDDEI JJDDEEI GGGEEII GBBBHHH AABBCFH AAABCFF AAACCCF",
+    "hints": "cada lado acha ação ilha chão cala dica lição ácido caído loiça adição achado acolhida"},
+   {"letters": "MARGINAL",
+    "grid": "GGCCAAA GGCCAAA HHFCBAA HFFFBBB HJJJIBB EEJIIDD EEEIDDD",
+    "hints": "liga irmã alma lima arma agir amar maia ligar larga magia grama mania animal lâmina marginal"}
+  ]},
+ {"id": "cestos-outono", "season": "outono", "district": "madeira", "place": 2, "name": "Monte", "title": "Carros de cesto do Monte", "picture": "pictures/cestos-outono.webp",
+  "fact": "São uns 2 quilómetros em 10 minutos. Os travões são as solas de borracha das botas dos carreiros.",
+  "sets": [
+   {"letters": "EMPURRAO",
+    "grid": "DDFFGGG DDFFFGG EDEIIHH EEEIHHH CCCIIAA CBBBAAA CBBBAAA",
+    "hints": "porém roupa morar poema moura ópera parou operar romper empurrão"},
+   {"letters": "ANGELICO",
+    "grid": "JJHHHCC JEHEDCC JEEEDDC FFFIIDD AAFBIIG AAABBGG AAABBBG",
+    "hints": "algo liga cena nela leão gelo lago anel longe longa lance lição ícone loiça colega lógica colina legião angélico"}
+  ]},
+ {"id": "sao-tiago-outono", "season": "outono", "district": "madeira", "place": 3, "name": "Funchal", "title": "Forte de São Tiago, Funchal", "picture": "pictures/sao-tiago-outono.webp",
+  "fact": "Em 1803 houve uma grande cheia no Funchal. O forte deu abrigo às vítimas.",
+  "sets": [
+   {"letters": "CUSTODIA",
+    "grid": "DDBBAAA DDBBBAA DCCBAAA CCCGFFF HGGGFFE HGIIIEE HHHIIEE",
+    "hints": "coisa costa áudio ácido suíça caído usado citado custódia"},
+   {"letters": "POTENCIA",
+    "grid": "AAAHBBB AAHHBBB AAAHHII GGGFIII CGGFFFD CCEEEFD CCEEDDD",
+    "hints": "então noite conta época ponte canto ponta cento peito pinto pacote pânico potência"}
+  ]},
+ {"id": "porto-santo-outono", "season": "outono", "district": "madeira", "place": 4, "name": "Porto Santo", "title": "Praia do Porto Santo", "picture": "pictures/porto-santo-outono.webp",
+  "fact": "De outubro a abril, a ilha fica sossegada, e a temperatura continua amena.",
+  "sets": [
+   {"letters": "CALOROSA",
+    "grid": "EFFFIII EEEFIHI EDGFGHH DDGGGHH DDBBBAA CCCBAAA CCBBAAA",
+    "hints": "claro casal clara calor casar solar salão acaso coroa calar oração calorosa"},
+   {"letters": "DIAMANTE",
+    "grid": "AAAGGHH AAAFGGH AAFFGHH BBFFIII BBCDIIE BBCDEEE CCCDDDE",
+    "hints": "ainda média dieta mania manda anime andam diante diamante"}
+  ]},
+ {"id": "levada-outono", "season": "outono", "district": "madeira", "place": 5, "name": "Levadas", "title": "Levadas da Madeira", "picture": "pictures/levada-outono.webp",
+  "fact": "Algumas levadas passam por túneis escuros e compridos. A do Caldeirão Verde tem cinco.",
+  "sets": [
+   {"letters": "CANTEIRO",
+    "grid": "AAAIIDD AAAIDDD AAHIDCC EEHHHCC EEGGGCC EFFGBBB FFFGBBB",
+    "hints": "arte nota cena tiro cair então noite conta certo norte certa contra centro contar teoria cantor treino canteiro"},
+   {"letters": "CARAMELO",
+    "grid": "HHHDDII GGHDDII GGFDDBB GFFFBBB CCCFAAB CEEEAAA CCEEAAA",
+    "hints": "além cara amor área real claro março comer marca clara moral reação alemão alarme caramelo"}
+  ]},
+ {"id": "arieiro-outono", "season": "outono", "district": "madeira", "place": 6, "name": "Pico do Arieiro", "title": "Pico do Arieiro", "picture": "pictures/arieiro-outono.webp",
+  "fact": "Nos dias mais limpos, vê-se daqui a ilha do Porto Santo.",
+  "sets": [
+   {"letters": "TEMPORAL",
+    "grid": "IGGGDDD IGHGDDC IIHHDCC FFFHCCC EFFBAAA EEBBBAA EEBBAAA",
+    "hints": "pelo pela além amor real tempo parte morte porém perto tomar portal templo relato mortal aperto temporal"},
+   {"letters": "RETORICA",
+    "grid": "FFFECCC FFEECCC HHHEEBB HIIIBBB DGGIAAB DDGGAAA DDDGAAA",
+    "hints": "arte erro tiro cair rico certo terra carro tirar criar certa teoria cortar trocar reitor torcer acerto retórica"}
+  ]},
+ {"id": "fanal-outono", "season": "outono", "district": "madeira", "place": 7, "name": "Fanal", "title": "Floresta do Fanal", "picture": "pictures/fanal-outono.webp",
+  "fact": "Alguns destes tis já aqui estavam quando os Portugueses descobriram a Madeira.",
+  "sets": [
+   {"letters": "METAFORA",
+    "grid": "FFFHDDD BFFHDDG BBHHDGG BBBCCGG AACCCII AAACEEI AAAEEEI",
+    "hints": "fora amor área fato arte forma morte forte tomar matar termo oferta afetar tarefa metáfora"},
+   {"letters": "CERTIDAO",
+    "grid": "AAACCEE AAACCEE AACCFFE HGGGFFF HGGDDDB HHIDDBB IIIDBBB",
+    "hints": "toda arte cedo tiro cair tarde certo rádio certa corte troca edição criado teoria direto editor direta certidão"}
+  ]},
+ {"id": "portas-da-cidade-outono", "season": "outono", "district": "acores", "place": 1, "name": "Ponta Delgada", "title": "Portas da Cidade, Ponta Delgada", "picture": "pictures/portas-da-cidade-outono.webp",
+  "fact": "As portas estavam no cais antigo. Em 1952 mudaram-nas para esta praça.",
+  "sets": [
+   {"letters": "CARDINAL",
+    "grid": "CCCIIIJ CCHHIJJ BBHHEEJ BBBGEEE BAAGGDD AAAGFFD AAAFFDD",
+    "hints": "nada cada cara cair rica anda cria cala ainda canal linda andar lidar dança criada lançar dançar racial cardinal"},
+   {"letters": "CHALEIRA",
+    "grid": "CDDDEEE CCCDIEE BBCDIJJ BBBIIJJ ABAHHHG AAAFHGG AAAFFFG",
+    "hints": "cara área real acha ilha cair rica cria achar clara cheia areia calar racial calhar chaleira"}
+  ]},
+ {"id": "furnas-outono", "season": "outono", "district": "acores", "place": 2, "name": "Furnas", "title": "Cozido das Furnas", "picture": "pictures/furnas-outono.webp",
+  "fact": "As panelas vão embrulhadas em panos, para a terra não entrar. Enterram-se antes de o sol nascer.",
+  "sets": [
+   {"letters": "REFEICAO",
+    "grid": "IIFFDDD IIFFFDD HIHCEEE HHHCCCE AAABCGE AABBBGG AAABBGG",
+    "hints": "ficar fraco aéreo focar feira força creio recife refeição"},
+   {"letters": "CONECTAR",
+    "grid": "HHIIFFF HHIIFFC HGGICCC GGGBBBC EEEBABA EDDBAAA EDDDAAA",
+    "hints": "então conta certo cerca norte certa corte torna troca terça contra centro contar câncer conectar"}
+  ]},
+ {"id": "biscoitos-outono", "season": "outono", "district": "acores", "place": 3, "name": "Biscoitos", "title": "Piscinas naturais dos Biscoitos", "picture": "pictures/biscoitos-outono.webp",
+  "fact": "Junto ao mar crescem vinhas em terra vulcânica. Delas faz-se o vinho verdelho.",
+  "sets": [
+   {"letters": "ESTOURAR",
+    "grid": "CBBBAAA CBBBAAA CCCIIAA GGGIIFF GHGIFFF HHEEDDD HHEEEDD",
+    "hints": "estar outra terra autor sorte setor torre útero astro sertão estourar"},
+   {"letters": "FOMENTAR",
+    "grid": "GGGIIHH FGGIIHH FFFEIHD FEEEDDD AAEBCCD AAABBCC AAABBBC",
+    "hints": "então forma morte norte forte ontem tomar fonte monte menor manter oferta montar morena fomentar"}
+  ]},
+ {"id": "angra-outono", "season": "outono", "district": "acores", "place": 4, "name": "Angra do Heroísmo", "title": "Angra do Heroísmo", "picture": "pictures/angra-outono.webp",
+  "fact": "O centro histórico de Angra é Património Mundial desde 1983.",
+  "sets": [
+   {"letters": "LENDARIA",
+    "grid": "AAACBBB AAACBBB AACCCII DDDEEII DDEEEIH FFGGGHH FFFGGHH",
+    "hints": "ainda líder linda andar lidar renda areia lenda arena ideal aldeia lendária"},
+   {"letters": "TERMINAR",
+    "grid": "GGBBAAA GGBBBAA FGDBAAA FFDDDII FFDEIIH CCEEIHH CCCEEHH",
+    "hints": "terra tirar trair teria entra anime matei entrar manter mentir terminar"}
+  ]},
+ {"id": "pico-outono", "season": "outono", "district": "acores", "place": 5, "name": "Pico", "title": "Montanha e vinhas do Pico", "picture": "pictures/pico-outono.webp",
+  "fact": "As vinhas nascem na própria rocha, quase sem terra. O vinho do Pico chegou à corte da Rússia.",
+  "sets": [
+   {"letters": "TROPECAR",
+    "grid": "AABBBCC AAABBCC AAABECC FFEEEII FFDDEIH FGGDDIH GGGDDHH",
+    "hints": "copa arte erro peça caro parte certo terra perto carro época cortar trocar pacote operar torcer acerto tropeçar"},
+   {"letters": "MEDIACAO",
+    "grid": "HHHGAAA HGGGAAA DDGFCAA DDFFCCC DDFFCCB IIEEEBB IIEEBBB",
+    "hints": "cada meio medo maio cima acima média médio moeda ácido caído edição comida médico cadeia médica adição mediação"}
+  ]},
+ {"id": "cagarros-outono", "season": "outono", "district": "acores", "place": 6, "name": "Cagarros", "title": "Cagarros dos Açores", "picture": "pictures/cagarros-outono.webp",
+  "fact": "Em outubro e novembro, há voluntários que apanham os cagarros perdidos nas estradas e os soltam de manhã.",
+  "sets": [
+   {"letters": "MOCIDADE",
+    "grid": "CCBBBAA CCCBAAA CEBBAAA EEEDGGG FEDDDGG FFDDIHH FFIIIHH",
+    "hints": "meio medo maio cima cedo idade média médio moeda ácido caído cidade edição comida médico médica décimo mocidade"},
+   {"letters": "PREGUICA",
+    "grid": "AAACCCD AAABCDD AABBCDD EBBBIII EEEHHHI EFFGHJJ FFGGGJJ",
+    "hints": "peça cair rica grau guia agir pega cria pegar perca parei paguei preguiça"}
+  ]},
+ {"id": "sete-cidades-outono", "season": "outono", "district": "acores", "place": 7, "name": "Sete Cidades", "title": "Lagoa das Sete Cidades", "picture": "pictures/sete-cidades-outono.webp",
+  "fact": "É a maior lagoa dos Açores. São duas águas lado a lado: a Lagoa Azul e a Lagoa Verde.",
+  "sets": [
+   {"letters": "SIMETRIA",
+    "grid": "AAACBBB AAACCCB AADCCBB DDDGGFF DEDGGFF EEIGHHF EEIIIHH",
+    "hints": "três sair site arte tema estar síria seria emitir sétima seriam simetria"},
+   {"letters": "VOLTAGEM",
+    "grid": "EEEDDCC EEDDDCC FFFGBBC FGGGBBB HIIJBAA HIIJAAA HHJJAAA",
+    "hints": "além algo alto vale tema leva alvo mato volta metal móvel motel voltam voltagem"}
+  ]},
+ {"id": "santa-luzia-outono", "season": "outono", "district": "viana", "place": 1, "name": "Viana do Castelo", "title": "Santuário de Santa Luzia", "picture": "pictures/santa-luzia-outono.webp",
+  "fact": "As rosáceas estão entre as maiores da Península Ibérica. Do adro veem-se o rio Lima e o mar.",
+  "sets": [
+   {"letters": "PRESENCA",
+    "grid": "GEEEAAA GEECAAA GGCCCAA JJJCBBB IIJFFBB IHFFDDB IHHHDDD",
+    "hints": "pena cena peça acre sena cera carne perna césar perca persa secar pensar nascer presença"},
+   {"letters": "PECUARIA",
+    "grid": "BBBCAAA BBBCAAA EECCCAA EFFFJJJ EEFGIIJ DDGGIHH DDDGIHH",
+    "hints": "para cara área peça cair capa rica cria praia praça areia perca pareça pecuária"}
+  ]},
+ {"id": "garranos-outono", "season": "outono", "district": "viana", "place": 2, "name": "Garranos", "title": "Garranos da serra", "picture": "pictures/garranos-outono.webp",
+  "fact": "Têm o pelo castanho e a crina escura. O seu maior inimigo é o lobo.",
+  "sets": [
+   {"letters": "LEVANTAR",
+    "grid": "DDDCCBB EDDCCBB EEFFCBB EEFFFGG AAAIIGG AAIIHGH AAAIHHH",
+    "hints": "levar natal letra arena lavar valer altar naval trava alerta levantar"},
+   {"letters": "CARDIACO",
+    "grid": "IIHHAAA IHHHAAA IIBFFAA BBBFFDD GBBFDDC GGEEDCC GGEEECC",
+    "hints": "rádio ácido corda circo caçar caído odiar criado criada adição cardíaco"}
+  ]},
+ {"id": "ponte-de-lima-outono", "season": "outono", "district": "viana", "place": 3, "name": "Ponte de Lima", "title": "Ponte de Lima", "picture": "pictures/ponte-de-lima-outono.webp",
+  "fact": "De quinze em quinze dias, à segunda-feira, o areal junto ao rio enche-se com a feira.",
+  "sets": [
+   {"letters": "PONTEIRO",
+    "grid": "EEDDCCC EEDDCBB EIHDCBB IIHHHBB IIHGGAA FFGGAAA FFFGAAA",
+    "hints": "noite norte ponto perto porto preto reino torno ponte peito pronto treino pintor ponteiro"},
+   {"letters": "DOUTRINA",
+    "grid": "AAAEEEF AAAEEFF AABBBFF CCBBIII CCBGIHI CDDGHHH DDDGGGH",
+    "hints": "outra união autor rádio torna áudio turno notar odiar ronda rotina doutrina"}
+  ]},
+ {"id": "moledo-outono", "season": "outono", "district": "viana", "place": 4, "name": "Moledo", "title": "Praia de Moledo", "picture": "pictures/moledo-outono.webp",
+  "fact": "O Forte da Ínsua tem forma de estrela. Lá dentro há um convento de franciscanos.",
+  "sets": [
+   {"letters": "CONGELAR",
+    "grid": "IIIBGGG IIBBBHG EEBBHHG EEFFFHH EDFCAAA DDFCCAA DDCCAAA",
+    "hints": "geral claro longe longa negro cargo carne calor negra lance colega congelar"},
+   {"letters": "ORQUIDEA",
+    "grid": "JJJBAAA IJBBAAA IBBBCAA IIHCCDD HHHCCDD GFFFEED GGGFEEE",
+    "hints": "aqui raio dura quão duro roda euro doar daqui rádio áudio roque odiar queria orquídea"}
+  ]},
+ {"id": "trajes-outono", "season": "outono", "district": "viana", "place": 5, "name": "Trajes", "title": "Trajes de Viana do Castelo", "picture": "pictures/trajes-outono.webp",
+  "fact": "As lavradeiras usavam este traje ao domingo e na feira de sexta-feira. O ouro era uma herança de família.",
+  "sets": [
+   {"letters": "CRIADORA",
+    "grid": "FEEEAAA FFEEAAA FFGHAAB GGGHBBB CCGHHBB CCIIDDD CCIIDDD",
+    "hints": "cada cara ação cair rico carro criar rádio ácido corda radar criado criada adorar adição criadora"},
+   {"letters": "RENEGADO",
+    "grid": "FEEECCC FEEDDCC FFGDDBB GGGDBBB HJJJABA HHIJAAA HIIIAAA",
+    "hints": "onde onda dona roda dano doar gene grão negro negra renda aonde droga negar grande género renegado"}
+  ]},
+ {"id": "soajo-outono", "season": "outono", "district": "viana", "place": 6, "name": "Soajo", "title": "Espigueiros do Soajo", "picture": "pictures/soajo-outono.webp",
+  "fact": "São 24 espigueiros, e o mais antigo é de 1782. A cruz no telhado pede proteção.",
+  "sets": [
+   {"letters": "CAPOEIRA",
+    "grid": "CCCFEEE CCCFFEE DDDFFBB DIIIBBB DDIHBAA GGHHAAA GGGHAAA",
+    "hints": "para cara área ação copa pirão época praia preço praça areia reação apoiar poeira copiar capoeira"},
+   {"letters": "TOLERADO",
+    "grid": "CCDDAAA CCCDAAA JJIDDAA JJIIIEE BHHHGEE BBHGGEF BBBGFFF",
+    "hints": "todo toda lado dela real alto arte tela tarde letra dólar delta lorde relato tolerado"}
+  ]},
+ {"id": "desfolhada-outono", "season": "outono", "district": "viana", "place": 7, "name": "Desfolhada", "title": "Desfolhada no Minho", "picture": "pictures/desfolhada-outono.webp",
+  "fact": "Quem encontra uma espiga vermelha, o milho-rei, tem de dar um abraço a toda a gente.",
+  "sets": [
+   {"letters": "NAMORADA",
+    "grid": "AAABBCC AABBBCC AAABDCC HGGGDDD HGGFDED HHIFEEE IIIFFFE",
+    "hints": "nada amor arma anda mora andar drama norma ronda nadar mandar amador morada romana namorada"},
+   {"letters": "MELHORIA",
+    "grid": "BBBHHEE BBCHHEE BCCIGGE CCCIIGG DDAIAGF DDAAAFF DDAAAFF",
+    "hints": "além meio hora amor real maior irmão olhar moral herói email melhor milhão orelha melhoria"}
+  ]},
+ {"id": "galo-outono", "season": "outono", "district": "braga", "place": 1, "name": "Barcelos", "title": "Galo de Barcelos", "picture": "pictures/galo-outono.webp",
+  "fact": "Diz a lenda que o peregrino voltou anos depois e mandou fazer um cruzeiro, o do Senhor do Galo.",
+  "sets": [
+   {"letters": "CONDENAR",
+    "grid": "EEBBHHH EEEBBHG JJIBBGG JJIIIFG AADDFFF AAADDCC AAADCCC",
+    "hints": "onde cedo cena doce onda caro dona roda carne renda aonde corda conde credo doença recado condenar"},
+   {"letters": "CRIATURA",
+    "grid": "CCDDDFF CCDDGFF CBBHGGG BBBHHEE AABIHEE AAAIIJE AAAIJJJ",
+    "hints": "cara cair tira rica cria raça cura taça tirar criar carta atuar citar curar atrair curtir atirar criatura"}
+  ]},
+ {"id": "guimaraes-outono", "season": "outono", "district": "braga", "place": 2, "name": "Guimarães", "title": "Castelo de Guimarães", "picture": "pictures/guimaraes-outono.webp",
+  "fact": "Uma escada estreita de pedra leva ao alto da torre. Num dia limpo, vê-se todo o vale do Ave.",
+  "sets": [
+   {"letters": "PATRIOTA",
+    "grid": "CCCEAAA CDDEAAA CDEEEAA DDGGGII BBFGGII BBFFHHI BBFFHHH",
+    "hints": "pirão porta praia prata prato parto pátio trato tropa torta apoiar pátria patrão pirata patriota"},
+   {"letters": "RETIRADA",
+    "grid": "AAADDDE AAADDEE ABAHHEE BBBHIII BBHHGII FFGGGCC FFFGCCC",
+    "hints": "tarde terra tirar areia dieta radar trair direta atrair deitar atirar retirada"}
+  ]},
+ {"id": "lencos-outono", "season": "outono", "district": "braga", "place": 3, "name": "Vila Verde", "title": "Lenços dos namorados", "picture": "pictures/lencos-outono.webp",
+  "fact": "Desde maio de 2026, o nome destes lenços está protegido em toda a União Europeia.",
+  "sets": [
+   {"letters": "NAMORADO",
+    "grid": "BCCCIII BBBCIHI BBDCEHH DDDEEHH AADEEGG AAAFFFG AAAFFGG",
+    "hints": "andar drama norma ronda nadar adoro manda mandar amador morada romano namorado"},
+   {"letters": "LAMENTAR",
+    "grid": "EEEIIIH DEEIIHH DDDCGHH DCCCGGG AAACBFG AAABBFF AABBBFF",
+    "hints": "natal matar letra metal arena alemã marta trama malta altar manter alerta mental alarme lamentar"}
+  ]},
+ {"id": "canicada-outono", "season": "outono", "district": "braga", "place": 4, "name": "Caniçada", "title": "Albufeira da Caniçada", "picture": "pictures/canicada-outono.webp",
+  "fact": "O miradouro da Pedra Bela, a 800 metros de altitude, tem uma das melhores vistas da albufeira.",
+  "sets": [
+   {"letters": "REPOUSAR",
+    "grid": "BBBCCCD BBBCCDD FFGGEDD FFGGEEE FHHGEAA IIHHAAA IIIHAAA",
+    "hints": "super roupa persa ópera pesar serão preso operar repousar"},
+   {"letters": "LIMONADA",
+    "grid": "DDDCCAA DDCCAAA GGGCAAA GHHHEEE JJBHIFE JBBIIFE JBBBIFF",
+    "hints": "nada lado maio alma lima anda onda moda ainda linda lindo limão mania animal lâmina limonada"}
+  ]},
+ {"id": "bom-jesus-outono", "season": "outono", "district": "braga", "place": 5, "name": "Bom Jesus", "title": "Bom Jesus do Monte, Braga", "picture": "pictures/bom-jesus-outono.webp",
+  "fact": "São três escadórios: o do Pórtico, o dos Cinco Sentidos e o das Três Virtudes. É Património Mundial desde 2019.",
+  "sets": [
+   {"letters": "GRATIDAO",
+    "grid": "AAAFEEE AAAFFEE AAFFCCC GGIIICC GGDDICB HGDDDBB HHHDBBB",
+    "hints": "toda data tiro dito tira agora rádio droga grito gorda trigo artigo garota dragão adotar gratidão"},
+   {"letters": "CARDAPIO",
+    "grid": "AAAGFFF AAAGGFH AACGGFH CCCIIHH BCCIIDD BBEEEDD BBBEEDD",
+    "hints": "para cada cara ação copa pirão praia rádio praça piada cópia rápido criado padrão criada rápida apoiar cardápio"}
+  ]},
+ {"id": "arado-outono", "season": "outono", "district": "braga", "place": 6, "name": "Gerês", "title": "Cascata do Arado, Gerês", "picture": "pictures/arado-outono.webp",
+  "fact": "Depois das primeiras chuvas do outono, a cascata do Arado cai com muito mais força.",
+  "sets": [
+   {"letters": "CORTANTE",
+    "grid": "CCCBAAA CCBBAAA ECBBBAA EEGGHHH EEGGGHF IIDDDFF IIDDDFF",
+    "hints": "arte nota cena caro neto então conta tanto certo norte certa contra centro tentar contar teatro cantor cortante"},
+   {"letters": "LIMPADOR",
+    "grid": "AAAGGGH AAAGGHH BAAIIHD BBBIDDD CBBIDDF CCCEEFF CCEEEFF",
+    "hints": "lado amor maio pior irmã pirão maior irmão rádio lidar moral rápido marido limpar limpador"}
+  ]},
+ {"id": "albergaria-outono", "season": "outono", "district": "braga", "place": 7, "name": "Albergaria", "title": "Mata da Albergaria, Gerês", "picture": "pictures/albergaria-outono.webp",
+  "fact": "A Geira é uma estrada romana do século I, de Braga a Astorga. Aqui passa entre carvalhos.",
+  "sets": [
+   {"letters": "DIMENSAO",
+    "grid": "DDDCCGG DDDCCGG BBBCCFG BBEEFFF BAAEFII AAAEEHI AAAHHHI",
+    "hints": "onde nome meio medo maio menos média médio aonde moeda senão demais senado imenso imensa dimensão"},
+   {"letters": "ARAMAICO",
+    "grid": "BBBCAAA FBBCAAA FBCCCAA FFDDGGG HHDDEEG HIDEEJJ HIIIEJJ",
+    "hints": "cara amor maio cima ação irmã cama cair maior março irmão acima marca micro câmara aramaico"}
+  ]},
+ {"id": "clerigos-outono", "season": "outono", "district": "porto", "place": 1, "name": "Clérigos", "title": "Torre dos Clérigos", "picture": "pictures/clerigos-outono.webp",
+  "fact": "A torre tem cerca de 75 metros. Lá de cima veem-se o Douro e os telhados da cidade.",
+  "sets": [
+   {"letters": "DIAGONAL",
+    "grid": "EEEDBBB EEDDBBB JJIDDFF JJIIGGF AAIHGCF AAAHGCC AAAHHCC",
+    "hints": "nada lado algo liga anda onda dona lago ainda linda lindo longa lagoa angola diagonal"},
+   {"letters": "FANATICO",
+    "grid": "EEDDDCC EEDDCCC JEFFFBB JJFGBBB IJGGBAA IHHGAAA IIHHAAA",
+    "hints": "fato ação nota anti toca taça cana cota conta facto canto nação cinto fiança fanático"}
+  ]},
+ {"id": "rabelos-outono", "season": "outono", "district": "porto", "place": 2, "name": "Barcos rabelos", "title": "Barcos rabelos no Douro", "picture": "pictures/rabelos-outono.webp",
+  "fact": "Os rabelos andavam à vela e a remos. O leme era um remo muito comprido, na parte de trás.",
+  "sets": [
+   {"letters": "NEGOCIAR",
+    "grid": "FFCCBBB FFCCBBB FGECDDD GGEEEDD GGIHEAA IIIHAAA IHHHAAA",
+    "hints": "reino negro cargo carne negra negar ícone região negociar"},
+   {"letters": "PULMONAR",
+    "grid": "AAAGGGF AAACGFF AACCCHF BBBCJHH BBBJJJH EEDDDII EEEDDII",
+    "hints": "numa amor paul mora rumo ramo mano pura plano roupa moral aluno amplo moura normal pulmão pulmonar"}
+  ]},
+ {"id": "caves-outono", "season": "outono", "district": "porto", "place": 3, "name": "Caves de Gaia", "title": "Caves do vinho do Porto, Gaia", "picture": "pictures/caves-outono.webp",
+  "fact": "O vinho envelhece em madeira durante anos, às vezes durante mais de um século.",
+  "sets": [
+   {"letters": "SELETIVA",
+    "grid": "IIIHAAA IIHHAAA GGHHABA GGEEBBB CGFEEBB CCFEDDD CCFFFDD",
+    "hints": "elite vital selva lista vista silva leste eleita seletiva"},
+   {"letters": "BANCARIO",
+    "grid": "BBDDAAA BBBDAAA IIBDDAA IIGGCCC HIGFFCC HGGFFEE HHHFEEE",
+    "hints": "banco braço nação barco cobra bacia barão banca branco branca abraço baiano bancário"}
+  ]},
+ {"id": "foz-outono", "season": "outono", "district": "porto", "place": 4, "name": "Foz do Douro", "title": "Farol de Felgueiras, Foz do Douro", "picture": "pictures/foz-outono.webp",
+  "fact": "A luz do farol já não se acende, mas a buzina ainda toca nos dias de nevoeiro.",
+  "sets": [
+   {"letters": "REGISTAR",
+    "grid": "HHIIAAA GHHIAAA GHIIAAF GGGEFFF BBDEEEF BBDDECC BBDDCCC",
+    "hints": "estar terra tirar gerar tigre grita trair gerir gritar grátis reagir registar"},
+   {"letters": "CALDEIRA",
+    "grid": "IIIFDDD HIIFFFD HHGFEED HHGGGEE AAABGEC AAABBCC AABBBCC",
+    "hints": "líder lidar clara areia ideal calar ceará criada cadeia aldeia racial caldeira"}
+  ]},
+ {"id": "senhor-da-pedra-outono", "season": "outono", "district": "porto", "place": 5, "name": "Senhor da Pedra", "title": "Capela do Senhor da Pedra", "picture": "pictures/senhor-da-pedra-outono.webp",
+  "fact": "A capela tem seis lados. Está em cima de um rochedo de granito, virada para o mar.",
+  "sets": [
+   {"letters": "PROFECIA",
+    "grid": "FFFEAAA FFEEAAA IDDEEAA IDDDCCC IIDHCBC GGHHBBC GGGHBBB",
+    "hints": "fora copa pior café peça pirão ficar época preço cópia fraco poeira copiar pareço profecia"},
+   {"letters": "RETRACAO",
+    "grid": "DIIIAAA DDIHAAA DDDHABA GGHHBBB GGEEEBB GFFECCC FFFECCC",
+    "hints": "cara área ação arte erro certo terra carro certa corte carta cartão reação cortar trocar torcer acerto retração"}
+  ]},
+ {"id": "ribeira-outono", "season": "outono", "district": "porto", "place": 6, "name": "Ribeira do Porto", "title": "Ribeira e Ponte Luís I", "picture": "pictures/ribeira-outono.webp",
+  "fact": "Quando chove muito no inverno, o Douro sobe e às vezes chega à rua da Ribeira.",
+  "sets": [
+   {"letters": "PONTARIA",
+    "grid": "EEEHHGG EEHHGGF BBIIGFF BBBIIFF ABACDDD AAACCDD AAACCCD",
+    "hints": "para tipo pior nota tiro pirão porta praia torna ponta pinto apoiar pronta rotina pintar pátria patrão pontaria"},
+   {"letters": "METALICO",
+    "grid": "IIGGGFF IDGGFFF IDDHHEE DDDHHEE AAABCCE AABBBCC AAABBCC",
+    "hints": "além meio alto maio cima clima ótima metal lição email ética comité aceito coleta metálico"}
+  ]},
+ {"id": "serralves-outono", "season": "outono", "district": "porto", "place": 7, "name": "Serralves", "title": "Parque de Serralves", "picture": "pictures/serralves-outono.webp",
+  "fact": "No fim de setembro costuma haver aqui a Festa do Outono, com música, teatro e jogos tradicionais.",
+  "sets": [
+   {"letters": "TROPICAL",
+    "grid": "CCFFFDD CCEFFDD CCEIDDH EEEIIHH AAABIGH AABBBGG AAABBGG",
+    "hints": "tipo alto copa pior tiro pirão claro porta troca tocar palco portal copiar triplo tropical"},
+   {"letters": "MARCIANO",
+    "grid": "AAACBBB AAACCBB AACCCDB HGGGDDD HGGFEDD HHIFEEE IIIFFFE",
+    "hints": "cara amor maio cima ação maior março irmão acima marca nação romana marina caíram marciano"}
+  ]},
+ {"id": "ria-outono", "season": "outono", "district": "aveiro", "place": 1, "name": "Ria de Aveiro", "title": "Moliceiros na Ria de Aveiro", "picture": "pictures/ria-outono.webp",
+  "fact": "Cada moliceiro tem quatro painéis pintados à mão. Ajudavam quem não sabia ler a encontrar o seu barco.",
+  "sets": [
+   {"letters": "TRANSPOR",
+    "grid": "HHHGBBB IIHGBBB IJJGGFF IJJEEEF AACCEDF AAACEDD AAACCDD",
+    "hints": "após trás nota rosa ator rota sopa raro porta santo torna ponta prato parto tornar pastor pronta postar transpor"},
+   {"letters": "LIMITADO",
+    "grid": "BBBJGGG BBJJHGF EBEJHHF EEEIHFF AAIIIDD AAACCDD AAACCCD",
+    "hints": "toda lado alto maio lima dito mato toma ótima limão latim idiota idioma limitado"}
+  ]},
+ {"id": "costa-nova-outono", "season": "outono", "district": "aveiro", "place": 2, "name": "Costa Nova", "title": "Palheiros da Costa Nova", "picture": "pictures/costa-nova-outono.webp",
+  "fact": "Antes das riscas de hoje, os palheiros eram pintados de ocre vermelho e de preto.",
+  "sets": [
+   {"letters": "COSTEIRO",
+    "grid": "AAAGHHH AAAGGGH AACGIIH CCCFIII BCFFFED BBFEEED BBBEDDD",
+    "hints": "certo sério sorte corte crise rosto setor sócio terço troco sector costeiro"},
+   {"letters": "AMENDOIM",
+    "grid": "FFHHIII FFGHHDI CGGGDDD CCCEEED CAABEEJ AAABBJJ AAABBBJ",
+    "hints": "onde nome meio medo maio meia onda moda média médio aonde moeda mandei amendoim"}
+  ]},
+ {"id": "barra-outono", "season": "outono", "district": "aveiro", "place": 3, "name": "Barra", "title": "Praia da Barra", "picture": "pictures/barra-outono.webp",
+  "fact": "O farol abriu em 1893. A areia e os temporais obrigaram logo a fazer muros e esporões para o proteger.",
+  "sets": [
+   {"letters": "DESPERTA",
+    "grid": "HHBBBAA HHBBAAA HIGBAAA IIGGCCC IIGGFDC EEFFFDC EEEFDDD",
+    "hints": "parte estar tarde perda padre pedra preta deter persa pesar parede detrás desperta"},
+   {"letters": "DETENCAO",
+    "grid": "AAAHHHJ AAAHIIJ BAAIIJJ BBBFDDD BBFFDDC EEFGGCC EEEGGCC",
+    "hints": "onde toda nota cedo cena doce onda dona então conta canto aonde cento conde doença doente detenção"}
+  ]},
+ {"id": "leitao-outono", "season": "outono", "district": "aveiro", "place": 4, "name": "Bairrada", "title": "Leitão da Bairrada", "picture": "pictures/leitao-outono.webp",
+  "fact": "Serve-se com batatas fritas às rodelas, salada de alface com laranja e um espumante da região.",
+  "sets": [
+   {"letters": "ENGORDAR",
+    "grid": "FFFGGII FFGGGIH BBBCIIH BBCCHHH ABACCEE AAADDEE AAADDDE",
+    "hints": "redor negro negra renda aonde droga gerar negar grade gorda grande engordar"},
+   {"letters": "MEDIANTE",
+    "grid": "AABBBHH AAABBHH AAABIIH DDDEIII CDDEGGG CEEEFFG CCCFFFG",
+    "hints": "média dieta mente anime dente mande tende metade diante mediante"}
+  ]},
+ {"id": "luso-outono", "season": "outono", "district": "aveiro", "place": 5, "name": "Luso", "title": "Fonte de São João, Luso", "picture": "pictures/luso-outono.webp",
+  "fact": "É a famosa água do Luso, a mesma que se vende em garrafas.",
+  "sets": [
+   {"letters": "CISTERNA",
+    "grid": "IIBBAAA IIBBBAA HHHBAAA HDDDFFF GDDDFCF GGEECCC GGEEECC",
+    "hints": "três sair site arte trás estar nesta certa crise terça carne sentir sentar nascer cristã cisterna"},
+   {"letters": "PEITORAL",
+    "grid": "BBBEEEF BBCEEFF BCCIIFF CCCIHHH DDGIHAA DDGGAAA DDGGAAA",
+    "hints": "pelo pela tipo real alto pirão parte perto porta preto letra teoria portal leitor relato poeira triplo peitoral"}
+  ]},
+ {"id": "fonte-fria-outono", "season": "outono", "district": "aveiro", "place": 6, "name": "Fonte Fria", "title": "Fonte Fria, Mata do Buçaco", "picture": "pictures/fonte-fria-outono.webp",
+  "fact": "Juntam-se aqui as duas maiores linhas de água da mata. Depois seguem pelo Vale dos Fetos.",
+  "sets": [
+   {"letters": "COMPRIDA",
+    "grid": "AAAFFFH AAAFFHH AACGDDH CCCGGDD BCCGGDD BBEEEII BBBEEII",
+    "hints": "amor maio cima copa pior pirão maior março campo irmão rádio rápido comida criado marido compra copiar comprida"},
+   {"letters": "FREATICO",
+    "grid": "HHIIDDD HGIICDD HGGFCCD GGFFCCC BBEFFAA BBEEAAA BBEEAAA",
+    "hints": "fora fato arte café face ficar certo forte certa corte troca teoria oferta acerto freático"}
+  ]},
+ {"id": "bucaco-outono", "season": "outono", "district": "aveiro", "place": 7, "name": "Buçaco", "title": "Palácio do Buçaco", "picture": "pictures/bucaco-outono.webp",
+  "fact": "Quem o desenhou foi Luigi Manini, um pintor de cenários. Inspirou-se na Torre de Belém e nos Jerónimos.",
+  "sets": [
+   {"letters": "CORTESIA",
+    "grid": "BBBGFFF BBBGGFF IIHGGEE IIHHHEE AACCCDE AAACCDD AAACDDD",
+    "hints": "três sair site isto arte coisa estar certo sério costa sorte teoria cristã sector sertão acerto cortesia"},
+   {"letters": "PANDEIRO",
+    "grid": "BBGGEEE BBGGECE BBGFCCC DDDFFCC DDDFFAA HIIIAAA HHHIAAA",
+    "hints": "onde pena pior raio onda pirão poder pedir rádio reino perda rápido prédio perdão poeira pandeiro"}
   ]}
 ]

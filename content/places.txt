@@ -1,0 +1,1059 @@
+# Every level that came with autumn: where its photo is, what the drawing has to show, where the fact comes from, and what changes there in winter and in spring.
+# The photos themselves are not kept here. page: the page with the photo. fact: the page of the fact | what it says. Used by tools/check-look.py (X13).
+
+== barra | Praia da Barra
+page: https://observador.pt/2025/02/25/mar-avancou-mais-de-30-metros-na-praia-da-barra/
+details: very tall slim round lighthouse with alternating red and white horizontal bands; red dome and glazed lantern on a corbelled gallery; low white and cream buildings with tile roofs at its foot; wide pale sand beach with calm water curving on the right; long dark breakwater on the horizon at right
+fact: https://www.dn.pt/opiniao-dn/entre-dois-faris | 62 m
+winter: storm waves breaking over the breakwaters, spray, dark clouds, sand moved by the sea
+spring: bright changeable sky, dune plants in flower, a few walkers
+
+== canoagem | Canoagem no Mondego
+page: https://godiscoverportugal.com/kayaking-mondego-river-coimbra-central-portugal/
+details: yellow plastic sit-on-top canoe, two people one behind the other; red life jackets; double-bladed paddles with blue/black blades; white barrel tied at the stern; dark river with white foam; steep wooded green hills on both sides, pale sand bank on the right, deep blue sky
+fact: https://godiscoverportugal.com/kayaking-mondego-river-coimbra-central-portugal/ | daily trips downstream from Penacova to Coimbra
+winter: strong brown river after rain, bare willows and poplars, mist, no canoes
+spring: high clear water, fresh light green trees, the first canoes
+
+== praia-nazare | Praia da Nazaré
+page: https://www.timeout.pt/lisboa/pt/atraccoes/praia-da-nazare
+details: long straight rows of pointed cloth tents with thin grey/white vertical stripes, some green or pink roofs, on coloured poles; pale sand with wide aisles; tall ochre-reddish cliff on the right with a small rock in the sea beyond; white houses on top of the cliff and a sloping lift track (photo 2); boats with upturned pointed bows, yellow, green, blue, with white and red bands, resting on wooden blocks; blue-green sea
+fact: https://www.timeout.pt/lisboa/pt/atraccoes/praia-da-nazare | beach tents in rows that face each other rather than the sea
+winter: huge foaming waves, grey sky, empty sand without tents, people with cameras up on the cliff
+spring: fresh green on the cliff, a few walkers, fishing boats drawn up on the sand, no tents yet
+
+== pego | Praia do Pego, Penha Garcia
+page: https://passaportenobolso.com/en/penha-garcia-portugal/
+details: wooden plank deck on the right with dark railing; green-brown still pool with two giant orange-tan trilobite floats; grey folded rock walls on both sides; stone steps and small footbridge at the far end; green trees on the left, dry yellow grass, blue sky; a few bathers
+fact: https://www.e-konomista.pt/penha-garcia-roteiro/ | weir on the Ponsul holds the water in a lake good for swimming in warm weather
+winter: high dark water, grey sky, wet rocks
+spring: green slopes, flowers, full stream
+
+== marinha | Praia da Marinha
+page: https://www.barcelo.com/guia-turismo/en/portugal/algarve/things-to-do/praia-da-marinha/
+details: two rounded arches side by side in one golden-ochre rock arm that reaches from the cliff on the right into the sea; layered limestone; separate pointed stacks in the water on the left and front; turquoise-green shallows over dark blue; scrub on the clifftop; wooden rail path at bottom right
+fact: https://www.barcelo.com/guia-turismo/en/portugal/algarve/things-to-do/praia-da-marinha/ | 6 km trail that connects Marinha with other beaches and viewpoints
+winter: rougher sea with more foam, grey skies, greener scrub, nobody swimming
+spring: green clifftops with wild flowers, walkers, few bathers
+
+== porto-santo | Praia do Porto Santo
+page: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/
+details: long wide golden sand curving into the distance; turquoise water near shore turning deep blue, white foam lines; low dunes with sparse green tufts behind the sand; one sharp conical peak and bare brown hills; few small white houses; clear deep-blue sky. Summer drawing must ADD people, sunshades and green trees (not in the photo)
+fact: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/ | beach of about nine kilometres
+winter: empty beach, more clouds and waves, light jackets
+spring: greener dunes and hills, a few walkers
+
+== biscoitos | Piscinas naturais dos Biscoitos
+page: https://www.e-konomista.pt/piscinas-naturais-de-biscoitos-terceira/
+details: jagged black-brown lava rocks with yellowish band at the waterline; dark blue sea with turquoise patches; flat horizon, pale cloudy blue sky; swimmers; white lettering "BELO ABISMO" and a painted yellow sun on the rock; aerial: concrete walkways, small wooden footbridge, red-roofed building and car park behind
+fact: https://www.e-konomista.pt/piscinas-naturais-de-biscoitos-terceira/ | lava formations on the north coast of Terceira
+winter: heavy swell and spray over the rocks, empty, dark sky
+spring: green fields and vines budding, calmer sea, few bathers
+
+== pedras-salgadas | Parque de Pedras Salgadas
+page: https://www.e-konomista.pt/pedras-salgadas-roteiro/
+details: small many-sided pavilion with a steep red-tile roof, upturned eaves and red finial; stone dolphins on cream pillars at the roof corners; pink arches with red lettering "NASCENTE PEDRAS SALGADAS" and painted garlands; two white wrought-iron arched doors, grey granite base, pink stone panel between them; sand path, row of green trees and a red bench on the right, tall dark conifer behind, blue sky
+fact: https://www.e-konomista.pt/pedras-salgadas-roteiro/ | park of 20 hectares, historic fountains, lake that mirrors the trees, trails
+winter: bare broadleaf branches, green conifers, grey or misty light, wet ground
+spring: fresh light-green leaves, flowers in pots and beds
+
+== azibo | Praia do Azibo
+page: https://www.e-konomista.pt/fraga-da-pegada-azibo/
+details: sand strip on the right with bathers and coloured parasols; red lifeguard shelter; big red-and-white lifebuoy on a pole; wooden pergola frame and ramp into clear blue water; far shore with golden fields, vine rows and a village of red roofs on a low hill; (photo 2) round wooded island and comb-shaped pontoon
+fact: https://www.e-konomista.pt/fraga-da-pegada-azibo/ | surface temperature usually above 22 degrees
+winter: bare trees, brown hills, deep blue or grey water, nobody
+spring: green fields, yellow flowers, full lake
+
+== loriga | Praia fluvial de Loriga
+page: https://www.timeout.pt/lisboa/pt/atraccoes/praia-fluvial-de-loriga
+details: curved pools one above the other, edged with low walls of rounded pale stones; one huge rounded grey boulder in the middle; small granite house with red-tile roof on the left; dense green trees on the right slope, rocky bare mountain behind; bathers in swimsuits, parasols, wooden railing on the right
+fact: https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/ | beach in a former glacial valley, erratic boulders
+winter: snow on the peaks and sometimes down to the pools, bare trees, ice at the edge of the water
+spring: the stream full of melted snow, bright green meadow, yellow broom, nobody bathing yet
+
+== ecopista | Ecopista do Dão
+page: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao
+details: red pavement on the left of the train; black steam locomotive with tall chimney, two domes, red buffer beam "C.P."; green wagons behind; white gabled station with chimney and black letters TORREDEITA; small tile-roofed shed on the right; wooden fence, lamp posts, deep blue sky
+fact: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao | 49 km; surface blue in Santa Comba Dão, green in Tondela, red in Viseu
+winter: bare trees, wet pavement, mist
+spring: fresh green, flowers on the verges
+
+== lagar-outono | Pisa das uvas no Douro
+page: https://portoalities.com/pt/vindimas-de-a-a-z-no-douro-vinhateiro/
+details: long rectangular lagar with thick pale granite walls; a tight line of people with arms around each other's backs, seen mostly from behind; bare legs knee-deep in purple-pink must, shorts and T-shirts; wooden poles held at the end of the line; dark schist stone wall, black pipes and a fluorescent lamp behind; black bucket outside on the right
+fact: https://www.e-konomista.pt/vindimas-no-douro/ | grapes are trodden barefoot in granite tanks, often with concertina music
+winter: lagar empty and clean, wine resting in vats
+spring: lagar empty; vines outside only budding
+
+== chaves-outono | Ponte romana de Chaves
+page: https://www.portugalvisitor.com/portugal-attractions/ponte-trajano
+details: row of round arches of golden-grey granite blocks; two plain round stone columns on top, the nearer one on a rounded pier; black iron railing and a lamp post with several lanterns; white houses with red roofs and a church lantern tower on the right; green trees on the left; dark calm Tâmega with reflections
+fact: https://www.portugalvisitor.com/portugal-attractions/ponte-trajano | two columns of the Roman period on the bridge, both with inscriptions
+winter: bare trees, higher and faster river, fog
+spring: bright fresh green, full river, flowers on the banks
+
+== mateus-outono | Casa de Mateus, Vila Real
+page: https://www.e-konomista.pt/casa-de-mateus/
+details: white walls with granite frames; two wings coming forward, the left one with a dark hipped roof and two balconies; many tall pointed pinnacles; central pediment with coat of arms between two statues, green door and double stair with stone balustrade; big cedar on the right covering part of the house; the whole front mirrored in the pool, low white building on the left
+fact: https://www.e-konomista.pt/casa-de-mateus/ | lake with a sculpture by João Cutileiro, large wood of chestnuts and oaks
+winter: bare deciduous trees, pale sky, mist
+spring: new leaves, pink flowers along the pool wall
+
+== fisgas-outono | Fisgas de Ermelo
+page: https://www.e-konomista.pt/trilho-fisgas-ermelo/
+details: white water in two or three steps with a small pool between, on the right side of the view; huge grey rock walls with yellow-green lichen; deep dark gorge to the left; line of pines on the top; mossy rocks in the foreground; low brown-green scrub
+fact: https://www.e-konomista.pt/trilho-fisgas-ermelo/ | trail starts in Ermelo by the parish church; houses of schist and slate
+winter: strong white flow, brown vegetation, bare branches, grey sky
+spring: green slopes, yellow broom flowers, plenty of water
+
+== vindima-outono | Vindima no Douro
+page: https://portoalities.com/pt/vindimas-de-a-a-z-no-douro-vinhateiro/
+details: grey plastic crates (not wicker baskets), one carried on the shoulder, one between two people; caps and a white sun hat, T-shirts and jeans; pale stony schist path and bank; vine row with green leaves turning yellow and red; river below and terraced hills behind
+fact: https://www.e-konomista.pt/vindimas-no-douro/ | picking often at sunrise to avoid the heat; nights cool quickly, above all in October
+winter: bare pruned vines, no pickers except pruners, brown soil
+spring: new bright-green shoots, grass and flowers between rows
+
+== bisalhaes-outono | Barro preto de Bisalhães
+page: https://www.rtp.pt/noticias/cultura/olaria-negra-de-bisalhaes-e-patrimonio-imaterial-da-unesco_n965999
+details: matte to softly shiny dark grey-black clay; ring-shaped jugs with a hole in the middle, a small spout and a loose clay ring on top; double-gourd bottle with a handle; dish with a pierced handle; incised and dotted line decoration; pale surface under them
+fact: https://www.dn.pt/artes/barro-preto-de-bisalhaes-e-patrimonio-da-unesco-5525750.html | old open-air ovens in the earth, broom and pine needles; smothered with dark earth, which gives the black colour
+winter: work under cover, smoke in cold air, coats
+spring: green surroundings, mild light
+
+== douro-outono | Socalcos do Douro, Pinhão
+page: https://www.vagamundos.pt/roteiro-douro-vinhateiro-visitar/
+details: river making an S-bend between steep hills; village with white houses and red roofs on the near bank; iron bridge at the left; hills striped with terrace lines, dark green woods in patches; vineyard rows with posts in the foreground; autumn (photo 2): red, orange and yellow vines held by curved stone walls
+fact: https://observador.pt/2015/11/03/o-douro-tem-mais-encanto-no-outono-diz-quem-sabe/ | in autumn the vines look like coloured stairs rising from the river
+winter: bare brown terraces, clear cold light or fog
+spring: bright green new leaves, flowers, blue sky
+
+== braganca-outono | Castelo de Bragança
+page: https://www.vagamundos.pt/visitar-braganca-roteiro/
+details: tall square keep in golden-brown stone with merlons and small round turrets at the corners; arched windows high up; lower wall with several round bastions with merlons; small arched gate right of centre; small square tower with red tile roof on the right; trees on both sides, bare earth in front
+fact: https://dicadeportugal.com/braganca/castelo-de-braganca-em-portugal/ | keep houses the Museu Militar since 1936; armour, swords, firearms, documents
+winter: bare trees, frost or snow, cold clear sky
+spring: fresh green trees and grass, flowers
+
+== mirandela-outono | Ponte de Mirandela
+page: https://www.vagamundos.pt/visitar-mirandela-roteiro/
+details: long low bridge with many arches of unequal shape and width (some pointed); big triangular/sloped stone cutwaters; golden-beige stone; green iron railing and green lantern posts on top; wide still blue river with reflections; town with red roofs and a tall stone church tower behind
+fact: https://www.vagamundos.pt/visitar-mirandela-roteiro/ | the river mirrors the Ponte Velha, the old centre and the gardens
+winter: bare trees, higher river, fog
+spring: light green trees, full river, flowers
+
+== castanhas-outono | Castanhas de Vinhais
+page: https://www.e-konomista.pt/rota-dos-castanheiros/
+details: round spiny burrs, yellow-green turning orange-brown; burrs split showing glossy red-brown chestnuts; long narrow leaves with saw-toothed edges; on the ground a thick layer of curled brown and orange leaves with empty burrs
+fact: https://www.e-konomista.pt/festa-da-castanha-tradicao-vinhais/ | roaster listed in Guinness since 2007; call Quentes e boas; festival at the end of October
+winter: bare huge trunks, brown leaves, frost
+spring: new leaves; (flowers come in early summer, pale yellow catkins)
+
+== azibo-outono | Praia do Azibo
+page: https://birdingplaces.eu/birdingplaces/portugal/albufeira-do-azibo
+details: wide dark-blue rippled water; low rounded hills on the horizon; small flat islets with bushes; one dark evergreen tree and a thin bare tree at the right edge; pale blue sky with a long thin cloud; no people
+fact: https://birdingplaces.eu/birdingplaces/portugal/albufeira-do-azibo | stopover for herons and shorebirds in spring and autumn migration
+winter: bare branches, brown banks
+spring: green banks, flowers, birds
+
+== pauliteiros-outono | Pauliteiros de Miranda
+page: https://www.e-konomista.pt/miranda-do-douro-roteiro/
+details: white shirts and white frilled skirts; brown vests with dark embroidery; black hats with flowers and ribbons; colourful embroidered cloths hanging at the waist; striped knitted socks and brown leather boots; a short wooden stick in each hand, raised and crossed
+fact: https://www.dnoticias.pt/2025/4/7/444426-dancas-rituais-dos-pauliteiros-nas-festas-de-miranda-sao-patrimonio-cultural-imaterial/ | dances are called lhaços; the piper signals the entrance
+winter: heavier clothes, festivals around Christmas and São Brás
+spring: lighter clothes, outdoor festivals
+
+== douro-internacional-outono | Arribas do Douro
+page: https://www.vagamundos.pt/miradouros-douro-internacional/
+details: deep narrow gorge with steep grey rock cliffs on both sides; blue river winding into the distance; flat plateau tops; flat pale rock ledge in the foreground; a holm-oak-like tree on the left; olive-green scrub with yellow patches
+fact: https://www.vagamundos.pt/miradouros-douro-internacional/ | viewpoint beside an Iron Age castro and the chapel of São João
+winter: brown vegetation, mist in the gorge
+spring: green slopes, yellow broom
+
+== rio-de-onor-outono | Rio de Onor
+page: https://www.e-konomista.pt/rio-de-onor/
+details: schist and stone houses with slate roofs and wooden balconies on the left, red-brown doors and window frames; small stone arched bridge in the distance; still river mirroring everything; grassy bank and path with green lantern posts on the right; orange and red trees; misty hill behind
+fact: https://www.e-konomista.pt/rio-de-onor/ | narrow streets, dark schist houses that were not repainted
+winter: fog, cold, bare trees, chimney smoke
+spring: green banks and trees, blossom
+
+== guarda-outono | Sé da Guarda
+page: https://www.vagamundos.pt/visitar-guarda-roteiro/
+details: all grey-ochre granite; many pointed pinnacles and crenellated parapets; tall central bay with one arched window over a pointed carved portal with blue-green door; wide stone steps; octagonal bell tower at the far right; dark statue on a pedestal at the left
+fact: https://www.vagamundos.pt/visitar-guarda-roteiro/ | long construction from the 14th to the 16th century
+winter: cold, fog or sometimes snow, wet paving, warm clothes
+spring: blue sky, flowers in planters, lighter clothes
+
+== cao-outono | Cão da Serra da Estrela
+page: https://executivedigest.sapo.pt/?p=517465
+details: large sturdy dogs; long thick golden-fawn coat; black mask on muzzle and face, dark small hanging ears; pink tongues out; bushy tail with paler underside; chain collar on one
+fact: https://executivedigest.sapo.pt/?p=517465 | long-haired and short-haired variety
+winter: snow on the heights, full thick coat
+spring: green pastures, flowers, lambs, coat shedding
+
+== queijo-outono | Queijo Serra da Estrela
+page: https://www.vagamundos.pt/visitar-guarda-roteiro/
+details: low round cheese with bulging sides; smooth orange-straw rind; top cut off as a lid lying beside it on the right; creamy ivory paste filling the hollow, soft folds; crumpled white-grey paper underneath
+fact: https://cm-oliveiradohospital.pt/queijodaserra | straw-yellow rind, ivory-white buttery paste, few or no holes
+winter: cheese season in full, fairs, warm indoor light
+spring: green pastures and lambs outside
+
+== loriga-outono | Praia fluvial de Loriga
+page: https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/
+details: white water falling over stone weirs between stepped pools; stone-walled pool on the right; huge mossy round boulder upper right; small granite house with red roof and green door upper left; rust and brown bushes, green moss, dark conifer on the left; grey mist
+fact: https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/ | terraces built over generations to farm a rocky valley
+winter: bare branches, strong water, fog, snow on high ground
+spring: bright green terraces, clear water, blue sky
+
+== almeida-outono | Fortaleza de Almeida
+page: https://www.e-konomista.pt/almeida-guarda-roteiro/
+details: pointed bastions forming a star, separate triangular outworks and dry ditch; pale stone walls with grassy tops; compact village of white houses with red roofs inside; church tower and white water tower at the back; road entering at the lower right; ochre fields around
+fact: https://www.e-konomista.pt/almeida-guarda-roteiro/ | casemates: shelter for the population, later prison, now military history museum
+winter: green-brown ground, fog or frost
+spring: bright green ramparts and fields, wildflowers
+
+== zezere-outono | Vale do Zêzere, Manteigas
+page: https://www.vagamundos.pt/visitar-manteigas-roteiro/
+details: wide U-shaped valley with smooth curved sides; thin winding road along the right slope; stream bed with pale stones along the bottom; rocky brown-ochre slopes with low scrub, hardly any trees; blue distant hills in the gap; big white clouds
+fact: https://www.e-konomista.pt/faias-manteigas/ | glacial valley of 13 km, one of the largest in Europe
+winter: snow or frost on the slopes, grey sky
+spring: green slopes, yellow and white broom flowers, stream full
+
+== faias-outono | Faias de São Lourenço, Manteigas
+page: https://www.e-konomista.pt/faias-manteigas/
+details: tall straight slender grey-brown trunks, mossy; yellow and orange foliage; track covered in red-orange fallen leaves; dark earth bank on the left; pale mist at the end of the track
+fact: https://www.e-konomista.pt/faias-manteigas/ | planted in the early 20th century; colours best in early November
+winter: bare trunks, brown leaves, sometimes snow
+spring: fresh light-green leaves, bright light
+
+== viseu-outono | Sé de Viseu
+page: https://www.allaboutportugal.pt/en/viseu/monuments/catedral-de-santa-maria-de-viseu-se-de-viseu
+details: two square dark granite towers with two bell openings each and balustrades; clock only on the right tower; pale central front in three tiers with statues in niches, triangular pediment and cross; one arched doorway with steps; on the right a white upper storey with red roof, windows with pointed pediments; granite building on the left
+fact: https://www.allaboutportugal.pt/en/viseu/monuments/catedral-de-santa-maria-de-viseu-se-de-viseu | images of Mark, Luke, John, Matthew, Teotónio and Our Lady of the Assumption on the main front
+winter: low cold light, fog, warm coats
+spring: bright sky, people lingering in the square
+
+== dao-outono | Vinhas do Dão
+page: https://turismodocentro.pt/artigo/vinhos-do-dao/
+details: straight vine rows running uphill, dark green turning yellow and rust; sandy bare slope below the building; long low curved white building with a band of glass; pines and eucalyptus on the skyline; clear blue sky
+fact: https://www.discoverviseu.com/pt/guias/quintas-do-dao | soil of granite; Touriga Nacional queen of Portuguese grapes, born in the Dão
+winter: bare pruned vines, frost, pines still green
+spring: new bright shoots, grass between rows
+
+== ucanha-outono | Ponte fortificada de Ucanha
+page: https://www.allaboutportugal.pt/pt/tarouca/monumentos/torre-fortificada-de-ucanha
+details: tall square golden-grey granite tower with low tiled hip roof; dark slatted openings under the eaves; stone balcony boxes on corbels high on the faces; twin small window and a saint niche above a wide arched passage; iron stair on one side; bridge with slightly pointed arches, humped parapet and square cutwaters
+fact: https://www.nit.pt/fit/ginasios-e-outdoor/esta-caminhada-leva-o-a-uma-ponte-do-seculo-xii-que-foi-a-primeira-portagem-em-portugal | fee paid to the monks of Salzedas; considered the first toll in Portugal
+winter: bare trees, fuller river, mist
+spring: bright green banks, flowers
+
+== macas-outono | Maçãs de Armamar
+page: https://www.almadeviajante.com/visitar-armamar-maca-de-montanha/
+details: tall narrow hedge-like rows of apple trees; grass alley between; large dark plastic bin (not baskets); pickers with hats and dark work clothes; orange autumn vineyard on the hill behind; apples red with pale dots
+fact: https://www.almadeviajante.com/visitar-armamar-maca-de-montanha/ | grown above 800 m, hence Capital of Mountain Apples
+winter: bare apple trees, frost
+spring: white-pink blossom
+
+== ecopista-outono | Ecopista do Dão
+page: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao
+details: long dark-grey iron lattice bridge on tall tapering granite piers; red tile roofs below; wooded valley and far mountains; tunnel: round arch in stained grey masonry, lamps inside, red pavement, mossy rock banks
+fact: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao | steam engine Henschel & Sohn of 1911 at the old station of Torredeita
+winter: bare trees, fog in the valley, wet path
+spring: fresh green, flowers on the banks
+
+== remedios-outono | Santuário dos Remédios, Lamego
+page: https://www.vagamundos.pt/visitar-lamego-roteiro/
+details: two ornate bell towers, each with a clock, white plaster panels with granite frames; curved gable with cross and statues; zigzag double stairs with stone balustrades and urn finials; large blue-and-white tile panel at the bottom; tall conifers on the right, clipped bush on the left
+fact: https://www.vagamundos.pt/visitar-lamego-roteiro/ | festival in September, Procissão do Triunfo is its most symbolic moment
+winter: bare branches, grey sky or mist, wet dark granite
+spring: new leaves, flowers, clear light
+
+== pena-aldeia-outono | Aldeia da Pena, São Pedro do Sul
+page: https://www.allaboutportugal.pt/pt/sao-pedro-do-sul/aldeias/pena-3
+details: tight cluster of dark stone houses with grey-blue slate roofs; a few taller two or three storey houses; deep V valley with steep rocky ridges closing behind; dirt road arriving from the left; green trees and small terraces below
+fact: https://portosecreto.co/aldeia-da-pena-uma-das-aldeias-mais-pequenas-de-portugal/ | about 600 m; ten inhabited houses of schist and slate
+winter: bare trees, wet shining slate, low cloud
+spring: green slopes with yellow broom
+
+== figueira-outono | Praia da Figueira da Foz
+page: https://www.vagamundos.pt/visitar-figueira-da-foz-roteiro/
+details: one tall slim tower of pale pinkish-beige stone, rounded on the left and flat slab on the right; a single white clock with green hands at the very top of the higher slab; flag on a thin mast; row of small stone blocks up the face; small door at the base; very wide flat sand, sea at left, town and dark green hill at right; cobbled promenade with low balustrade
+fact: https://www.vagamundos.pt/visitar-figueira-da-foz-roteiro/ | tower omnipresent over the beach; promenade busy all year round
+winter: rough grey sea, rain clouds, wet empty promenade
+spring: clear light, first walkers, some flowers by the promenade
+
+== santa-clara-outono | Mosteiro de Santa Clara-a-Velha
+page: https://www.viagensecaminhos.com/coimbra-portugal/
+details: long golden-stone Gothic church with red tile roof; one gabled bell-gable tower with a single open arch, left of centre; round rose window right of it; tall pointed double windows with buttresses; arched door at the foot of the tower; low ruined walls with square basin in the cloister in front; houses on the hill at left
+fact: https://www.visitportugal.com/pt-pt/content/mosteiro-de-santa-clara-velha | commissioned in 1314 by Queen Isabel, on the bank of the Mondego
+winter: water and puddles in the ruins, bare trees, dark sky
+spring: bright green lawn, blue sky
+
+== canoagem-outono | Canoagem no Mondego
+page: https://ncultura.pt/livraria-do-mondego-a-biblioteca-mais-antiga-do-mundo
+details: upright grey rock slabs like books on a shelf, three main ridges; shrubs between and at the foot; eucalyptus and scrub above; very still dark green river with reflections; lichen-covered rock in the foreground
+fact: https://www.vagamundos.pt/visitar-penacova-roteiro-arista/ | Livraria do Mondego looks like books standing on a shelf
+winter: fuller muddy faster river, mist, bare riverside trees
+spring: fresh green, yellow flowers, full river
+
+== fado-coimbra-outono | Serenata de Coimbra
+page: https://www.rtp.pt/noticias/pais/canta-se-a-serenata-monumental-na-escadaria-da-se-de-coimbra_a1145085
+details: night; Romanesque stone doorway with carved columns and arches; musicians seated with pear-shaped Portuguese guitars; singers standing behind; all in black capes, white shirt collars barely visible; dense crowd of heads below; blue and warm floodlights on the stone
+fact: https://ucpages.uc.pt/en/uc-news/articles/latada-festival-kicks-off-today-with-the-traditional-serenade | starts on 30 September 2025 with the serenade at midnight; students listen in silence
+winter: cold nights, few outdoor serenades, capes wrapped tight
+spring: May Queima das Fitas serenade, mild night, big crowd
+
+== veados-outono | Veados da Serra da Lousã
+page: https://www.aldeiasdoxisto.com/en/events/observing-the-deer-mating-season/
+details: stag seen side-on with head turned right; large branched antlers with several points; reddish-brown body, darker shaggy neck, pale muzzle ring and belly; tall straw-coloured grass; low green and rusty scrub
+fact: https://www.aldeiasdoxisto.com/en/events/observing-the-deer-mating-season/ | brama between September and October; males roar to attract females and drive rivals away
+winter: thicker grey-brown coat, cold grey hills
+spring: antlers shed and regrowing, green grass, calves born late spring
+
+== coimbra-outono | Coimbra
+page: https://www.viagensecaminhos.com/coimbra-portugal/
+details: hill packed with white, cream and yellow houses with orange roofs; long university building on top with one square clock tower; low green-grey bridge with several shallow arches crossing to the right; stone river wall; calm river with reflections; trees at far right
+fact: https://www.viagensecaminhos.com/coimbra-portugal/ | oldest in Portugal, founded in 1290; students with black capes
+winter: grey sky, higher brown river, bare trees
+spring: blue sky, green trees
+
+== lousa-outono | Aldeias do xisto, Lousã
+page: https://www.aldeiasdoxisto.com/en/villages/lousa/talasnal/
+details: compact cluster of brown-ochre schist houses low on a steep slope; dark roofs, few pale walls; small green meadow at left of the village; dense forest all round and above; bare brown clearing at right; grey heavy sky
+fact: https://www.aldeiasdoxisto.com/en/villages/lousa/talasnal/ | Talasnicos: cakes of honey and chestnut, idea started in Talasnal
+winter: smoke, bare deciduous trees, fog, Christmas decorations
+spring: bright green, small flowers on walls
+
+== batalha-outono | Mosteiro da Batalha
+page: https://www.vagamundos.pt/visitar-batalha-e-mosteiro-roteiro/
+details: deep pointed portal with many carved arches and a red-brown double door; large traceried window above; flying buttresses on both sides of the raised centre and many thin pinnacles; openwork stone balustrades, flat roofline, no tall bell tower; Founder's Chapel block on the right with two big windows; darker wall with a small red door on the left; honey-orange and grey stone
+fact: https://www.vagamundos.pt/visitar-batalha-e-mosteiro-roteiro/ | flame burns beside the tomb of the Unknown Soldier in the Casa do Capítulo
+winter: grey sky, bare trees, darker wet stone
+spring: fresh green trees, bright light
+
+== vidro-outono | Vidro da Marinha Grande
+page: https://postal.pt/economia/centro-de-formacao-procura-alunos-para-evitar-extincao-da-profissao-de-vidreiro/
+details: glowing white-orange ball of glass on a long iron; held against a black wet shaping block with a handle; man in a pale T-shirt and light trousers, bare arms; square furnace opening glowing on the right with a second rod in it; brick and tile workshop; a second worker behind
+fact: https://postal.pt/economia/centro-de-formacao-procura-alunos-para-evitar-extincao-da-profissao-de-vidreiro/ | glass taken from the furnace at 1150 degrees; trade takes many years to learn
+winter: furnace glow stands out in the dark, coats outside
+spring: indoor work, doors open to mild light
+
+== praia-nazare-outono | Praia da Nazaré
+page: https://www.vagamundos.pt/visitar-nazare-roteiro/
+details: tilted wooden frames with netting, rows of split pinkish fish with silver heads; woman barefoot with a headscarf tied on top, dark flowered blouse, plaid skirt to the knee (photo shows no visible layers of seven skirts); tall wooden posts; pale sand; white buildings behind; grey cloudy sky
+fact: https://observador.pt/especiais/nazare-a-vila-azul/ | fish dried on paneiros; um saber maioritariamente feminino, passed down
+winter: empty sand, rough sea, grey sky, warm clothes and shawls
+spring: clear light, few walkers, green on the cliff
+
+== caldas-outono | Louça das Caldas da Rainha
+page: https://www.avidaportuguesa.com/en/store/home-decoration/utility-china/tureen-cabbage-bordallo-pinheiro
+details: bowl shaped as a closed cabbage with overlapping leaves; wavy scalloped rim; lid made of another leaf rising above the rim; thick white central rib with side veins on each leaf; crinkled glossy dark-to-mid green glaze; white base showing between leaves
+fact: https://observador.pt/especiais/na-fabrica-da-bordallo-pinheiro-com-caes-gatos-lagostas-e-ras/ | more than 95 % hand-painted; each piece is tapped, a clear ring means sound
+winter: hot soup served in the tureen
+spring: flowers, fresh salad in the leaf dishes
+
+== berlengas-outono | Forte das Berlengas
+page: https://www.e-konomista.pt/berlengas-ilhas-roteiro/
+details: compact squarish many-sided fort with brown-grey walls and flat top, on a rock in the sea; zigzag stone causeway with low parapet and an arch leading to it; rocky hump between bridge and fort; orange-brown cliffs on both sides; turquoise-to-deep-blue clear water; small boats, dry yellow scrub in front
+fact: https://www.e-konomista.pt/berlengas-ilhas-roteiro/ | thousands of nesting seabirds; only by boat, off Peniche
+winter: heavy waves, grey sky, deserted
+spring: green and flowering cliffs, many seabirds
+
+== obidos-outono | Muralhas de Óbidos
+page: https://www.vagamundos.pt/visitar-obidos-guia-e-roteiro/
+details: white houses with red-orange tiled roofs stepping up the hill; blue (also yellow, red) painted bands on corners; white church tower with pointed white spire on the left; tall dark cypresses; stone wall walk without railing on the right; square castle towers on the skyline
+fact: https://www.vagamundos.pt/visitar-obidos-guia-e-roteiro/ | ginja liqueur, tastes even better from a chocolate cup
+winter: wet cobbles, grey sky, Christmas decorations
+spring: bougainvillea and flowers on the walls, green fields
+
+== alcobaca-outono | Mosteiro de Alcobaça
+page: https://www.vagamundos.pt/visitar-alcobaca-mosteiro-roteiro/
+details: two bell towers with small dark domes and a central gable with statue and cross between; round rose window; deep pointed portal with dark wooden door; wide stone steps; long two-storey white wings with red tile roofs on both sides; ochre-beige stone, sandy square
+fact: https://www.vagamundos.pt/visitar-alcobaca-mosteiro-roteiro/ | Mostra Internacional de Doces e Licores Conventuais, in November, since 1999
+winter: bare orchards, grey sky, coats
+spring: apple trees in white-pink blossom, green hills
+
+== belem-outono | Torre de Belém
+page: https://www.grupodicas.com/europa/portugal/lisboa/conheca-a-torre-de-belem-em-lisboa
+details: tall square tower of pale limestone on the right of a lower bastion that juts into the river (left); small domed turrets on the corners of tower and bastion; battlements with shield-shaped merlons; a projecting balcony/gallery near the top of the tower, then a set-back top storey; arched windows; palm trees and dark round tree on the far right
+fact: https://www.grupodicas.com/europa/portugal/lisboa/conheca-a-torre-de-belem-em-lisboa | built on a basalt outcrop, once an islet; political prison under Spanish rule
+winter: rain clouds, rough brown-grey Tejo, coats and umbrellas
+spring: clear blue sky, green trees and grass
+
+== nata-outono | Pastéis de nata, Lisboa
+page: https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata
+details: round cups of many thin golden flaky pastry layers; yellow custard filling; irregular dark brown/black burnt spots; piled in two layers; white lace paper doily under them; no whipped cream or topping
+fact: https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata | best hot, with sugar and cinnamon, preferably in pairs, with a bica
+winter: same, coats, early dark, Christmas lights outside
+spring: outdoor café table, bright sun
+
+== roca-outono | Cabo da Roca
+page: https://www.timeout.pt/lisboa/pt/coisas-para-fazer/cabo-da-roca
+details: square cream tower with stone corners and a red lantern dome; low white buildings and white wall around it; steep tan rock cliffs dropping to blue sea with white surf; low mat plants, green and rusty; wooden post-and-rail fence along sandy paths; monument is a tall tapering stone pillar with a small cross on top
+fact: https://www.timeout.pt/lisboa/pt/coisas-para-fazer/cabo-da-roca | lighthouse inaugurated in 1772; interpretation centre opened in 2026
+winter: rough foamy sea, grey sky or fog, few visitors
+spring: bright green cover with yellow flowers
+
+== eletrico-outono | Elétrico 28, Lisboa
+page: https://www.nomadotravel.app/pt/attractions/tram-28
+details: small single-car tram, mustard-yellow lower half, white window band, grey roof with "PRAZERES | 28" box; wood-framed windows, folding door, one round headlight, dark red base with slatted guard; pole to overhead wires; cobbles with steel rails; old red-pink house on the left; church with two bell towers in the distance
+fact: https://www.grupodicas.com/europa/portugal/lisboa/passeio-de-eletrico-28-por-lisboa | line since 1914 through Graça, Alfama, Sé, Baixa, Chiado, Estrela
+winter: rain, lit windows at dusk, bare trees
+spring: Judas trees in pink flower, more people
+
+== alfama-outono | Telhados de Alfama
+page: https://dicadeportugal.com/pontos-turisticos/miradouro-de-santa-luzia-em-lisboa/
+details: dense stepped red tile roofs; white, yellow, pink and pale blue facades with many small windows; big dome of the Panteão top left; white church of Santo Estêvão with one bell tower on the right; wide Tejo behind on the right; a near roof in the lower left corner
+fact: https://dicadeportugal.com/pontos-turisticos/miradouro-de-santa-luzia-em-lisboa/ | tile panel shows the Praça do Comércio before the 1755 earthquake
+winter: rain-darkened roofs, mist over the river
+spring: bright sun, flowers on balconies and terraces
+
+== pena-outono | Palácio da Pena, Sintra
+page: https://www.sintra-portugal.com/pt/palacio-da-pena-sintra-br.html
+details: red clock tower with white clock face on the left; yellow wings and a big round yellow tower with grey dome on the right of centre; two small golden domes between; crenellated turrets; grey rock outcrops under the walls; dense dark green forest covering the hill
+fact: https://www.sintra-portugal.com/pt/palacio-da-pena-sintra-br.html | cedars, sequoias, tree ferns planted by Fernando II, about 200 hectares
+winter: thick fog, rain, darker wet forest
+spring: fresh green, flowering shrubs in the park
+
+== assadas-outono | Castanhas assadas em Lisboa
+page: https://www.guiarepsol.com/pt/comer/assadoras-castanhas-lisboa/
+details: conical metal roaster with two wooden handles; bluish-white smoke above it; cart front with "CASTANHAS quentes e boas" and a sack picture; woman in dark top, checked apron-bib and black gloves; price sign "3,00€ dúzia"; chestnuts grey-white from salt and ash, slit showing yellow (paper cone "cartucho" not visible in the photos)
+fact: https://www.guiarepsol.com/pt/comer/assadoras-castanhas-lisboa/ | sold by the dozen in paper cones; peak day 11 November
+winter: thicker smoke in cold air, coats and scarves
+spring: carts switch to fruit such as strawberries and cherries (page says so)
+
+== almourol-outono | Castelo de Almourol
+page: https://www.e-konomista.pt/castelo-de-almourol/
+details: several round turrets with square merlons plus one taller square keep behind them, small flag pole; golden-tan stone; lower wall stepping down to the left; rocky island with grey boulders and dense dark-green shrubs; castle stands on the right of the view, mirrored in the river
+fact: https://www.e-konomista.pt/castelo-de-almourol/ | only by boat, no bridge
+winter: higher, faster, browner river, fog, bare riverside trees
+spring: bright green island and banks, flowers among the rocks
+
+== campinos-outono | Campinos do Ribatejo
+page: https://touroeouro.com/2025/07/vila-franca-de-xira-prestou-homenagem-ao-campino-herois-da-cidade-com-fotos/
+details: green barrete with red band, long tip hanging; red waistcoat with metal buttons and badge over white shirt; red sash, dark trousers, white socks; very long wooden pole (pampilho) with metal tip, held upright; brown-and-white animals with long pale horns walking tight together; grey horse, sheepskin on the saddle
+fact: https://www.infopedia.pt/artigos/$campinos-do-ribatejo | anujeiro: young apprentice campino
+winter: flooded or muddy fields, mist, jacket on
+spring: tall green grass and flowers, herds in the pasture
+
+== dornes-outono | Dornes, à beira do Zêzere
+page: https://www.e-konomista.pt/dornes-aldeia-zezere/
+details: narrow peninsula in green water; five-sided tower, wider at the base, rough brown and tan stones with dressed corners, low tile roof, arched openings with bells; white church with red-tile roof right beside the tower; white houses with red roofs toward the landward end; walled cemetery and trees toward the tip; small jetty with boats; outside stair at the tower's foot
+fact: https://www.vagamundos.pt/visitar-dornes-o-que-ver-e-fazer/ | pentagonal tower, no other known in Portugal, now bell tower
+winter: fuller reservoir hiding the brown banks, grey sky, chimney smoke
+spring: fresh green slopes and flowers, high blue water
+
+== castelo-do-bode-outono | Albufeira de Castelo do Bode
+page: https://www.e-konomista.pt/castelo-de-bode-lago-azul/
+details: deep blue water winding in arms between wooded headlands; dense pine and eucalyptus; a band of orange-tan bare earth along every shore; layers of blue-green hills to the horizon; small cream buildings on the near peninsula, a white village on a hill at right; tiny boats
+fact: https://www.e-konomista.pt/castelo-de-bode-lago-azul/ | Ilha do Lombo visited by high society in the 1960s, now abandoned
+winter: fuller reservoir, narrow earth band, grey clouds
+spring: high water, bright green shoots, yellow and white shrubs in flower
+
+== portas-do-sol-outono | Portas do Sol, Santarém
+page: https://www.vagamundos.pt/visitar-santarem-roteiro/
+details: long straight metal bridge, red sides, on pale stone pillars, running diagonally; wide river with pale sandbanks; flat patchwork fields to a level horizon; plane-tree branch hanging in from the top; green bushes on the slope below
+fact: https://www.vagamundos.pt/visitar-santarem-roteiro/ | bronze statue of the first king in the middle of the garden
+winter: bare branches, swollen brown river that can cover sandbanks, grey sky
+spring: very green fields, blue river, new leaves
+
+== tomar-outono | Convento de Cristo, Tomar
+page: https://www.vagamundos.pt/visitar-tomar-roteiro-templarios/
+details: many-sided drum with tall buttresses and battlements; square bell tower in front with arched openings and bells; wide stone stair with ball ornaments; ornate Manueline nave to the left; a tree at each side, ochre ground; window facade: square grilled window framed by carved ropes and coral shapes, round window above, two thick turrets, orange lichen
+fact: https://www.vagamundos.pt/visitar-tomar-roteiro-templarios/ | Mata Nacional dos Sete Montes with the small chapel Charolinha deep in the wood
+winter: bare broadleaf trees, grey sky
+spring: fresh green leaves, flowers
+
+== golega-outono | Feira do Cavalo, Golegã
+page: https://observador.pt/2025/11/07/golega-investe-600-mil-euros-na-feira-do-cavalo-e-quer-torna-la-patrimonio-imaterial/
+details: woman on a white horse with plaited forelock; flat-brimmed grey hat with black band; short navy jacket with grey lapels and rows of buttons, white ruffled shirt, long grey riding skirt, brown boots, box-like stirrups; second rider with flat cap on a palomino; white buildings with red-tile roofs and blue-white trim; onlookers in coats behind a wooden rail; grey sky
+fact: https://www.e-konomista.pt/a-golega-volta-a-trotar-a-feira-nacional-do-cavalo-esta-de-regresso/ | horse capital since 1571, first Feira de São Martinho
+winter: quiet empty ring, bare trees, cold mist
+spring: no fair; green fields, horses at pasture
+
+== paco-outono | Jardim do Paço Episcopal
+page: https://www.vagamundos.pt/visitar-castelo-branco-roteiro/
+details: clipped box hedges in geometric blocks around a lobed fountain pond; small white statues and terracotta pots; white palace with red hipped roof on the left; stone stairs with rows of crowned granite kings on both sides, white name plates; one statue at the top; orange trees beside the stairs
+fact: https://www.vagamundos.pt/visitar-castelo-branco-roteiro/ | five ponds said to stand for the five wounds of Christ
+winter: bare deciduous trees, ripe oranges, wet paving
+spring: flowers in pots, fresh green hedge tips
+
+== adufe-outono | Adufeiras de Idanha-a-Nova
+page: https://www.cm-idanhanova.pt/divulgacao/arquivo_noticias/noticias_2017/cd_adufeiras.aspx
+details: large square pale-skin adufes held up with both hands, coloured ribbons/tufts at corners; women in red or yellow skirts with black stripes; black embroidered aprons; flowered shawls and some white or dark headscarves; rough granite wall behind
+fact: https://www.cm-idanhanova.pt/divulgacao/arquivo_noticias/noticias_2017/cd_adufeiras.aspx | CD Dá-me cá esse adufe with 25 songs
+winter: warm shawls, indoor performances, stone walls
+spring: festivals outdoors (May Santa Cruz), flowers
+
+== pego-outono | Praia do Pego, Penha Garcia
+page: https://www.e-konomista.pt/penha-garcia-roteiro/
+details: stone mills of brown-ochre rubble with orange-red tile roofs, stepped down the slope; narrow stream between pale tilted rock slabs; stone path winding up; grey rock all around; dark green pines and eucalyptus leaves framing the left
+fact: https://www.e-konomista.pt/penha-garcia-roteiro/ | cobras pintadas: marks in the rock along the fossil route
+winter: bare shrubs, fuller stream, pines stay green
+spring: fresh green, yellow and white flowers
+
+== colchas-outono | Colchas de Castelo Branco
+page: https://www.1stdibs.com/furniture/more-furniture-collectibles/textiles/pillows-throws/portuguese-castelo-branco-embroidered-wedding-coverlet/id-f_45518822
+details: tall golden-ochre centre panel; wide pinkish-beige border with cream-white scrolling leaves and flowers; symmetrical tree rising from a red-and-white vase; grapes, pomegranates, two dark pinecones; teal, blue and crimson silk; hung by black clips
+fact: https://www.idealista.pt/news/node/67639 | embroidery goes back to the 16th century
+winter: indoor embroidery by the window or fire
+spring: embroidery by an open window, flowers outside
+
+== rodao-outono | Portas de Ródão
+page: https://www.e-konomista.pt/portas-de-rodao-tejo/
+details: two pale grey-ochre quartzite cliffs with a V gap, the right one long and flat-topped; glassy deep-blue river mirroring them; small white house with red roof at the left; dry straw-coloured reeds left; dark green woods under the right cliff
+fact: https://www.e-konomista.pt/portas-de-rodao-tejo/ | castle of King Wamba, small tower on top, used for bird watching
+winter: bare trees, low cloud, darker water
+spring: bright green banks, flowers, clear sky
+
+== miscaros-outono | Míscaros do Alcaide, Fundão
+page: https://observador.pt/vaidades/ode-ao-cogumelo-fundao/
+details: round wicker baskets with arched handles; bearded guide in black beret and green jacket holding a mushroom high; crowd in autumn jackets and caps; yellow-orange leaves overhead; olive trees behind; the eating míscaro is yellowish (amarelo, Tricholoma equestre, per meer.com)
+fact: https://observador.pt/vaidades/ode-ao-cogumelo-fundao/ | Míscaros festival in Alcaide in November with mushroom walks
+winter: few mushrooms, bare chestnuts, coats
+spring: green ground, no míscaros picking
+
+== monsanto-outono | Aldeia de Monsanto
+page: https://www.e-konomista.pt/monsanto-aldeia-roteiro/
+details: two huge rounded lichen-spotted boulders flanking a stone house; curved red tile roof edge; one small window, door with grey bead curtain; green iron street lamp on the left; many terracotta pots; rough granite steps and cobbles; bare vine by the door
+fact: https://www.vagamundos.pt/visitar-aldeia-historica-monsanto/ | casas duma só telha: a single boulder as roof
+winter: frequent fog, wet stones, chimney smoke
+spring: flowers in pots, May festival
+
+== marvao-outono | Castelo de Marvão
+page: https://www.e-konomista.pt/marvao-castelo-vide/
+details: long sharp ridge of bare grey slanted rock layers; castle with square towers at the highest, far left end; white houses with orange-red roofs strung along the crest; grey-brown walls and angular bastions at the lower right end; green scrub and olive trees on the slope at left; hazy wide plain far below
+fact: https://www.e-konomista.pt/marvao-castelo-vide/ | nearly all of Spanish Extremadura can be seen
+winter: grey sky, fog filling the valleys, bare deciduous trees, damp dark rock
+spring: bright green slopes with yellow and white flowers, clear sky
+
+== alter-outono | Cavalos de Alter do Chão
+page: https://alterreal.pt/tourism-e-visitation/
+details: many bay (brown) horses with black manes and legs, some with white blaze; small long-legged foal in front; long white building with ochre-yellow window frames and ochre base band; row of small orange trees along the wall; sandy track with ruts; one rider or handler far behind the herd
+fact: https://alterreal.pt/tourism-e-visitation/ | mares go to pasture at 15.30, often with their foals
+winter: wet ground, thicker shaggier coats, grey sky
+spring: foaling time, many young foals, tall green grass and flowers
+
+== castelo-de-vide-outono | Castelo de Vide
+page: https://www.e-konomista.pt/castelo-de-vide-alentejo/
+details: dense white houses with red-brown tile roofs; big white church Santa Maria da Devesa with grey stone edging, two bell towers with pointed grey caps at its right end; long square with a small monument right of the church; small white belfry further right; wooded hill with rocky top behind at right, blue hills at left; rough stone with lichen framing the view
+fact: https://www.e-konomista.pt/castelo-de-vide-alentejo/ | former Jewish quarter between the castle and Fonte da Vila, old synagogue
+winter: grey or misty sky, wet darker roofs, bare trees in the square
+spring: fresh green hills, flowers in pots and streets
+
+== elvas-outono | Aqueduto da Amoreira, Elvas
+page: https://www.vagamundos.pt/o-que-visitar-em-elvas/
+details: up to several tiers of round arches stacked (three large tiers at the foot); tall buttresses, stepped or rounded, against the piers; round banded tower-like buttress; painted coat-of-arms tile panel over the road arch; ochre-beige weathered masonry with a row of tiny arches on top; olive trees at the base, zigzag line of the wall across the fields
+fact: https://www.vagamundos.pt/o-que-visitar-em-elvas/ | first 1,300 m are underground galleries
+winter: green wet fields, bare deciduous trees, grey sky or fog
+spring: bright green grass, wild flowers, blue sky
+
+== sao-mamede-outono | Serra de São Mamede
+page: https://www.vagamundos.pt/visitar-portalegre-roteiro/
+details: jagged rock outcrop with orange and yellow lichen at left; lone pine leaning beside it; patchwork of woods and reddish-brown fields below; pale reservoir with irregular shores in the middle; several blue ridges to the horizon; big cloudy sky
+fact: https://www.vagamundos.pt/visitar-portalegre-roteiro/ | oaks and chestnuts decorate the serra; vineyards yellow, orange, red
+winter: bare chestnuts, green pines and cork oaks, low cloud
+spring: white and yellow cistus and broom, purple heather, fresh green
+
+== montado-outono | Sobreiros do Alto Alentejo
+page: https://susanngtaw.blogspot.com/2019/11/portugal-is-king-of-cork.html
+details: smooth reddish to dark brown stripped trunk; sharp edge where the thick rough grey-brown cork begins above; thick crooked branches; small grey-green leaves; round wide crowns spaced well apart; red-orange soil with a green circle under each tree
+fact: https://dspace.uevora.pt/rdpc/bitstream/10174/3626/1/Porco%20Alentejano%20de%20Montanheira%20-Garv%c3%a3o.pdf | montanheira from the end of October; bolota from holm oak, lande from cork oak
+winter: evergreen crowns, green grass, fog
+spring: flowers under the trees, pale new leaves
+
+== azeitona-outono | Apanha da azeitona, Campo Maior
+page: https://www.theportugalnews.com/it/notizia/2026-06-10/la-raccolta-delle-olive-di-ottobre-un-lavoro-damore/744543
+details: large pale grey and beige cloths spread overlapping under the trees; long thin poles raised into the crown; metal ladder against a trunk; people in caps, jeans, sweaters; (Alentejo) short gnarled dark trunks, silvery-green crowns, spaced on green grass with red-earth track
+fact: https://observador.pt/especiais/trabalhadores-precisa-se-nos-olivais-o-chao-esta-solado-de-azeitona-porque-nao-ha-ninguem-para-a-apanhar/ | harvest from early November, branches beaten with a stick, cloths under the trees
+winter: harvest ending, pruned branches, green grass, rain
+spring: tiny cream olive blossom, flowers between the trees
+
+== templo-outono | Templo romano de Évora
+page: https://turismo.eurodicas.com.br/templo-de-diana/
+details: tall fluted dark-grey granite columns with white Corinthian capitals and bases; stone beam on top of only part of them, some columns broken or without capital; high rough-stone podium; white church front with yellow trim and pinnacles to the right; green tree at far left
+fact: https://turismo.eurodicas.com.br/templo-de-diana/ | 14 columns of marble and granite; 25 m by 15 m
+winter: grey sky, wet stone
+spring: fresh green trees, flowers
+
+== arraiolos-outono | Tapetes de Arraiolos
+page: https://www.vagamundos.pt/visitar-arraiolos-roteiro/
+details: rectangular carpet with fringe; wide border with looped ribbon and flowers around a pale field with symmetric stems and a central medallion; dense rows of small woollen stitches covering all the cloth; basket with balls of coloured wool; bright blue wall, white door frame, marble step
+fact: https://www.e-konomista.pt/arraiolos-tapete-alentejo-roteiro/ | Centro Interpretativo do Tapete de Arraiolos next to the pillory
+winter: embroidering indoors, carpet over the knees, shawls
+spring: work at the doorstep, flowers
+
+== almendres-outono | Cromeleque dos Almendres
+page: https://www.vagamundos.pt/cromeleque-dos-almendres-o-stonehenge-portugues/
+details: many rounded egg-shaped granite stones of differing heights, grey with pale lichen; set in an oval, well spaced; one larger stone near the middle; bare sandy sloping ground with little grass; dense ring of dark cork/holm oaks behind
+fact: https://www.vagamundos.pt/cromeleque-dos-almendres-o-stonehenge-portugues/ | menhir about 3 km away, solitary and colossal
+winter: wet ground, more grass, mist
+spring: green grass and white and yellow flowers
+
+== estremoz-outono | Bonecos de Estremoz
+page: https://www.rtp.pt/noticias/pais/bonecos-de-estremoz-sao-patrimonio-da-humanidade_n1044953
+details: matte painted clay with bright blue, red, ochre and gold; small round faces with painted eyes; flowing cloaks and tall crowns; saint in brown tunic with a red banner; woman in red cape holding flowers; each on a small base, pale wall behind
+fact: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/estremoz-fazer-visitar-cidade-barro-marmore | saints first; Alentejo scenes with reapers, shepherds, women at windows
+winter: nativity scenes on show
+spring: figures with flowers, such as spring allegories (assumption, not from a page)
+
+== planicie-outono | Planície alentejana
+page: https://www.e-konomista.pt/turismo-rural-no-alentejo/
+details: very wide low horizon with big sky; gently rolling fields; isolated round dark-crowned oaks with short trunks, casting long shadows; a distant dark line of woods; bands of colour in the foreground (in autumn these should be ploughed brown or pale stubble)
+fact: http://lifestyle.publico.pt/viagens/275380_montado-patrimonio-da-humanidade | leaves of the cork oak are evergreen, do not fall in winter
+winter: green young cereal, fog, grey sky
+spring: green fields, poppies and yellow flowers
+
+== evoramonte-outono | Castelo de Évoramonte
+page: https://www.portugalvisitor.com/portugal-castles/evoramonte-castle
+details: fat round towers joined by short flat walls (four in all; three show here); ochre-beige weathered plaster; two horizontal mouldings ring the whole building; stone rope knot on the middle wall above the door and windows; small square openings, dark wooden door; white houses with red tile roofs, white chimneys and a cobbled street in front
+fact: https://www.portugalvisitor.com/portugal-castles/evoramonte-castle | Concession of Evoramonte signed 1834, ended the struggle between Miguel and Pedro; Miguel went into exile
+winter: fresh green grass, grey or clear cold sky, chimney smoke
+spring: green slopes with flowers
+
+== monsaraz-outono | Monsaraz e o lago de Alqueva
+page: https://www.vagamundos.pt/visitar-alqueva-roteiro/
+details: square crenellated keep of brown schist with granite corners and a flag; white houses with orange-red roofs along a ridge; white clock tower and larger church with bell tower behind; dark stone walls and stairs in front; plain far below; lake wide, blue, with low wooded peninsulas and blue hills
+fact: https://www.vagamundos.pt/visitar-monsaraz-roteiro/ | September and October: ochre tones, dry leaves, grape harvest
+winter: green new grass, mist over the lake, cloudy skies
+spring: bright green and flowers around the lake
+
+== palmela-outono | Castelo de Palmela
+page: https://www.vagamundos.pt/visitar-palmela-roteiro/
+details: long walled castle along a hill crest; tall square crenellated keep at the far end, smaller square crenellated tower at the near left; large white convent (now pousada) with red-tile roofs; stone church with orange roof in the middle; pale rock cliff and green scrub slope below; white town with red roofs behind, flat plain to the horizon
+fact: https://www.vagamundos.pt/visitar-palmela-roteiro/ | one of the main seats of the Order of Santiago; former convent is a pousada
+winter: green wet grass, morning mist over the plain, grey skies, coats
+spring: bright green slope with yellow flowers, blue sky
+
+== sado-outono | Golfinhos do Sado
+page: https://observador.pt/2026/01/20/bravo-e-o-mais-recente-golfinho-a-nascer-no-estuario-do-sado/
+details: two dolphins swimming side by side to the left; dark grey back, lighter belly; short distinct beak and rounded forehead; curved dorsal fin; fine spray above; blue-green rippled water
+fact: https://observador.pt/2026/01/20/bravo-e-o-mais-recente-golfinho-a-nascer-no-estuario-do-sado/ | each identified by its dorsal fin and has a name
+winter: choppier darker water, grey sky, hardly any tour boats
+spring: clear light, blue water, green Arrábida behind
+
+== azeitao-outono | Queijo e moscatel de Azeitão
+page: https://www.agroportal.pt/tudo-sobre-o-queijo-de-azeitao-dop/
+details: low round cheese, small; pale straw-yellow smooth rind; white gauze band around the side, frayed top edge; dark slate board; moscatel dark amber to mahogany in the bottle
+fact: https://www.eldiario.es/viajes/setubal-gastro-mar-vinas-quesos-portugal-gastronomia_1_8750943.html | raw sheep milk, curdled with cardoon flower, cured 20 to 40 days
+winter: indoor table, fireside light, bread
+spring: green meadows with sheep, purple cardoon not yet in flower
+
+== espichel-outono | Santuário do Cabo Espichel
+page: https://www.vagamundos.pt/visitar-serra-da-arrabida-roteiro-com-o-melhor-do-parque-natural-da-arrabida/
+details: white church with two square bell towers, pointed central gable and dark red doors; two very long two-storey white wings with ground-floor arcades running to the church, one each side; terracotta tile roofs with chimneys; grey stone window frames; stone cross on three square steps, right of centre; bare sandy earth square
+fact: https://euroveloportugal.com/?p=15567 | small 15th-century chapel near the sanctuary; tiles tell the legend of the Lady of the Cape
+winter: grey stormy sky, puddles, empty square
+spring: green tufts and small flowers at the edges, blue sky
+
+== carrasqueira-outono | Cais palafítico da Carrasqueira
+page: https://vortexmag.net/?p=86312
+details: crooked narrow walkway of weathered loose planks; uneven round wooden posts sticking up above the deck; thin stick-like stakes in rows; blue, white and red boat moored at the left; small stilted hut with flat thatch-like roof at the right; mirror water, low blue hills on the horizon
+fact: https://vortexmag.net/?p=86312 | built in the 1950s and 1960s on irregular stakes; visitors come for sunrise and sunset
+winter: grey sky, rougher water, fishermen in oilskins
+spring: clear blue, green marsh, wading birds
+
+== flamingos-outono | Flamingos do Tejo, Alcochete
+page: https://www.timeout.pt/lisboa/pt/coisas-para-fazer/aves-das-salinas-do-samouco
+details: white to very pale pink bodies; red-orange and black wing patches; long thin pink legs; long S-shaped necks; pink bent bill with black tip; blue shallow water, green and straw-coloured banks behind
+fact: https://www.timeout.pt/lisboa/pt/coisas-para-fazer/aves-das-salinas-do-samouco | herons, flamingos and stilts at the Samouco salt pans, Alcochete
+winter: flocks in grey water, cloudy sky
+spring: green banks with flowers, fewer flamingos
+
+== arrabida-outono | Serra da Arrábida
+page: https://www.vagamundos.pt/visitar-serra-da-arrabida-roteiro-com-o-melhor-do-parque-natural-da-arrabida/
+details: green scrub-covered ridge on the left falling to the sea; curved pale sand beaches; small rocky islet offshore; turquoise to deep blue water; Tróia sandspit across the horizon; wooden paragliding ramp in the foreground, small yellow paraglider
+fact: https://www.vagamundos.pt/visitar-serra-da-arrabida-roteiro-com-o-melhor-do-parque-natural-da-arrabida/ | cave at sea level with a chapel inside, over 200 steps
+winter: darker sea, grey sky, rain
+spring: fresh green, wild flowers, bright water
+
+== beja-outono | Torre de Menagem de Beja
+page: https://www.vagamundos.pt/visitar-beja-roteiro/
+details: tall square tower of pale grey-ochre stone; a projecting gallery on corbels with small merlons about two thirds up, corner balconies; narrower top section with pointed merlons; small balcony window in the middle of the face; crenellated walls left and right; bare tree at the right
+fact: https://www.vagamundos.pt/visitar-beja-roteiro/ | about 200 steps, 360 degree view
+winter: bare trees, clear cold blue sky or mist, frosty nights
+spring: green plain, leafy trees, flowers
+
+== cante-outono | Cante alentejano
+page: https://observador.pt/2024/11/27/classificacao-da-unesco-deu-visibilidade-ao-cante-mas-falta-estrategia-diz-coordenador-de-candidatura/
+details: men close together in a row with arms linked; black felt hats with brim and band; brown jackets on some, black on others; dark waistcoats; white collarless or open shirts buttoned high; mouths open, serious faces, many grey-haired, some with glasses
+fact: https://observador.pt/2024/11/24/cante-alentejano-ja-nao-e-so-para-velhos-e-ate-chega-a-novos-palcos/ | younger singers joined the groups; informal singing in taverns after work still happens
+winter: heavier coats or capes, indoor gatherings
+spring: shirts and waistcoats, outdoor parades and festivals
+
+== mertola-outono | Mértola
+page: https://www.vagamundos.pt/visitar-beja-roteiro/
+details: brown stone castle on the top left with a square keep and a smaller tower; white houses with red-orange roofs stepping down the slope; white church with small bell turret right of the castle, below it; old stone walls at the foot of the town; calm river in front with green bushes on the banks; dry ochre slopes
+fact: https://www.vagamundos.pt/visitar-mertola-guia-e-dicas-de-viagem/ | keep holds a museum section with pieces from the time of the Order of Santiago
+winter: green hills, morning mist on the river, fuller water
+spring: bright green slopes with flowers
+
+== sardao-outono | Cegonhas do Cabo Sardão
+page: https://www.naturettl.com/?p=15192
+details: white stork with black rear wings, long red bill and red legs; big round nest of dry twigs on the tip of a rock; grey-dark layered schist with orange lichen and small green tufts; turquoise sea with white foam; rocks stand in steep, slanted blades
+fact: https://www.vortexmag.net/cabo-sardao-cegonhas-falesias/ | storks occupy nests that originally belonged to the osprey, according to Odemira tourism
+winter: storm waves, grey sky, green tufts
+spring: busy nests with chicks, flowers on the cliff top
+
+== talha-outono | Vinho de talha, Vidigueira
+page: https://www.guiarepsol.com/pt/viajar/rota-dos-vinho-de-talha-vidigueira/
+details: huge egg-shaped reddish-brown clay jars taller than a man's waist, narrow rimmed mouth, some covered with white cloth; chalk writing on the belly; white vaulted ceiling, hanging lamp; wide glazed clay basin under the tap near the bottom; wooden tap; man in T-shirt and jeans
+fact: https://www.guiarepsol.com/pt/viajar/rota-dos-vinho-de-talha-vidigueira/ | first talhas opened on 11 November to taste the new wine
+winter: talhas stay open into February, tasting in cellars
+spring: talhas empty and clean
+
+== pulo-do-lobo-outono | Pulo do Lobo, Guadiana
+page: https://www.vagamundos.pt/visitar-beja-roteiro/
+details: narrow white chute squeezed between dark grey, rounded, hollowed rocks; small steps of foam above; calm river upstream; green scrub hills, higher on the right with a dirt path; old stone pillar with small arches on the right bank; wide bare rock shelves with orange lichen
+fact: https://www.e-konomista.pt/vale-do-guadiana-alentejo/ | the water is muddy with clay
+winter: strong foaming flow, rocks partly covered
+spring: green hills with yellow and white flowers
+
+== porco-preto-outono | Porco preto no montado, Barrancos
+page: https://fornodatelha.pt/2026/07/27/o-porco-preto-no-alentejo-uma-heranca-de-tradicao-sabor-e-identidade/
+details: dark slate-grey hairless-looking pigs, one lit olive-grey; long snout to the ground, floppy ears forward, short curly tail, slim legs; thick rough holm-oak trunk forking; small dark-green leaves; lush green grass; dry pale grass behind
+fact: https://casadoporcopreto.com/segredos/ | montanheira November to March; acorns and herbs, 7 to 10 kg a day
+winter: pigs rounder, damp green pasture, mist
+spring: flowers in the montado, few fattened pigs left
+
+== piedade-outono | Ponta da Piedade, Lagos
+page: https://www.e-konomista.pt/ponta-da-piedade/
+details: jagged ochre-orange cliffs with stacks and an arch; small lighthouse house with red roof and short red-topped tower inside a white wall; metal mast beside it; car park and road on the left; sand paths and wooden walkway over low green-brown scrub; deep blue sea turning green by the rocks
+fact: https://www.e-konomista.pt/ponta-da-piedade/ | lighthouse built in 1913
+winter: rough sea, clouds, green ground
+spring: flowers on the clifftop, bright green scrub
+
+== chamines-outono | Chaminés algarvias
+page: https://expatinportugal.substack.com/p/algarve-chimneys
+details: white limewashed round shaft; pierced lace panel of scrolls and eight-petal flowers; projecting mouldings above and below; scalloped cap with a small ball on top; (photo 2) small slotted lantern, pointed finial, orange-brown curved roof tiles, white wall
+fact: https://postal.pt/nacional/este-elemento-das-casas-do-algarve-traduz-as-posses-dos-donos/ | most are white from lime, some ochre or blue
+winter: fires lit, smoke, grey sky, wet tiles
+spring: blue sky, flowers, green hills
+
+== ria-formosa-outono | Ria Formosa
+page: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/ria-formosa-roteiro-aventura-tesouros-parque-natural
+details: wide pale sandbanks; turquoise-green channels winding between them; dark green salt marsh on the left; one small boat with a wake; low white town on the far shore; blue hills behind
+fact: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/ria-formosa-roteiro-aventura-tesouros-parque-natural | October and November best for migratory birds
+winter: many waders and flamingos, grey-blue water, empty islands
+spring: green marsh with flowers, nesting birds
+
+== cataplana-outono | Cataplana algarvia
+page: https://www.barcelo.com/guia-turismo/es/portugal/algarve/que-ver/platos-tipicos-del-algarve/
+details: round copper pan with rolled copper rim; prawns with heads arranged like spokes; black-blue mussels with orange flesh; a few clams; red tomato sauce; clay dish with parsley and a lemon beside it on wood (the closed pan is two hinged domed halves)
+fact: https://guide.michelin.com/pt/pt_PT/article/travel/cataplana-de-pescado-e-marisco-um-prato-tradicional-da-regiao-do-algarve | pan is shaken to mix without opening
+winter: indoor table, steam, warm clothes
+spring: terrace table, fresh herbs, bright light
+
+== silves-outono | Castelo de Silves
+page: https://dicadeportugal.com/algarve/cidade-de-silves-no-algarve/
+details: red sandstone blocks; tall square tower on the right, lower wall in the middle, another wall on the left in shadow; square merlons with arrow slits; round arched gate in the middle wall; dark bronze statue with long sword in front of the tower; pale cobbled ground
+fact: https://dicadeportugal.com/algarve/cidade-de-silves-no-algarve/ | bronze statue of D. Sancho I, Moorish cistern 5 m deep
+winter: wet darker red stone, grey sky
+spring: flowers and fresh green around the walls
+
+== medronho-outono | Medronhos de Monchique
+page: https://www.barlavento.pt/?p=378288
+details: small round fruits with a grainy, bumpy skin; bright red, orange and yellow together; about marble to cherry size; tiny dark dot at one end of some; blurred brown-green background; no leaves shown
+fact: https://www.portugalresident.com/the-spirit-of-economic-enterprise/ | harvest October to December, distilling March to May, Monchique
+winter: fruit fermenting in vats, evergreen leaves
+spring: distilling in copper stills, new growth
+
+== sao-vicente-outono | Farol do Cabo de São Vicente
+page: https://www.viagensecaminhos.com/sagres-portugal/
+details: tall cliffed headland with a cave-like cleft; white walled compound with orange-red roofs; one round tower with red lantern dome; straight road leading inland with parked coaches; separate rock stack at front right; flat scrub plateau, teal sea with white surf
+fact: https://www.e-konomista.pt/cabo-sao-vicente/ | Drake took the convent in 1587, tower destroyed, rebuilt in 1606
+winter: storm waves, dark sky
+spring: yellow and white flowers on the clifftops
+
+== santana-outono | Casas de Santana
+page: https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/casas-de-santana/
+details: steep triangular thatch roofs reaching almost to the ground; white gable front with red door and small red window above, blue frames; green shutters on the side windows and red base; rustic branch fence; tree fern on the left, cobbled path; white house with orange roof at far right
+fact: https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/casas-de-santana/ | thatch of wheat and rye straw; attic stored produce
+winter: mist and rain, darker wet thatch
+spring: blue and white flowers, bright sun
+
+== cestos-outono | Carros de cesto do Monte
+page: https://visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/passear-na-cidade/carrinhos-de-cesto/
+details: two men, straw boater hats with band; white trousers, dark sweaters (cool weather); brown leather boots with thick soles, one foot on the runner; brown wicker basket with wooden rail on wooden skids, two passengers; high stone wall on the left; Funchal's white houses and orange roofs below
+fact: https://visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/passear-na-cidade/carrinhos-de-cesto/ | about 2 km and 10 minutes; thick rubber soles as brakes
+winter: bare trees, grey sky
+spring: white shirts, flowers over walls
+
+== sao-tiago-outono | Forte de São Tiago, Funchal
+page: https://visitmadeira.com/pt/o-que-fazer/apaixonados-por-cultura/patrimonio/monumentos-e-arquitetura/fortaleza-de-sao-tiago/
+details: ochre-yellow angular walls with battlements; grey lower bastion with yellow caps; small round sentry turret with yellow dome at the left corner; black rocks and sea in front, narrow walkway; white houses with orange roofs and a white domed church tower at right; green-brown mountains behind
+fact: https://visitmadeira.com/pt/o-que-fazer/apaixonados-por-cultura/patrimonio/monumentos-e-arquitetura/fortaleza-de-sao-tiago/ | sheltered victims of the 1803 flood
+winter: rougher sea, grey clouds
+spring: bright light, flowering gardens
+
+== porto-santo-outono | Praia do Porto Santo
+page: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/
+details: empty golden sand with darker wet strip; clear turquoise sea with dark rock patches; rocky islet on the horizon; bare brown ridge on the right; low scrub at the back of the beach; blue sky with small white clouds
+fact: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/ | low season October to April, air temperatures stay mild
+winter: more cloud, rougher sea, sweaters
+spring: greener scrub, walkers
+
+== levada-outono | Levadas da Madeira
+page: https://www.e-konomista.pt/levadas-da-madeira/
+details: narrow curved concrete channel with flowing water on the right of the path; stone steps with thin metal post-and-wire rail; earth path; twisted mossy branches arching overhead; many ferns on the right bank; two hikers with backpacks and a walking pole
+fact: https://www.e-konomista.pt/levadas-da-madeira/ | several routes cross long dark tunnels; Caldeirão Verde has five
+winter: mist, rain jackets, fuller water
+spring: fresh green fronds, flowers
+
+== arieiro-outono | Pico do Arieiro
+page: https://www.visitmadeira.com/pt/onde-ir/madeira/cordilheira-central/pico-do-areeiro/
+details: narrow stone-slab path along a sharp ridge; thin metal posts with cables on both sides; reddish-brown earth and dark jagged rock peaks; white sea of clouds below on the left and wisps in the right valley; low green-yellow shrubs; deep blue sky
+fact: https://www.visitmadeira.com/pt/onde-ir/madeira/cordilheira-central/pico-do-areeiro/ | on the clearest days Porto Santo can be seen
+winter: cold, fog, sometimes frost
+spring: greener slopes, small flowers
+
+== fanal-outono | Floresta do Fanal
+page: https://mymodernmet.com/fanal-forest-albert-dros/
+details: short very thick knotted trunks; wide twisted crowns of dense small leaves; one long branch drooping almost to the ground on the left of the big tree; second smaller tree to the right and behind; bare short-grass ground; flat grey-white fog, no horizon
+fact: https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/floresta-laurissilva/fanal | til trees are centuries old, some older than the discovery of the archipelago
+winter: fog and rain, puddles, wind
+spring: bright green grass, sunny spells, pond reflections, cows
+
+== portas-da-cidade-outono | Portas da Cidade, Ponta Delgada
+page: https://byacores.com/en/portas-da-cidade-ponta-delgada-sao-miguel-azores
+details: three round arches, central one taller with carved coat of arms and crown; side arches topped by curved pointed gables with small finials; dark basalt pillars and arch rims, white plaster with thin white stripes on the pillars; black-and-white striped paving; white buildings and round-topped trees behind; church clock tower at the right edge
+fact: https://byacores.com/en/portas-da-cidade-ponta-delgada-sao-miguel-azores | built 1783 on the old quay, moved to the square in 1952
+winter: rain, dark sky, pruned or bare trees, Christmas lights
+spring: fresh green trees, brighter light
+
+== furnas-outono | Cozido das Furnas
+page: https://www.guiarepsol.com/pt/comer/cozido-furnas-sao-miguel/
+details: round hole with concrete rim in a mound of dark brown earth, steaming; big aluminium pot tied up in a stained cream cloth; round wooden lid with a crossbar; long-handled hoe lying on the lid; second earth mound behind; grey crusted ground
+fact: https://www.guiarepsol.com/pt/comer/cozido-furnas-sao-miguel/ | pots wrapped in cloths; buried before dawn
+winter: thick steam, rain, raincoats
+spring: green surroundings, hydrangeas not yet in bloom
+
+== biscoitos-outono | Piscinas naturais dos Biscoitos
+page: https://www.e-konomista.pt/piscinas-naturais-de-biscoitos-terceira/
+details: fingers of black lava running into the sea with pools between; white surf on the outer rocks; concrete walkways and small footbridge; red-roofed building and car park; behind the road, vineyards as a fine grid of small stone-walled squares; green fields
+fact: https://www.e-konomista.pt/piscinas-naturais-de-biscoitos-terceira/ | terraced vineyards towards the sea, verdelho wine from volcanic soil
+winter: big swell, bare vines, dark sky
+spring: new green vine shoots, green fields
+
+== angra-outono | Angra do Heroísmo
+page: https://www.e-konomista.pt/angra-do-heroismo-acores/
+details: green wooded Monte Brasil with two humps across the bay, long dark fortress wall at its foot; blue bay on the left; dense white houses with orange-red roofs; cathedral on the right with two white towers, pointed spires, yellow trim; church with yellow trim in the foreground; church with two blue domed towers by the water on the left; garden with palms and a pink bandstand
+fact: https://www.e-konomista.pt/angra-do-heroismo-acores/ | World Heritage since 1983
+winter: grey sky, rain, swell in the bay
+spring: flowers in the garden, bright green hill
+
+== pico-outono | Montanha e vinhas do Pico
+page: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/ilha-pico-fazer-visitar-coracao-acores
+details: single steep cone with a small sharp peak (piquinho) on top, clouds on the flank; vineyards as a grid of small rectangles walled with grey-black basalt; low green vines inside; reddish dirt road; round stone-based windmill, red wooden top with conical roof, white sails, red stair
+fact: https://azoresgetaways.com/pt-pt/destinations/azores/pico/paisagem-vinha-ilha-pico-unesco | vines grow on volcanic rock with almost no soil; Verdelho reached the Russian court
+winter: bare vines among dark walls, sometimes snow on the summit (not checked in a source)
+spring: bright new shoots, green pastures
+
+== cagarros-outono | Cagarros dos Açores
+page: https://observador.pt/2019/11/17/ha-mais-de-20-anos-que-os-acorianos-salvam-cagarros-e-fazem-amigos/
+details: bird with long narrow dark wings, dark brown-grey back, white belly; man in olive jacket, grey-green trousers, brown boots, both arms thrown forward; concrete quay with dark metal railing; turquoise choppy sea; white town and fort across the water; blue sky with white clouds
+fact: https://portal.azores.gov.pt/web/drpm/a-campanha-sos-cagarro | 1 October to 15 November; brigades collect young birds near roads and release them next morning
+winter: no cagarros, they are away in the southern hemisphere
+spring: adults back (from about February) and nesting on coastal cliffs
+
+== sete-cidades-outono | Lagoa das Sete Cidades
+page: https://byacores.com/en/vista-do-rei-viewpoint/
+details: near lake greenish, mirroring clouds; far lake blue-grey; narrow low bridge between them; white village on the left shore of the far lake; steep wooded crater walls all round with some rusty trees; big green leaves in the foreground; sea on the horizon
+fact: https://parquesnaturais.azores.gov.pt/en/parques/9/areasprotegidas/122 | largest lake in the Azores, two bodies of water
+winter: mist and rain in the crater, grey water
+spring: fresh green slopes, flowers
+
+== santa-luzia-outono | Santuário de Santa Luzia
+page: https://www.e-konomista.pt/viana-do-castelo-roteiro/
+details: pale granite church; large central dome with lantern and cross; small domed towers at the corners; a big round rose window inside a round arch on each visible face, under a triangular gable; wide stone stairs with handrails; obelisk-like column on the right, stone monument on the left
+fact: https://www.portugalvisitor.com/portugal-attractions/santuario-de-santa-luzia | rose windows among the largest in Iberia; view of Lima and Atlantic
+winter: grey sky or rain, fog on the hill, wet stone
+spring: fresh green trees, flowers, clear blue sky
+
+== garranos-outono | Garranos da serra
+page: https://www.comprerural.com/conheca-o-pais-onde-os-cavalos-da-raca-garranos-vivem-livremente/
+details: small stocky horses with short legs; brown coat, one darker chestnut, one light bay foal with white blaze; dark short mane on the older one; low shrubs and gorse; grey granite mountain slopes behind
+fact: https://www.comprerural.com/conheca-o-pais-onde-os-cavalos-da-raca-garranos-vivem-livremente/ | brown coat, dark mane; wolves are the biggest threat
+winter: thick coats, brown scrub, fog, rain or frost
+spring: young foals, yellow gorse, green grass
+
+== ponte-de-lima-outono | Ponte de Lima
+page: https://www.vagamundos.pt/visitar-ponte-de-lima-roteiro/
+details: long low bridge of golden-brown granite; many arches, the larger ones pointed with small arched openings between them on the piers; lamp posts on top; white church with red roof and ornate bell tower at the left end; palm tree and blue-green hills behind; reflections and water plants
+fact: https://www.vagamundos.pt/visitar-ponte-de-lima-roteiro/ | fortnightly Monday market fills the riverside field, one of the oldest in Portugal
+winter: bare trees, high river covering the sandbanks, fog
+spring: fresh green trees, full clear river
+
+== moledo-outono | Praia de Moledo
+page: https://www.e-konomista.pt/praia-moledo/
+details: Santa Tecla is a single pointed dark cone with an antenna, sloping to the sea; wide sand beach curving; one small dark rock in the water; fort is low, star-shaped with angled granite bastions, convent with orange-red roofs inside, small white lighthouse on the left bastion, surf around
+fact: https://www.e-konomista.pt/caminha-forte-de-insua/ | star-shaped plan, Franciscan convent inside
+winter: rough grey sea, spray over the rocks, clouds
+spring: clear light, walkers, green dunes
+
+== trajes-outono | Trajes de Viana do Castelo
+page: https://oladaniela.com/traje-viana/
+details: red fringed headscarf and red fringed chest shawl; white shirt with blue embroidery on shoulders and cuffs; black embroidered waistband/bodice; red apron with large flowers in pink, yellow, green over a black hem on the skirt (close view shows a red embroidered skirt); several gold chains, medallions and filigree earrings; white openwork stockings and black shoes
+fact: https://oladaniela.com/traje-viana/ | worn on Sundays and at the Friday market; gold is heirloom jewellery given to girls
+winter: indoors or under grey sky, shawls
+spring: flowers, green fields, bright light
+
+== soajo-outono | Espigueiros do Soajo
+page: https://www.vagamundos.pt/visitar-soajo-espigueiros/
+details: narrow granite boxes with vertical slits; gabled stone-slab roofs with a cross on the gable; raised on stone pillars topped by flat round or square stones; standing on a bare rock slab with yellow-green moss; several in a loose group; blue-green mountains behind
+fact: https://www.vagamundos.pt/visitar-soajo-espigueiros/ | 24 espigueiros, oldest 1782, cross asks for divine protection
+winter: wet dark stone, grey mist, bare trees
+spring: bright green grass and hills, yellow broom
+
+== desfolhada-outono | Desfolhada no Minho
+page: https://ominho.pt/vila-verde-voltou-a-desfolhar-o-milho-na-festa-das-colheitas/
+details: big heap of dry maize stalks and leaves in the middle; women around it, standing, bending and seated; flowered or black headscarves, printed blouses, long dark skirts; large wicker basket with yellow-orange cobs in front; upright dry stalks; crowd behind barriers (a drawing can leave them out)
+fact: https://www.radiovaledominho.com/municipio-recria-desfolhada-tradicional-minhota/ | whoever finds the milho-rei must hug everyone present
+winter: threshing floor empty, maize stored in the espigueiros
+spring: maize being sown in ploughed fields
+
+== galo-outono | Galo de Barcelos
+page: https://www.vortexmag.net/galo-de-barcelos/
+details: glossy black body; very tall curved red comb, small red wattle, yellow beak, orange-ringed eye; high arched tail with flowers, a red heart and white dot border; red heart and flowers on the wing; bright blue round foot with thin yellow-green lines
+fact: https://www.vortexmag.net/galo-de-barcelos/ | the pilgrim returned years later and built the Cruzeiro do Senhor do Galo
+winter: indoor or cool light setting
+spring: flowers around
+
+== guimaraes-outono | Castelo de Guimarães
+page: https://dicadeportugal.com/guimaraes/castelo-de-guimaraes/
+details: tall square keep in the middle, behind the outer wall, with pointed merlons; several square towers of different heights around it, all with pointed merlons; golden-grey granite; two dark pointed cypress-like trees before the wall; green lawn on a low mound with curving pale paths; the blue-and-white cross banner on the keep is temporary (festive), leave it out
+fact: https://dicadeportugal.com/guimaraes/castelo-de-guimaraes/ | narrow stone staircase to the keep, view of Guimarães and the Ave valley
+winter: bare trees, grey sky, wet dark granite
+spring: fresh green lawn and leaves, flowers
+
+== lencos-outono | Lenços dos namorados
+page: https://portugal.gov.pt/gc25/comunicacao/noticias/lencos-de-namorados-do-minho-recebem-protecao-de-indicacao-geografica-na-ue
+details: square cream linen; red scalloped edge with a red zigzag border inside; curling green stems with red, blue and yellow flowers; two small birds facing inwards in the upper half; handwritten verse along the four sides ("Bordado com amor", "Raminhos em flor")
+fact: https://portugal.gov.pt/gc25/comunicacao/noticias/lencos-de-namorados-do-minho-recebem-protecao-de-indicacao-geografica-na-ue | Geographical Indication in the EU since 26 May 2026
+winter: by the fireside
+spring: fresh flowers beside it
+
+== canicada-outono | Albufeira da Caniçada
+page: https://www.e-konomista.pt/canicada-geres/
+details: deep blue water branching between mountains; two long low bridges on many pillars with arches, the near one running diagonally; wooded round hill on the peninsula where they meet; white houses with red roofs on the shores; rocky blue-green mountains behind; pale shoreline edge
+fact: https://www.e-konomista.pt/canicada-geres/ | Pedra Bela at about 800 m, one of the most popular spots, view of the reservoir
+winter: bare trees, mist over the water, grey or clear cold light
+spring: bright green slopes, high water
+
+== bom-jesus-outono | Bom Jesus do Monte, Braga
+page: https://www.visitportugal.com/pt-pt/content/santu%C3%A1rio-do-bom-jesus-do-monte
+details: church at the top with two bell towers and a triangular pediment with a cross; zigzag stairway with white walls and dark granite edging; two tall spiral-ringed granite columns in the foreground; two small white chapels with pointed pyramid roofs left and right; clipped round green shrubs beside the upper stairs; broad straight granite flight in front
+fact: https://postal.pt/cultura/conheca-este-santuario-em-portugal-que-foi-considerado-patrimonio-cultural-pela-unesco/ | World Heritage since 2019; three stairways: Pórtico, Cinco Sentidos, Três Virtudes
+winter: bare deciduous trees, mist, wet shiny stone
+spring: bright green, flowers in the gardens
+
+== arado-outono | Cascata do Arado, Gerês
+page: https://www.world-of-waterfalls.com/waterfalls/europe-cascata-do-arado/
+details: small high fall at the top into a green pool; below it two falls split by a big rounded grey rock, the right one wide and vertical, the left one thin and slanting; grey granite gorge; mossy twisted oak in the left foreground; pines on the right; shrubs along the bottom
+fact: https://www.e-konomista.pt/geres-no-outono/ | flow strengthens after the first autumn rains
+winter: strong flow, bare oak branches, brown scrub
+spring: fresh green, full falls
+
+== albergaria-outono | Mata da Albergaria, Gerês
+page: https://clicksememorias.vmribeiro.net/2026/02/entre-historia-e-natureza-o-outono-na.html
+details: thick carpet of orange-brown leaves; tall trunks with pale grey mottled bark; yellow and orange leaves on half-bare branches; small dark stream at the left; milestones are upright round grey granite pillars with carved letters, standing together beside the path; mossy trunks and rocks
+fact: https://www.e-konomista.pt/geres-no-outono/ | Roman road from Braga to Astorga, 1st century, past milestones, through oaks
+winter: bare branches, brown leaves, green moss, grey sky (see https://assets.e-konomista.pt/uploads/2023/07/mata-albergaria1.jpg)
+spring: fresh green canopy, ferns, full stream
+
+== clerigos-outono | Torre dos Clérigos
+page: https://www.timeout.pt/porto/pt/atraccoes/torre-dos-clerigos
+details: one single tall granite tower, grey-beige, in stacked tiers that narrow towards the top; small top lantern with balcony, pinnacles, a ball and an iron cross; round clock faces high up and a second balustraded balcony; arched bell openings in the middle tier, small brown-red door at the foot with a niche above; to the right a row of narrow 4-5 storey houses (blue tiles, red, yellow) with iron balconies; to the left a pale stone statue of a bishop on a plinth and a round green tree
+fact: https://www.theportugalnews.com/news/2026-06-02/have-you-visited-torre-dos-clerigos-in-porto/1031955 | about 75 m; view of the old town, Douro and rooftops
+winter: grey rainy sky, wet dark granite, umbrellas, coats, Christmas lights in the streets
+spring: bright flower beds, fresh green trees, more visitors in light clothes
+
+== rabelos-outono | Barcos rabelos no Douro
+page: https://porto.travel/porto-rabelo-boats/
+details: dark red wooden hull, long and low, with both ends rising to yellow tips; row of dark barrels with light wooden ends lying amidships; one very long steering oar sticking out from one end; raised wooden lookout frame (yellow and red) by the steering end; one tall bare mast with ropes, small Portuguese flag behind; white name board on the side and tall coloured houses with red roofs climbing the hill across the river
+fact: https://porto.travel/porto-rabelo-boats/ | propelled by sails and oars, steered with a large oar at the stern
+winter: low mist, rain, brown high river water after heavy rain; sails furled
+spring: blue sky, fresh green on the banks, more tourist boats; in June the regatta with square sails
+
+== caves-outono | Caves do vinho do Porto, Gaia
+page: https://www.timeout.pt/porto/pt/coisas-para-fazer/as-caves-de-vinho-do-porto-que-tem-de-conhecer
+details: stacked rows (4-5 high) of dark casks on the left, lying on their sides, light round ends with white chalk writing; on the right big upright wooden vats with many black iron hoops, raised on white stone blocks; pale stone-slab floor aisle running to the back; back wall white with "Ferreira Porto" and more casks; very dark ceiling with a few warm hanging lamps
+fact: https://www.timeout.pt/porto/pt/coisas-para-fazer/as-caves-de-vinho-do-porto-que-tem-de-conhecer | casks where wine ages for years, decades or even centuries
+winter: same cellar; outside rain and river mist, visitors in coats
+spring: same cellar; outside sunny quays and more visitors; traditionally the season when the new wine came down to Gaia
+
+== foz-outono | Farol de Felgueiras, Foz do Douro
+page: https://accidentallywesanderson.com/places/farol-de-felgueiras/
+details: slim hexagonal grey granite tower with two small square windows above each other on the near face; red gallery railing and red lantern with red domed cap and a small weathervane; small white round-topped hut with a red door right in front of the tower; rounded jetty head with a thick curved stone wall; paved stone walkway with a thin iron handrail and steps on the left; dark rocks and white surf around, other breakwater at far left
+fact: https://accidentallywesanderson.com/places/farol-de-felgueiras/ | light deactivated, foghorn still active
+winter: the roughest seas, spray higher than the tower, jetty closed and empty, dark sky
+spring: calmer blue sea, bright light, people strolling and fishing on the jetty
+
+== senhor-da-pedra-outono | Capela do Senhor da Pedra
+page: https://www.futura-sciences.com/planete/actualites/exploration-miramar-chapelle-senhor-da-pedra-eglise-posee-ocean-fascine-portugal-123517/
+details: small hexagonal chapel, white walls with brown stone corners; pointed tiled roof, pale, with a cross on top and stone pinnacles at each corner; small porch with a red tile roof on thin columns on one side; big rounded brown rock under it, reaching into the sea; low stone wall with a pale balustrade and stairs running down to the sand; loose dark stones and surf on the beach
+fact: https://www.futura-sciences.com/planete/actualites/exploration-miramar-chapelle-senhor-da-pedra-eglise-posee-ocean-fascine-portugal-123517/ | hexagonal plan on a granite outcrop, faces the ocean
+winter: stormy grey sea, spray over the rock, deserted beach
+spring: calmer sea, clear light, walkers return; feast from Trinity Sunday
+
+== ribeira-outono | Ribeira e Ponte Luís I
+page: https://dicadeportugal.com/?p=480
+details: tall narrow houses of different heights side by side, yellow, dark red, purple, blue-grey, with red tile roofs; many small windows and iron balconies with washing; long stone wall with a row of arches at street level and white parasols in front; stone quay dropping straight to the river, rabelo with barrels moored; bridge: grey-blue iron lattice, one big arch, two decks, yellow metro on the upper deck
+fact: https://dicadeportugal.com/?p=480 | in heavy rain, December to March, the river can flood the riverside road
+winter: high muddy water, rain, parasols closed, few people
+spring: blue sky, café terraces full again, green on the slopes
+
+== serralves-outono | Parque de Serralves
+page: https://www.serralves.pt/en/institucional-serralves/visitar-a-casa-de-serralves
+details: smooth salmon-pink art-deco house, two storeys, flat roofline with stepped blocks; rounded tower-like bay in the middle with a small curved balcony and tall glass door; tall vertical strips of windows on both sides of the bay; wide stone steps and clipped hedges in front; turquoise rectangular basins stepping down the central axis; reddish-sand paths, lawns, big dark trees on both sides
+fact: https://porto.pt/en/news/welcome_autumn_in_serralves_and_bring_all_the_folks_ | Festa do Outono at the end of September: workshops, theatre, music, traditional games
+winter: bare deciduous trees, evergreens and hedges still green, wet paths, grey sky
+spring: fresh light green leaves, flowers, bright sky
+
+== ria-outono | Moliceiros na Ria de Aveiro
+page: https://dicadeportugal.com/?p=15702
+details: moliceiros with very high curved prow, red, white, blue and black hulls with painted panels; straight wide canal with low white quay walls; row of 3-4 storey houses in white, cream, yellow and pink with orange tile roofs on the left bank; palm trees along the paved quay; large white building with arches at the far end; metal gangway to the boats at lower left
+fact: https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/writer_file/document/16512/guia_miniguias_barcomoliceiro_artefinal_digital_port.pdf | four hand-painted panels; helped illiterate owners recognise their boats
+winter: bare trees, grey rainy sky, few passengers in coats
+spring: bright sky, new pale-green leaves, more boat trips
+
+== costa-nova-outono | Palheiros da Costa Nova
+page: https://www.queroviajarmais.com/aveiro-portugal-o-que-fazer-cidade/
+details: vertical stripes, white alternating with one strong colour per house (blue, red, blue); pointed gable fronts with a broad edge band in the house colour; orange tile roofs; white-framed small windows with flower boxes and white door; in this photo a wooden bench, two small round shrubs and a lifebuoy sign; in -2 balconies, palm trees at left and patterned cobbled promenade
+fact: https://www.theportugalnews.com/news/2026-01-16/the-palheiros-of-costa-nova/946203 | originally red ochre and black
+winter: rain-wet paving, grey sky, wind in the palms, closed shutters
+spring: flowers in boxes and gardens, clear sky, people strolling
+
+== barra-outono | Praia da Barra
+page: https://www.routard.com/fr/guide/europe/portugal/beira-litoral/aveiro/praia-da-barra
+details: red and white banded lighthouse with dark lantern at right of centre; sandy walkway with short wooden posts joined by rope leading towards it; wide smooth empty sand at left; low apartment buildings with orange roofs below the tower; strip of water and flat far shore on the horizon; heavy grey clouds
+fact: https://lifecooler.com/artigo/atividades/farol-da-barra-de-aveiro/356832/ | inaugurated in 1893; sandy, exposed to storms, groynes and walls needed from the start
+winter: big waves, rain, sea spray, wet dark sand
+spring: blue gaps in the clouds, green dune plants and flowers
+
+== leitao-outono | Leitão da Bairrada
+page: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/melhor-leitao-bairrada-roteiro-restaurantes
+details: rectangular-cut pieces with glossy reddish-brown crackling skin and pale meat; thin round golden potato crisps (not stick chips) heaped at the top; half orange slices at both sides; white oval dish on a beige woven cloth; serving fork and spoon across the dish; add a bottle and flute of espumante beside it
+fact: https://postal.pt/vida-lazer/gastronomia/este-prato-tipico-e-uma-das-7-maravilhas-da-gastronomia-portuguesa-e-o-ingrediente-principal-deve-ser-escolhido-a-risca/ | thin fried potatoes, lettuce and orange salad, local sparkling wine
+winter: indoor table, fire or lamp light
+spring: outdoor table, fresh green vines
+
+== luso-outono | Fonte de São João, Luso
+page: https://rotadabairrada.pt/en/where-to-go/fonte-de-sao-joao
+details: low semicircular pale granite fountain with a flat top and curved rim; row of small square windows between short stone pillars above thin metal spouts pouring water; many large clear plastic bottles on the wet ground, people bending to fill them; pale stone paving with a rectangular stone trough in front; white walls behind, big plane tree and black wrought-iron ornament in the foreground; in -2: glass pyramid skylight, café with "Casa de Chá" awning above
+fact: https://rotadabairrada.pt/en/where-to-go/fonte-de-sao-joao | renowned Luso water, now bottled and sold
+winter: bare plane trees, coats, umbrellas, dark wet granite, fewer people
+spring: fresh green leaves, flowers in beds, light jackets
+
+== fonte-fria-outono | Fonte Fria, Mata do Buçaco
+page: https://rotadabairrada.pt/en/where-to-go/fonte-fria
+details: central water channel falling in small cascades with a stone flight of steps on each side; the flights repeat upwards, narrowing into the distance; small round pool at the bottom between mossy rocks and two pale white stones; low stone walls with lichen and patterned panels, ending in square posts, with stone benches; dense trees and ivy-covered banks on both sides, orange leaves on the steps; wooden picnic table at the right
+fact: https://rotadabairrada.pt/en/where-to-go/fonte-fria | the two main water lines of the forest meet and run through the Fern Valley
+winter: bare branches on deciduous trees, fuller water, wet dark stone, moss, mist
+spring: fresh light-green leaves, ferns unfurling, clean steps, strong water
+
+== bucaco-outono | Palácio do Buçaco
+page: https://centerofportugal.com/poi/the-palace-of-bucaco
+details: tall slender carved tower topped by a dark armillary sphere, right of centre; ornate projecting pavilion with big arched window and three ground arches; taller block with crenellations and a small round turret at its right corner; lower wing at left with red tile roofs; low clipped box hedges in curling patterns with sandy paths; forest rising at the right
+fact: https://centerofportugal.com/poi/the-palace-of-bucaco | stage designer Luigi Manini, inspired by Belém Tower and Jerónimos
+winter: grey sky, mist, bare deciduous trees, no roses
+spring: flowering beds and climbers, fresh green trees

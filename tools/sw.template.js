@@ -17,13 +17,19 @@ async function get(c, f) {
   const b = await r.arrayBuffer();
   // a web server can hand out an old copy for a few minutes after an update
   if (await print(b) !== FILES[f]) throw new Error(f + ' is not the expected version yet');
-  await c.put(key(f), new Response(b, { headers: { 'Content-Type': r.headers.get('Content-Type') || '' } }));
+  try { await c.put(key(f), new Response(b, { headers: { 'Content-Type': r.headers.get('Content-Type') || '' } })); } catch (x) { throw Object.assign(new Error('the phone refuses to store files'), { refused: true }); }
 }
 
+// the loading screen shows how far the first download is
+const tell = async m => { for (const w of await self.clients.matchAll({ type: 'window', includeUncontrolled: true })) w.postMessage(m); };
+
 self.addEventListener('install', e => e.waitUntil((async () => {
-  const c = await caches.open(CACHE);
+  const c = await caches.open(CACHE).catch(async () => { await tell({ full: true }); throw new Error('no offline storage'); }), all = Object.keys(FILES).length; let done = 0;
   // one after the other, the game first and then the pictures: what has arrived stays, even if the rest fails
-  for (const f of Object.keys(FILES)) await get(c, f);
+  for (const f of Object.keys(FILES)) {
+    try { await get(c, f); } catch (x) { if (x.refused) await tell({ full: true }); throw x; }
+    await tell({ done: ++done, all });
+  }
 })()));
 
 self.addEventListener('activate', e => e.waitUntil((async () => {

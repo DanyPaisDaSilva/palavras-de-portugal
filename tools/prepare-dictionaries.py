@@ -7,7 +7,7 @@ WIKTIONARY_FILE  raw-wiktextract-data.jsonl.gz from https://kaikki.org/ptwiktion
 Needs: pip install spylls wordfreq
 
 Writes
-  content/dictionary.tsv      every word of 3 to 7 letters: word, how common it is (0 to 8), the verbs it is a form of, other kinds
+  content/dictionary.tsv      every word of 3 to 9 letters: word, how common it is (0 to 8), the verbs it is a form of, other kinds
   content/wiktionary.json.gz  the senses of those words and of their verbs"""
 import collections, gzip, json, os, re, sys, unicodedata
 from spylls.hunspell import Dictionary
@@ -34,8 +34,8 @@ for w in D.dic.words:
         one.append(x)
         if s.flags: one += [y for y, _ in ends(x, s.flags)]
     for x in one:
-        if x.isalpha() and len(plain(x)) <= 7: seen.add(x)
-        if len(plain(x)) <= 5: seen.update(y for y in starts(x, flags) if y.isalpha() and len(plain(y)) <= 7)
+        if x.isalpha() and len(plain(x)) <= 9: seen.add(x)
+        if len(plain(x)) <= 7: seen.update(y for y in starts(x, flags) if y.isalpha() and len(plain(y)) <= 9)
 seen = {w for w in seen if len(plain(w)) >= 3 and D.lookup(w)}
 
 # 2. where each form comes from

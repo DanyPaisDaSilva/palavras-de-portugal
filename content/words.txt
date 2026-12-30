@@ -18,6 +18,39 @@
 - rida   # wrong form made by the dictionary
 relam > relar
 podei > podar
+readota > readotar
+readoto > readotar
+desarmo > desarmar
+rearma > rearmar
+rearmo > rearmar
+rearmou > rearmar
+reativa > reativar
+recola > recolar
+recolai > recolar
+recolam > recolar
+recole > recolar
+recolem > recolar
+reconta > recontar
+descri > descrer
+refaço > refazer
+refugi > refugir
+guara > guarir
+guare > guarir
+guari > guarir
+guaria > guarir
+guarido > guarir
+guaro > guarir
+remeça > remedir
+remeço > remedir
+renasce > renascer
+renasci > renascer
+renasço > renascer
+repensa > repensar
+repesca > repescar
+repisa > repisar
+repise > repisar
+repiso > repisar
+destape > destapar
 apiedo > apiedar-se
 atém > ater-se
 pire > pirar-se
@@ -166,3 +199,167 @@ piro > pirar-se
 - coerir
 - terçar
 - tremar
+# autumn 2026: rare words without a good entry, or not nice in this game, left out
+- acádico
+- acetal
+- agrial
+- aldeído
+- amourar
+- ansa
+- ânus
+- apicado
+- arcoso
+- arestal
+- arritmo
+- atermal
+- atiçoar
+- atrigado
+- bigoda
+- bostar
+- capita
+- carmina
+- ceifão
+- ceitas
+- cetina
+- cetonas
+- cianato
+- cisar
+- clarita
+- coadura
+- coesor
+- cometar
+- cordear
+- corneal
+- courão
+- crómica
+- curie
+- cus
+- cutela
+- datal
+- decil
+- dedálico
+- docista
+- dras
+- dres
+- eforia
+- ermitas
+- escroto
+- eslávico
+- estiraço
+- fac
+- falos
+- fermi
+- fermião
+- férmio
+- fig
+- fonia
+- foreira
+- fornaça
+- frâncio
+- galarim
+- gnoma
+- goelar
+- gónada
+- granal
+- helião
+- iambo
+- iguano
+- imutar
+- incestar
+- indutar
+- isómero
+- laréu
+- lateiro
+- latosa
+- latria
+- leigaço
+- leitado
+- lemática
+- lemático
+- lético
+- loiraça
+- maçote
+- malheiro
+- maricão
+- maser
+- matulo
+- meatos
+- mestrão
+- mirtoso
+- mitrar
+- modicar
+- molinar
+- mónades
+- moradio
+- motinar
+- multi
+- murário
+- musal
+- negraço
+- nérveo
+- neuro
+- nitral
+- nodais
+- orgias
+- pantear
+- patola
+- pedral
+- peitaço
+- pérseo
+- poçada
+- poetaço
+- pojar
+- portear
+- pracear
+- praceiro
+- pradoso
+- prosar
+- radiano
+- ratices
+- readoção
+- refiar
+- risote
+- rodetas
+- rodete
+- rotário
+- sage
+- sape
+- séc
+- sectório
+- seno
+- ses
+- setear
+- sética
+- sético
+- sonetar
+- spin
+- sra
+- sub
+- táureo
+- tendola
+- teorismo
+- tercina
+- ternado
+- tesauro
+- teté
+- tis
+- tocadura
+- toleta
+- torvar
+- trampa
+- trenga
+- triedro
+- trista
+- unário
+- uretra
+- varela
+- violeira
+- virosa
+- vistão
+# autumn 2026: rare words without a good entry, or not nice in this game, left out
+- imérito
+- latrias
+- sécs
+- sés
+- tercinas
+- uretras

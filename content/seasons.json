@@ -1,0 +1,6 @@
+[
+ {"id": "verao", "name": "Verão", "article": "o", "frame": 6, "levels": 6, "feathers": 5, "route": ["aveiro", "coimbra", "leiria", "lisboa", "santarem", "castelo-branco", "portalegre", "evora", "setubal", "beja", "faro", "madeira", "acores", "viana", "braga", "porto", "vila-real", "braganca", "guarda", "viseu"]},
+ {"id": "outono", "name": "Outono", "article": "o", "frame": 7, "levels": 7, "feathers": 6, "route": ["vila-real", "braganca", "guarda", "viseu", "coimbra", "leiria", "lisboa", "santarem", "castelo-branco", "portalegre", "evora", "setubal", "beja", "faro", "madeira", "acores", "viana", "braga", "porto", "aveiro"]},
+ {"id": "inverno", "name": "Inverno", "article": "o", "frame": 7, "levels": 8, "feathers": 7, "route": ["guarda", "castelo-branco", "portalegre", "evora", "beja", "faro", "madeira", "acores", "lisboa", "setubal", "santarem", "leiria", "coimbra", "viseu", "braganca", "vila-real", "braga", "viana", "porto", "aveiro"]},
+ {"id": "primavera", "name": "Primavera", "article": "a", "frame": 8, "levels": 9, "feathers": 8, "route": ["castelo-branco", "portalegre", "santarem", "leiria", "lisboa", "setubal", "evora", "beja", "faro", "madeira", "acores", "viana", "braga", "porto", "vila-real", "braganca", "guarda", "viseu", "coimbra", "aveiro"]}
+]
