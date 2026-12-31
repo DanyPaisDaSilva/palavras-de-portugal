@@ -14,7 +14,7 @@ A calm word and jigsaw game in European Portuguese. It travels through Portugal'
 | Colours | yellow, dark blue | orange, brown | | |
 
 - A season opens when every level of the season before it is finished. The next one shows a lock, the others say *Em breve*.
-- Every puzzle starts with 2 hints. The first hint for a word shows 2 letters, each later one a single letter, until 2 letters are still hidden. Every 2 letters of a bonus word are one feather for the rooster, and a full tail is a new hint. Hints and feathers belong to one level: the next one starts with 2 hints and a grey tail.
+- Every puzzle starts with 2 hints. The first hint for a word shows 2 letters, each later one a single letter, until 2 letters are still hidden. Every 2 letters of a bonus word are one feather for the rooster, and a full tail is a new hint. Hints and feathers belong to one level: the next one starts with 2 hints and a grey tail, and so does starting again.
 - The pieces are grey until they click into the picture.
 - `content/seasons.json` holds the number of levels, the size of the picture, the feathers and the order of the districts. `TABLE` in `tools/words.py` holds how hard each level is.
 

@@ -343,7 +343,7 @@ $('hint').onclick=()=>{if(Date.now()<quiet)return;quiet=Date.now()+350;wake();id
  idsOf(tip[1]).slice(from,tip[2]).forEach((q,i)=>setTimeout(()=>{const l=lets[q];if(!l)return;l.classList.add('tip');ping(n(4+i),0,.08);setTimeout(()=>l.classList.remove('tip'),1500)},i*400))};
 $('no').onclick=()=>{if($('ask').classList.contains('open')){quiet=Date.now()+400;$('ask').classList.remove('open')}};
 $('yes').onclick=()=>{if(!$('ask').classList.contains('open'))return;quiet=Date.now()+400;$('ask').classList.remove('open');fresh()};
-function fresh(){wake();W.stops[STOP.id]={...NEW(1-S.set,S.done),tail:S.tail};enter(nowAt())}
+function fresh(){wake();W.stops[STOP.id]=NEW(1-S.set,S.done);enter(nowAt())}
 setInterval(()=>{if(phase==='words'&&!covered()&&Date.now()-idle>35000&&pid===null&&!allFound()&&!spent()){$('hint').classList.remove('nudge');void $('hint').offsetWidth;$('hint').classList.add('nudge');idle=Date.now()}},4000);
 
 /* the map of a season: Portugal, then a district with its levels, then one picture */
