@@ -21,7 +21,7 @@ def ok(name, good, proof=''):
     results.append((name, bool(good))); print(('PASS ' if good else 'FAIL ') + name + (f'  [{proof}]' if proof else ''), flush=True)
 
 HINTS = 2
-def rec(done=True, **k): return {'set': 0, 'done': done, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': HINTS, 'tips': [], **k}
+def rec(done=True, **k): return {'set': 0, 'done': done, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': HINTS, 'tail': 0, 'tips': [], **k}
 def before(stop):      # every earlier level finished: a level only opens when the ones before it are done
     return {q['id']: rec() for q in STOPS[:next(i for i, x in enumerate(STOPS) if x['id'] == stop['id'])]}
 def pieces(s):         # the pieces of a set of letters as the game numbers them: from few to many letters
@@ -36,7 +36,7 @@ def answers(s):        # one hint word for every piece
 def whole(stop, k=0, **more):      # a level that was played to the end
     a = answers(stop['sets'][k]); return rec(True, set=k, found=[[i, plain(w)] for i, w in enumerate(a)], placed=list(range(len(a))), **more)
 def world(done, cur=None, **k):    # progress: these levels are finished. Seasons open as the game would open them
-    w = {'v': 3, 'cur': cur or (done[-1]['id'] if done else STOPS[0]['id']), 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'opened': [], 'seen': [], 'told': [], 'turns': 0, 'stops': {q['id']: rec() for q in done}}
+    w = {'v': 3, 'cur': cur or (done[-1]['id'] if done else STOPS[0]['id']), 'sound': True, 'seenW': True, 'seenP': True, 'opened': [], 'seen': [], 'told': [], 'turns': 0, 'stops': {q['id']: rec() for q in done}}
     if AUTUMN and all(q['id'] in w['stops'] for q in SUMMER): w['opened'] = ['outono']; w['seen'] = ['outono']
     more = k.pop('stops', {}); w.update(k); w['stops'].update(more); return w
 def lines_of(w): t = json.dumps(w, ensure_ascii=False); return t

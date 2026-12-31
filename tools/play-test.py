@@ -72,15 +72,15 @@ with sync_playwright() as p:
     ok('2. Every word fits its letters and the pieces cover 36 tiles in summer and 49 in autumn, 520 sets', r.returncode == 0 and r.stdout.count(' words, pieces ') == len(STOPS) * 2 == 520 and all(len(s['grid'].replace(' ', '')) == season(q)['frame'] ** 2 for q in STOPS for s in q['sets']), r.stdout.strip().splitlines()[-1])
     # 3: the rooster
     f = Phone(br).go(); f.put(hints=1); lamp = lambda: f.js("[...document.querySelectorAll('#galo .fe path')].filter(e=>e.getAttribute('fill')!=='#e4dcc6').length"); log = []
-    f.swipe('bar', 1300); log.append((lamp(), f.st()['tail'], f.cur()['hints'])); f.put({'tail': 4}, hints=1, bonus=[]); f.swipe('ora', 6500); log.append((lamp(), f.st()['tail'], f.cur()['hints'], f.label()))
-    f.put({'tail': 4}, hints=2, bonus=[]); f.swipe('ator', 6500) if 'ator' not in f.set()['hints'].split() else f.swipe('era', 6500); log.append((f.cur()['hints'],)); f.put({'tail': 2}, hints=3, bonus=[]); f.swipe('ter', 1300); log.append((lamp(), f.st()['tail'], f.cur()['hints'])); f.put(hints=12); f.shot('hints-12'); log.append((lamp(), f.st()['tail'], f.cur()['hints'], f.label()))
+    f.swipe('bar', 1300); log.append((lamp(), f.cur()['tail'], f.cur()['hints'])); f.put(tail=4, hints=1, bonus=[]); f.swipe('ora', 6500); log.append((lamp(), f.cur()['tail'], f.cur()['hints'], f.label()))
+    f.put(tail=4, hints=2, bonus=[]); f.swipe('ator', 6500) if 'ator' not in f.set()['hints'].split() else f.swipe('era', 6500); log.append((f.cur()['hints'],)); f.put(tail=2, hints=3, bonus=[]); f.swipe('ter', 1300); log.append((lamp(), f.cur()['tail'], f.cur()['hints'])); f.put(hints=12); f.shot('hints-12'); log.append((lamp(), f.cur()['tail'], f.cur()['hints'], f.label()))
     ok('3. Bonus words: one feather for every 2 letters, 5 feathers give one hint, no limit on hints', log == [(1, 1, 1), (0, 0, 2, ['Dica', '2']), (3,), (3, 3, 3), (3, 3, 12, ['Dica', '12'])], str(log))
     # 4: the show
-    f.put({'tail': 4}, hints=1, bonus=[]); f.swipe('bar', 0); f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display!=='none'"); t = f.js('performance.now()')
+    f.put(tail=4, hints=1, bonus=[]); f.swipe('bar', 0); f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display!=='none'"); t = f.js('performance.now()')
     for i in range(4): f.wait(560); f.shot(f'show{i+1}')
     f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display==='none'"); full = f.js('performance.now()') - t
-    f.put({'tail': 4}, hints=1, bonus=[]); f.swipe('ato', 0); f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display!=='none'"); f.wait(400); f.calm(); f.p.touchscreen.tap(195, 300); f.wait(250); skipped = not f.showing() and f.cur()['hints'] == 2 and f.label() == ['Dica', '2']
-    f.put({'tail': 4}, hints=1, bonus=[]); f.swipe('ora', 60); f.swipe('obra', up=False); f.wait(3000); held = f.showing(); f.T('touchEnd'); f.wait(500); after = f.showing(); got = any(x[1] == 'OBRA' for x in f.cur()['found'])
+    f.put(tail=4, hints=1, bonus=[]); f.swipe('ato', 0); f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display!=='none'"); f.wait(400); f.calm(); f.p.touchscreen.tap(195, 300); f.wait(250); skipped = not f.showing() and f.cur()['hints'] == 2 and f.label() == ['Dica', '2']
+    f.put(tail=4, hints=1, bonus=[]); f.swipe('ora', 60); f.swipe('obra', up=False); f.wait(3000); held = f.showing(); f.T('touchEnd'); f.wait(500); after = f.showing(); got = any(x[1] == 'OBRA' for x in f.cur()['found'])
     ok('4. The hint show plays in full, can be skipped, and waits for her finger', 2300 < full < 3900 and skipped and not held and after and got, f'{full/1000:.1f} s, skipped {skipped}, during swipe {held}, after {after}')
     f.c.close()
     # 5
@@ -95,7 +95,7 @@ with sync_playwright() as p:
         for k in (0, 1):
             long5 = [w for w in map(plain, q['sets'][k]['words'].split()) if len(w) > 4]; n = len(q['sets'][k]['letters'])
             for how, order in (('new', []), ('old save', list(range(n)))):
-                g.write({'cur': q['id'], 'here': q['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(q), q['id']: {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': order, 'heat': 0, 'hints': 2, 'tips': []}}}); g.reload(60)
+                g.write({'cur': q['id'], 'here': q['district'], 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(q), q['id']: {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': order, 'heat': 0, 'hints': 2, 'tips': []}}}); g.reload(60)
                 for z in range(4 if how == 'new' else 1):
                     if z: g.js("()=>{window.__e('quiet=still_=0');document.getElementById('mix').onclick()}")
                     a = g.js(READ); seen += 1
@@ -117,7 +117,7 @@ with sync_playwright() as p:
     e = Phone(br, 375, 667).go(); wrong = []; taps = 0
     for s in STOPS:
         for k in (0, 1):
-            e.write({'cur': s['id'], 'here': s['district'], 'tail': 0, 'sound': False, 'seenW': True, 'seenP': True, 'stops': {**before(s), s['id']: {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 99, 'tips': []}}}); e.reload(60)
+            e.write({'cur': s['id'], 'here': s['district'], 'sound': False, 'seenW': True, 'seenP': True, 'stops': {**before(s), s['id']: {'set': k, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 99, 'tips': []}}}); e.reload(60)
             r = e.js("""()=>{const L=()=>[...document.querySelectorAll('#labels span')].map(e=>e.textContent.includes('letras')?0:e.textContent.split('\u2009').filter(c=>c!=='_').length),b=document.getElementById('hint'),out=[];let a=L();
               while(!b.classList.contains('none')&&out.length<60){window.__e('quiet=0');b.onclick();const z=L(),d=z.map((x,i)=>x-a[i]).filter(Boolean);out.push(d);a=z}
               return {steps:out,hidden:[...document.querySelectorAll('#labels span')].map(e=>e.textContent.split('\u2009').filter(c=>c==='_').length),texts:[...document.querySelectorAll('#labels span')].map(e=>e.textContent)}}"""); taps += len(r['steps']); e.wait(500); fit = e.js(FIT)          # half a second: the letters grow into place first
@@ -148,7 +148,7 @@ with sync_playwright() as p:
     f.swipe('obter', 2000); m.append(f.meaning() == good('obter')); f.shot('meaning-piece'); f.wait(9000); m.append(f.meaning() == good('obter')); f.p.click('#mix'); f.wait(300); m.append(f.meaning() == good('obter'))
     f.swipe('rato', up=False); f.wait(120); m.append(f.meaning() is None and f.msg() == 'RATO'); f.T('touchEnd'); f.wait(2000); m.append(f.meaning() == good('rato'))
     f.swipe('bar', 300); m.append(f.msg() == 'Boa! Mais 1 pena para o galo'); f.wait(2500); m.append(f.meaning() == good('bar')); f.shot('meaning-bonus'); f.swipe('obter', 300); m.append(f.msg() == 'Já encontraste essa'); f.wait(1800); m.append(f.meaning() == good('obter')); f.swipe('bar', 2000); m.append(f.meaning() == good('bar'))
-    f.put({'tail': 4}, hints=2); f.swipe('ato', 7000); m.append(not f.showing() and f.meaning() == good('ato'))
+    f.put(tail=4, hints=2); f.swipe('ato', 7000); m.append(not f.showing() and f.meaning() == good('ato'))
     ok('M2. The meaning appears by itself after piece words, bonus words, words found before and a rooster show, and stays', all(m), str(m))
     spot = lambda w, y='top': f.js("([w,y])=>{const l=[...document.querySelectorAll('#labels span')].find(l=>l.textContent===w),r=l.getBoundingClientRect();return [r.x+r.width/2,y==='top'?r.top-35:r.top+12]}", [w, y]); t = []
     f.calm(); f.p.touchscreen.tap(*spot('obter')); f.wait(400); t.append(f.meaning() == good('obter')); f.calm(); f.p.touchscreen.tap(*spot('rato', 'label')); f.wait(400); t.append(f.meaning() == good('rato')); f.calm(); f.p.touchscreen.tap(*spot('5 letras')); f.wait(300); t.append(f.meaning() == good('rato'))
@@ -159,14 +159,14 @@ with sync_playwright() as p:
         if tapped: f.wait(300); f.p.touchscreen.tap(195, 330)
         f.p.wait_for_function("document.getElementById('app').dataset.phase==='pic'"); times.append((right, round(f.js('performance.now()') - a))); f.c.close()
     ok('M4. The last meaning stays about 3 seconds before the picture, and a tap moves on', times[0][0] and times[1][0] and 2700 < times[0][1] < 3700 and times[1][1] < 900, str(times))
-    f = Phone(br).go(); f.put({'tail': 4}, hints=5); f.swipe('ato', 0); f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display!=='none'", timeout=2500); f.wait(5000); five = f.cur()['hints'], f.label()
+    f = Phone(br).go(); f.put(tail=4, hints=5); f.swipe('ato', 0); f.p.wait_for_function("getComputedStyle(document.getElementById('show')).display!=='none'", timeout=2500); f.wait(5000); five = f.cur()['hints'], f.label()
     f.put(found=[[j, plain(q)] for j, q in enumerate(f.words())], placed=list(range(8)), done=True); f.p.click('#next'); f.wait(400); nxt = f.st()['cur'], f.cur()['hints'], f.label()
     ok('M5. With 5 hints the show still starts at once and gives a 6th; the next puzzle starts with 2 again', five == (6, ['Dica', '6']) and nxt == ('luso', 2, ['Dica', '2']), f'{five}, next {nxt}'); f.c.close()
-    f = Phone(br).go(); f.swipe('obra'); f.put({'tail': 9}, hints=3); f.wait(600); came = f.showing(); f.wait(5000); old = came, f.cur()['hints'], f.st()['tail'], f.label(), [x[1] for x in f.cur()['found']]
+    f = Phone(br).go(); f.swipe('obra'); f.put(tail=9, hints=3); f.wait(600); came = f.showing(); f.wait(5000); old = came, f.cur()['hints'], f.cur()['tail'], f.label(), [x[1] for x in f.cur()['found']]
     ok('M6. Progress from the older version stays, and a tail with more than 5 feathers gives its hint and keeps the rest', old == (True, 4, 4, ['Dica', '4'], ['OBRA']), str(old)); f.c.close()
     # the save: the old format, a damaged copy, both damaged, and levels that move
     f = Phone(br).go(); f.js("localStorage.clear()"); old = {'cur': 1, 'tail': 4, 'sound': False, 'seenW': True, 'seenP': True, 'stops': {'bucaco': {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}, 'luso': {'set': 0, 'done': False, 'found': [[0, 'LIMA']], 'placed': [], 'bonus': ['MIA'], 'miss': {}, 'order': [], 'heat': 2, 'hints': 2, 'tips': []}}}
-    f.js("([k,v])=>localStorage.setItem(k,v)", [KEY, json.dumps(old)]); f.reload(600); w = f.st(); from1 = w['cur'] == 'luso' and w['tail'] == 2 and w['sound'] is False and w['stops']['bucaco']['done'] and w['stops']['luso']['found'] == [[0, 'LIMA']] and w['stops']['luso']['hints'] == 2 and 'lima' in f.js("document.getElementById('labels').innerText")
+    f.js("([k,v])=>localStorage.setItem(k,v)", [KEY, json.dumps(old)]); f.reload(600); w = f.st(); from1 = w['cur'] == 'luso' and w['stops']['luso']['tail'] == 2 and w['sound'] is False and w['stops']['bucaco']['done'] and w['stops']['luso']['found'] == [[0, 'LIMA']] and w['stops']['luso']['hints'] == 2 and 'lima' in f.js("document.getElementById('labels').innerText")
     f.swipe('real'); f.swipe('mina', 1300); f.js("k=>{const n=i=>JSON.parse(localStorage.getItem(k+'-'+i)).n,i=n(0)>n(1)?0:1;localStorage.setItem(k+'-'+i,localStorage.getItem(k+'-'+i).slice(0,-40))}", KEY); f.reload(600); w = [x[1] for x in f.cur()['found']]; one = 'LIMA' in w and 'REAL' in w and f.st()['stops']['bucaco']['done']
     f.js("k=>{for(const i of [0,1]){const c=JSON.parse(localStorage.getItem(k+'-'+i));c.data=c.data.replace('LIMA','LIMO');localStorage.setItem(k+'-'+i,JSON.stringify(c))}}", KEY); f.reload(600); both = f.phase() == 'words' and f.js("document.getElementById('name').textContent") != ''
     ok('S1. The save survives an older format and a damaged copy, and the game always starts', from1 and one and both, f'older format {from1}, one damaged copy {one}, both damaged {both}'); f.c.close()
@@ -186,18 +186,18 @@ with sync_playwright() as p:
     ok('K2. With no level left in Aveiro, Continuar shows the map, Coimbra starts to glow, and Continuar starts it', a[1] == 'shut' and b == ('full', 'now', 'Próxima paragem: Coimbra') and c == 'Coimbra', f'{a} -> {b} -> {c}'); f.c.close()
     LV = open(f'{ROOT}/levels.js', encoding='utf8').read(); FULL = [{**THREE[k % 3], 'id': f'{d["id"]}{k}', 'district': d['id'], 'place': k + 1} for d in J for k in range(6)]
     f = Phone(br, 375, 667); f.p.route('**/levels.js', lambda r: r.fulfill(body=LV[:LV.index('const STOPS')] + 'const STOPS=' + json.dumps(FULL), content_type='text/javascript')); f.go()
-    f.write({'cur': 'aveiro5', 'here': 'aveiro', 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {f'aveiro{k}': done for k in range(5)}}); f.reload(500); Q = FULL[5]['sets'][0]; sizes = sorted(len(v) for v in {k: [c for c in Q['grid'].replace(' ', '') if c == k] for k in set(Q['grid'].replace(' ', ''))}.values()); hs = Q['hints'].split(); ws = []
+    f.write({'cur': 'aveiro5', 'here': 'aveiro', 'sound': True, 'seenW': True, 'seenP': True, 'stops': {f'aveiro{k}': done for k in range(5)}}); f.reload(500); Q = FULL[5]['sets'][0]; sizes = sorted(len(v) for v in {k: [c for c in Q['grid'].replace(' ', '') if c == k] for k in set(Q['grid'].replace(' ', ''))}.values()); hs = Q['hints'].split(); ws = []
     for n in sizes: w = next(h for h in hs if len(h) == n); hs.remove(w); ws.append(w)
     w = f.st(); w['stops']['aveiro5'] = {**done, 'found': [[j, plain(q)] for j, q in enumerate(ws)], 'placed': list(range(len(ws)))}; f.write(w); f.reload(600); f.p.click('#next'); f.wait(500); t1 = f.js("document.getElementById('tell').textContent"); f.wait(1200); a = state(f, 'aveiro'); f.wait(2600); b = state(f, 'coimbra'), f.js("document.getElementById('tell').textContent"); tap(f, 'aveiro'); six = f.js("document.querySelectorAll('#grid img').length")
-    f.write({'cur': 'viseu5', 'here': 'viseu', 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {q['id']: done for q in FULL}}); f.reload(500); f.p.click('#bMap'); f.wait(400); end = {state(f, d['id']) for d in J}, f.js("document.getElementById('tell').textContent"); f.shot('map-everything')
+    f.write({'cur': 'viseu5', 'here': 'viseu', 'sound': True, 'seenW': True, 'seenP': True, 'stops': {q['id']: done for q in FULL}}); f.reload(500); f.p.click('#bMap'); f.wait(400); end = {state(f, d['id']) for d in J}, f.js("document.getElementById('tell').textContent"); f.shot('map-everything')
     ok('K3. A finished district says so, fills with colour and the next one glows; after the last level the whole of Portugal is done', t1 == 'Completaste o distrito de Aveiro!' and a == 'full' and b == ('now', 'Próxima paragem: Coimbra') and six == 6 and end == ({'full'}, 'Percorreste Portugal inteiro!'), f'{t1} {a} {b} {six} {end}'); f.c.close()
     # the saved copy
-    f = Phone(br, accept_downloads=True).go(); f.swipe('obra'); f.put({'tail': 3}); f.p.click('#bMap'); f.wait(300); x = f.js("(r=>[r.x+40,r.y+15])(document.getElementById('mh').getBoundingClientRect())"); f.p.mouse.move(*x); f.p.mouse.down(); f.wait(1200); early = f.js("document.getElementById('copy').classList.contains('open')"); f.wait(2200); f.p.mouse.up(); late = f.js("document.getElementById('copy').classList.contains('open')"); f.shot('copy')
+    f = Phone(br, accept_downloads=True).go(); f.swipe('obra'); f.put(tail=3); f.p.click('#bMap'); f.wait(300); x = f.js("(r=>[r.x+40,r.y+15])(document.getElementById('mh').getBoundingClientRect())"); f.p.mouse.move(*x); f.p.mouse.down(); f.wait(1200); early = f.js("document.getElementById('copy').classList.contains('open')"); f.wait(2200); f.p.mouse.up(); late = f.js("document.getElementById('copy').classList.contains('open')"); f.shot('copy')
     f.js("navigator.canShare=()=>false")
     with f.p.expect_download() as dl: f.p.click('#keep')
     path = f'/tmp/{dl.value.suggested_filename}'; dl.value.save_as(path); f.c.close(); g = Phone(br).go()
     def give(p): g.p.set_input_files('#file', p); g.wait(300); return g.js("document.getElementById('cp').textContent")
-    open('/tmp/not-a-copy.json', 'w').write('{"game":"x"}'); no = give('/tmp/not-a-copy.json'); b4 = g.st(); q1 = give(path); g.p.click('#leave'); g.wait(200); same = g.st() == b4; give(path); g.p.click('#keep'); g.wait(600); w = g.st(); g.reload(500); keptcopy = g.st() == w and w['tail'] == 3 and [x[1] for x in w['stops']['bucaco']['found']] == ['OBRA'] and 'obra' in g.js("document.getElementById('labels').innerText")
+    open('/tmp/not-a-copy.json', 'w').write('{"game":"x"}'); no = give('/tmp/not-a-copy.json'); b4 = g.st(); q1 = give(path); g.p.click('#leave'); g.wait(200); same = g.st() == b4; give(path); g.p.click('#keep'); g.wait(600); w = g.st(); g.reload(500); keptcopy = g.st() == w and w['stops']['bucaco']['tail'] == 3 and [x[1] for x in w['stops']['bucaco']['found']] == ['OBRA'] and 'obra' in g.js("document.getElementById('labels').innerText")
     ok('K4. A saved copy brings everything back on an empty phone, asks first, and refuses other files', not early and late and no == 'Este ficheiro não é uma cópia deste jogo.' and q1.startswith('Queres repor esta cópia?') and same and keptcopy, f'opens after 3 s {late}, asked "{q1}", Não keeps everything {same}, restored {keptcopy}'); g.c.close()
     # 9
     f = Phone(br).go(); look = lambda: (f.st(), f.phase(), f.js("[...document.querySelectorAll('.piece:not(.ghost) .got')].map(e=>e.textContent).join('')+[...document.querySelectorAll('#labels span')].map(e=>e.textContent).join('|')+document.querySelectorAll('.placed').length+document.getElementById('hint').innerText+document.getElementById('name').textContent+[...document.querySelectorAll('.let')].map(l=>l.style.left+l.textContent).join()+getComputedStyle(document.getElementById('app')).getPropertyValue('--hot')")); same = []
@@ -216,7 +216,7 @@ with sync_playwright() as p:
         for i, stop in enumerate(STOPS):
             if stop['id'] not in SOME:
                 if w == 375:                                                     # every fact has to fit on the smallest screen
-                    f.write({'cur': stop['id'], 'here': stop['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(stop), stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}}}); need = list(f.words())
+                    f.write({'cur': stop['id'], 'here': stop['district'], 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(stop), stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}}}); need = list(f.words())
                     f.put(found=[[j, plain(q)] for j, q in enumerate(need)], placed=list(range(len(need))), done=True); f.wait(700); bad += [(w, h, stop['id'], 'arrival', x) for x in f.js(FIT)]
                 continue
             for k in (0, 1):
@@ -228,7 +228,7 @@ with sync_playwright() as p:
                 if w == 375: f.shot(f'fit-{stop["id"]}-{k}-found')
                 f.put(found=[[j, plain(q)] for j, q in enumerate(need)]); f.wait(900); bad += [(w, h, stop['id'], k, 'picture', x) for x in f.js(FIT)]
                 f.put(placed=list(range(len(need))), done=True); f.wait(900); bad += [(w, h, stop['id'], k, 'arrival', x) for x in f.js(FIT)]
-        d0 = {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}; f.write({'cur': STOPS[F]['id'], 'here': STOPS[F]['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {q['id']: d0 for q in FIRST}}); f.reload(500)
+        d0 = {'set': 0, 'done': True, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}; f.write({'cur': STOPS[F]['id'], 'here': STOPS[F]['district'], 'sound': True, 'seenW': True, 'seenP': True, 'stops': {q['id']: d0 for q in FIRST}}); f.reload(500)
         album(f); bad += [(w, h, 'album', x) for x in f.js(FIT)]; f.shot(f'album-{w}'); tap(f, 'aveiro'); bad += [(w, h, 'district', x) for x in f.js(FIT)]; bad += [(w, h, 'picture not square', x) for x in f.js("[...document.querySelectorAll('#grid img,#grid svg')].map(i=>{const r=i.getBoundingClientRect();return Math.round(r.width/r.height*100)}).filter(x=>x<97||x>103)")]; f.shot(f'district-{w}'); f.p.click('[data-i="1"]'); f.wait(400); bad += [(w, h, 'large', x) for x in f.js(FIT)]; f.shot(f'large-{w}'); f.c.close()
         f = Phone(br, w, h).go(); f.put(hints=0); f.p.click('#hint'); f.wait(200); bad += [(w, h, 'question', x) for x in f.js(FIT)]; f.c.close()
     ok('13. Everything fits, nothing scrolls or overlaps, buttons at least 44 x 44, 4 screen sizes', not bad, f'{len(bad)} problems {bad[:12]}')
@@ -242,7 +242,7 @@ with sync_playwright() as p:
     ok('H2. Tapping a found word shows its meaning again', seen == [[w, MEAN[w]] for w in ws[:2]], str(seen))
     odd = []
     for stop in STOPS:
-        f.write({'cur': stop['id'], 'here': stop['district'], 'tail': 0, 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(stop), stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}}}); need = list(f.words())
+        f.write({'cur': stop['id'], 'here': stop['district'], 'sound': True, 'seenW': True, 'seenP': True, 'stops': {**before(stop), stop['id']: {'set': 0, 'done': False, 'found': [], 'placed': [], 'bonus': [], 'order': [], 'heat': 0, 'hints': 3, 'tips': []}}}); need = list(f.words())
         f.put(found=[[j, plain(q)] for j, q in enumerate(need)], placed=list(range(len(need))), done=True); f.p.click('#bMap'); f.wait(150); tap(f, stop['district']); f.p.click(f'[data-i="{STOPS.index(stop)}"]'); f.wait(150)
         chips = f.js("[...document.querySelectorAll('#bw button')].map(b=>b.textContent)"); f.p.click('#bw button >> nth=-1'); t = f.js("document.getElementById('bf').innerText.split('\\n')"); f.p.click('#bw button >> nth=-1'); again = f.js("document.getElementById('bf').textContent") == stop['fact']; low = f.js("(()=>{const r=document.getElementById('again').getBoundingClientRect();return r.bottom<=innerHeight+1&&r.height>=44})()")
         bad = [x for x in f.js(FIT) if 'album scrolls' not in x and ' outside' not in x]

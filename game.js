@@ -10,10 +10,10 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const anim=(e,k,o)=>{if(calm)return Promise.resolve();return e.animate(k,o).finished.catch(()=>{})};
 /* W: the whole journey, kept on this phone. S: the puzzle on screen, one entry of W.stops.
-   v: the format. tail: coloured feathers. opened, seen: seasons that have opened, and openings she has watched. told: new levels she has read about
+   v: the format. In S, hints and tail (coloured feathers) belong to that puzzle alone: a new puzzle begins with 2 hints and a grey tail. opened, seen: seasons that have opened, and openings she has watched. told: new levels she has read about
    turns: counts every word and piece. Each puzzle remembers in "at" when it was last played, so Continuar finds the last one */
-const NEW=(set=0,done=false)=>({set,done,found:[],placed:[],bonus:[],order:[],heat:0,hints:HINTS,tips:[]});
-const START=()=>({v:FORMAT,cur:STOPS[0].id,stops:{},tail:0,sound:true,seenW:false,seenP:false,opened:[],seen:[],told:[],turns:0});
+const NEW=(set=0,done=false)=>({set,done,found:[],placed:[],bonus:[],order:[],heat:0,hints:HINTS,tail:0,tips:[]});
+const START=()=>({v:FORMAT,cur:STOPS[0].id,stops:{},sound:true,seenW:false,seenP:false,opened:[],seen:[],told:[],turns:0});
 const FORMAT=3;
 let W=START(),S=NEW(),STOP=STOPS[0],G={},phase='words',LETTERS='',DICT={},PLURAL={},TIPS=[],pcs=[],drag=null;
 /* Saving: two copies take turns, so a damaged one never costs more than the last move. Each copy has the
@@ -22,11 +22,14 @@ const KEY='palavras-de-portugal';
 const sum=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};
 let turn=0;
 const save=()=>{try{const t=JSON.stringify(W);turn++;localStorage.setItem(KEY+'-'+turn%2,JSON.stringify({v:FORMAT,n:turn,sum:sum(t),data:t}))}catch{}};
-/* format 2 and older counted 9 letters in the rooster's tail: now two letters are one feather, and a full tail stays full.
+/* format 2 and older counted 9 letters in one tail for the whole journey: now two letters are one feather, a full tail stays full,
+   and the feathers go to the puzzle that is half done, if there is one.
    They also began a puzzle with 3 hints: one that was only opened begins with 2 now. This happens once, because the record says v: 3 afterwards */
-const newer=d=>{if((d.v||0)<3){const k=d.tail|0;d.tail=k>8?SEASONS[0].feathers:k>>1;d.v=3;
+const newer=d=>{if(typeof d.cur==='number')d.cur=['bucaco','luso','coimbra'][d.cur];
+ if((d.v||0)<3){const k=d.tail|0;d.tail=k>8?SEASONS[0].feathers:k>>1;d.v=3;
   for(const q of Object.values(d.stops||{}))if(q&&!q.found?.length&&!q.bonus?.length&&!q.tips?.length&&!q.tip)q.hints=HINTS;
   const c=d.stops?.[d.cur];if(c&&playing(c)){d.turns=1;c.at=1}}
+ if('tail' in d){const c=d.stops?.[d.cur];if(c&&playing(c))c.tail=d.tail|0;delete d.tail}
  return d};
 const copy=i=>{try{const c=JSON.parse(localStorage.getItem(KEY+'-'+i));if(c&&sum(c.data)===c.sum){const d=JSON.parse(c.data);if(d?.stops)return{n:c.n,d:newer(d)}}}catch{}return null};
 /* older formats: 1 kept one copy, with the level as a number */
@@ -72,7 +75,7 @@ const tail=k=>FE.forEach((f,i)=>f.setAttribute('fill',i<k?GALO[i%5]:'#e4dcc6'));
 /* build one set of letters */
 let spots=[];
 const theme=z=>{document.documentElement.dataset.season=z.id};
-function season(z){Z=z;N=z.frame;TAIL=z.feathers;theme(z);app.style.setProperty('--n',N);$('board').innerHTML=Array(N*N).fill('<i></i>').join('');spots=[...$('board').children];$('galo').innerHTML=galo();FE=[...$('galo').querySelectorAll('.fe path')];tail(W.tail)}
+function season(z){Z=z;N=z.frame;TAIL=z.feathers;theme(z);app.style.setProperty('--n',N);$('board').innerHTML=Array(N*N).fill('<i></i>').join('');spots=[...$('board').children];$('galo').innerHTML=galo();FE=[...$('galo').querySelectorAll('.fe path')]}
 $('rim').innerHTML='<circle cx="200" cy="208" r="197" fill="#0a1c4d" opacity=".28"/><circle cx="200" cy="200" r="197" fill="#fff"/><circle class="rim" cx="200" cy="200" r="189" fill="none" stroke-width="10"/>'+
  Array.from({length:28},(_,i)=>`<g transform="rotate(${i*360/28} 200 200)"><path d="M200 21q9 10 0 21q-9-11 0-21z" fill="#1f4fbf"/><circle cx="220" cy="28" r="3.200" fill="#e8a200"/></g>`).join('')+
  '<circle cx="200" cy="200" r="151" fill="none" stroke="#1f4fbf" stroke-width="2.500"/>'+
@@ -177,15 +180,16 @@ const open=i=>$(i).classList.contains('open');
 const covers=()=>['home','map','ask','copy'].some(open);
 const free=async()=>{while(pid!==null||drag||covers())await wait(60)};
 function bonus(w,ids){
+ const mine=S;      // she may be in another level before the letters land
  /* two letters colour one feather; an odd letter is lost */
- const plan=[],pairs=w.length>>1;for(let k=0;k<pairs;k++){W.tail++;plan.push([k,W.tail]);if(W.tail>=TAIL){W.tail=0;S.hints++;plan.push(['hint',S.hints])}}
+ const plan=[],pairs=w.length>>1;for(let k=0;k<pairs;k++){S.tail++;plan.push([k,S.tail]);if(S.tail>=TAIL){S.tail=0;S.hints++;plan.push(['hint',S.hints])}}
  S.bonus.push(w);touch();save();say(`Boa! Mais ${pairs} pena${pairs>1?'s':''} para o galo`,'',1900,()=>mean(w));
  const from=ids.map(letXY);
  queue(async()=>{let wave=[];
-  for(const [k,v] of plan){if(k==='hint'){await Promise.all(wave);wave=[];await wait(250);await free();await show(v);tail(0);continue}
+  for(const [k,v] of plan){if(k==='hint'){await Promise.all(wave);wave=[];await wait(250);await free();if(S!==mine)return;await show(v);if(S===mine)tail(0);continue}
    wave.push((async()=>{if(!calm)await Promise.all([2*k,2*k+1].map(async c=>{const z=26,f=flyer(w[c],z),g=$('galo').getBoundingClientRect(),a=app.getBoundingClientRect(),[x,y]=from[c],an=(angle(v-1)-90)*Math.PI/180,s=g.width/256,X=g.left-a.left+(136+92*Math.cos(an))*s,Y=g.top-a.top+(132+92*Math.sin(an))*s;
     await anim(f,[{transform:`translate(${x-z/2}px,${y-z/2}px) scale(1.700)`},{transform:`translate(${(x+X)/2-z/2-20}px,${(y+Y)/2-z/2-30}px) scale(1.300)`,offset:.5},{transform:`translate(${X-z/2}px,${Y-z/2}px) scale(.500)`}],{duration:560,delay:c*70,easing:'ease-in-out',fill:'both'});f.remove()}));
-    tail(v);ping(n(v+2),0,.12)})())}
+    if(S===mine){tail(v);ping(n(v+2),0,.12)}})())}
   if(w.length%2&&!calm){const c=w.length-1,z=26,f=flyer(w[c],z),[x,y]=from[c];wave.push(anim(f,[{transform:`translate(${x-z/2}px,${y-z/2}px) scale(1.700)`,opacity:1},{transform:`translate(${x-z/2}px,${y-z/2-34}px) scale(1.100)`,opacity:0}],{duration:620,delay:c*70,fill:'both'}).then(()=>f.remove()))}
   await Promise.all(wave);if(!calm)anim($('galo'),[{transform:'none'},{transform:'translateY(-9px) rotate(-3deg)'},{transform:'none'}],{duration:330});
  });
@@ -339,7 +343,7 @@ $('hint').onclick=()=>{if(Date.now()<quiet)return;quiet=Date.now()+350;wake();id
  idsOf(tip[1]).slice(from,tip[2]).forEach((q,i)=>setTimeout(()=>{const l=lets[q];if(!l)return;l.classList.add('tip');ping(n(4+i),0,.08);setTimeout(()=>l.classList.remove('tip'),1500)},i*400))};
 $('no').onclick=()=>{if($('ask').classList.contains('open')){quiet=Date.now()+400;$('ask').classList.remove('open')}};
 $('yes').onclick=()=>{if(!$('ask').classList.contains('open'))return;quiet=Date.now()+400;$('ask').classList.remove('open');fresh()};
-function fresh(){wake();W.stops[STOP.id]=NEW(1-S.set,S.done);enter(nowAt())}
+function fresh(){wake();W.stops[STOP.id]={...NEW(1-S.set,S.done),tail:S.tail};enter(nowAt())}
 setInterval(()=>{if(phase==='words'&&!covered()&&Date.now()-idle>35000&&pid===null&&!allFound()&&!spent()){$('hint').classList.remove('nudge');void $('hint').offsetWidth;$('hint').classList.add('nudge');idle=Date.now()}},4000);
 
 /* the map of a season: Portugal, then a district with its levels, then one picture */
@@ -483,7 +487,7 @@ $('bSound').onclick=$('hSound').onclick=()=>{wake();W.sound=!W.sound;save();mute
 
 /* show one stop: new, or exactly as it was left */
 function enter(i){
- STOP=STOPS[i];W.cur=STOP.id;season(of(STOP.season));M=Z;for(const q of [STOP,STOPS[i+1]])if(q)new Image().src=q.picture;S={...NEW(),...W.stops[STOP.id]};W.stops[STOP.id]=S;S.set=S.set===1?1:0;S.hints=Math.max(0,S.hints|0);delete S.miss;if(S.done&&!whole(S))S.re=true;      // a finished level that is played again
+ STOP=STOPS[i];W.cur=STOP.id;season(of(STOP.season));M=Z;for(const q of [STOP,STOPS[i+1]])if(q)new Image().src=q.picture;S={...NEW(),...W.stops[STOP.id]};W.stops[STOP.id]=S;S.set=S.set===1?1:0;S.hints=Math.max(0,S.hints|0);S.tail=Math.max(0,S.tail|0);tail(S.tail);delete S.miss;if(S.done&&!whole(S))S.re=true;      // a finished level that is played again
  
  $('name').textContent=STOP.name;$('et').textContent=STOP.title;$('ef').textContent=STOP.fact;app.style.setProperty('--pic',`url("${STOP.picture}")`);
  stopDemo();sel=[];tap=false;build();clear();const found=S.found,placed=S.placed;S.found=[];S.placed=[];
@@ -495,14 +499,14 @@ function enter(i){
  if(!S.found.length&&!S.bonus.length){say('Desliza o dedo pelas letras','',0);greet(900)}
  else say('','',0);
  if(phase==='pic')setTimeout(()=>here===pcs&&first(),700);
- /* a tail that is already full, because this season needs fewer feathers */
- if(phase==='words'&&W.tail>=TAIL){W.tail-=TAIL;S.hints++;save();$('num').textContent=S.hints-1;queue(async()=>{await wait(700);await free();if(here!==pcs)return;await show(S.hints);tail(W.tail);help()})}
+ /* a tail that was already full in the oldest version */
+ if(phase==='words'&&S.tail>=TAIL){S.tail-=TAIL;S.hints++;save();$('num').textContent=S.hints-1;queue(async()=>{await wait(700);await free();if(here!==pcs)return;await show(S.hints);if(here===pcs)tail(S.tail);help()})}
 }
 /* the hand shows her once how to join letters */
 function greet(ms){const here=pcs;if(!W.seenW&&phase==='words'&&!S.found.length&&!S.bonus.length)setTimeout(()=>{if(!W.seenW&&here===pcs&&pid===null&&!sel.length&&phase==='words'&&!covered())demoWord(TIPS[0])},ms)}
 function start(d){
  const w=d?.stops?newer(d):load();
- W={...START(),...(w||{})};if(typeof W.cur==='number')W.cur=['bucaco','luso','coimbra'][W.cur];W.stops=W.stops||{};W.tail=Math.max(0,W.tail|0);S=NEW();unlock();
+ W={...START(),...(w||{})};W.stops=W.stops||{};S=NEW();unlock();
  let i=STOPS.findIndex(q=>q.id===W.cur);if(i<0||!open_(i))i=Math.max(0,lead());
  mute();enter(i);openHome();                                                             // the game opens on the home screen
 }

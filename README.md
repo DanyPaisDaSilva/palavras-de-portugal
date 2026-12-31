@@ -14,7 +14,7 @@ A calm word and jigsaw game in European Portuguese. It travels through Portugal'
 | Colours | yellow, dark blue | orange, brown | | |
 
 - A season opens when every level of the season before it is finished. The next one shows a lock, the others say *Em breve*.
-- Every puzzle starts with 2 hints. The first hint for a word shows 2 letters, each later one a single letter, until 2 letters are still hidden. Every 2 letters of a bonus word are one feather for the rooster, and a full tail is a new hint.
+- Every puzzle starts with 2 hints. The first hint for a word shows 2 letters, each later one a single letter, until 2 letters are still hidden. Every 2 letters of a bonus word are one feather for the rooster, and a full tail is a new hint. Hints and feathers belong to one level: the next one starts with 2 hints and a grey tail.
 - The pieces are grey until they click into the picture.
 - `content/seasons.json` holds the number of levels, the size of the picture, the feathers and the order of the districts. `TABLE` in `tools/words.py` holds how hard each level is.
 
@@ -40,7 +40,7 @@ Anyone with that address can open the game. The page asks search engines not to 
 
 Always play from the icon: progress made in Safari may not move over to it. Progress is kept only on that phone, and deleting the icon deletes it.
 
-**Save a copy of the progress:** open the map of a season, hold the word **Portugal** at the top for 3 seconds and choose **Guardar cópia**. **Repor cópia** brings it back, also on another phone.
+**Save a copy of the progress:** open the map of a season, hold the name of the season at the top for 3 seconds and choose **Guardar cópia**. **Repor cópia** brings it back, also on another phone.
 
 If there is no sound, check the silent switch on the side of the phone.
 
