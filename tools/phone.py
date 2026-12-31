@@ -87,7 +87,7 @@ class Phone:
     def swipe(s, w, wait=1050, up=True):
         q = s.spots(w); s.T('touchStart', *q[0]); [s.T('touchMove', *a) for a in q[1:]]
         if up: s.wait(60); s.T('touchMove', q[-1][0] + 1, q[-1][1]); s.T('touchEnd'); s.wait(wait)      # the finger rests before it leaves: after a swipe that takes no time, Chrome ignores the next tap
-    def set(s): return next(q for q in STOPS if q['id'] == s.st()['cur'])['sets'][s.cur()['set']]
+    def set(s): w = s.st(); return next(q for q in STOPS if q['id'] == w['cur'])['sets'][w['stops'][w['cur']]['set']]
     def cells(s): return pieces(s.set())
     def words(s): return iter(answers(s.set()))
     def drag(s, i, off=0, up=True):

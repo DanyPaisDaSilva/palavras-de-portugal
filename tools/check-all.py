@@ -1,6 +1,6 @@
 """Runs every check on the version in this folder and prints one line for each: its name, passed or failed, and what was measured.
 
-  python3 tools/check-all.py results/               everything, about 2 to 3 hours. results/ gets the full list and the pictures of the screens
+  python3 tools/check-all.py results/               everything, about 2 hours. results/ gets the full list and the pictures of the screens
   python3 tools/check-all.py results/ --continue    goes on after a run that was stopped, as long as no file has changed since
 
 The names (L1, N7, T6 ...) are those of the list "Step 4: autumn" in the design document. Checks a person has to do by looking are not here."""
@@ -16,7 +16,7 @@ def version():
         for f in sorted(fs): h.update(os.path.join(d, f).encode()); h.update(open(os.path.join(d, f), 'rb').read())
     return h.hexdigest()[:12]
 def git(*a): r = subprocess.run(['git', *a], capture_output=True, text=True); return r.stdout.strip() if r.returncode == 0 else ''
-PARTS = [('build', ['tools/build.py', '--check']), ('pictures', ['tools/check-picture.py'])] + [(g, ['tools/check-seasons.py', g, OUT + '/']) for g in ('L', 'U', 'H', 'C', 'S', 'N', 'O', 'D', 'R', 'B', 'B5', 'T', 'X', 'V', 'E')] + [('older', ['tools/play-test.py', OUT + '/older/']), ('play verao', ['tools/play-all.py', '3', 'verao', OUT + '/levels/']), ('play outono', ['tools/play-all.py', '3', 'outono', OUT + '/levels/'])]
+PARTS = [('build', ['tools/build.py', '--check']), ('pictures', ['tools/check-picture.py'])] + [(g, ['tools/check-seasons.py', g, OUT + '/']) for g in ('L', 'U', 'H', 'C', 'S', 'N', 'O', 'D', 'R', 'B', 'B5', 'T', 'X', 'V', 'E')] + [('older', ['tools/play-test.py', OUT + '/older/']), ('play verao', ['tools/play-all.py', '4', 'verao', OUT + '/levels/']), ('play outono', ['tools/play-all.py', '4', 'outono', OUT + '/levels/'])]
 V = version(); LOG = f'{OUT}/parts.json'; done = {}
 if '--continue' in sys.argv and os.path.exists(LOG):
     old = json.load(open(LOG)); done = old['parts'] if old['version'] == V else {}

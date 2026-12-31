@@ -26,10 +26,14 @@ def onward(f, stop, nxt, where, shots=False):
     if nxt: assert f.st()['cur'] == nxt['id'], f'next level {f.st()["cur"]}'
 def worker(jobs, q):
     with sync_playwright() as p:
-        br = p.chromium.launch(executable_path=shutil.which('google-chrome') or None); f = Phone(br, 375, 667, sharp=1)      # fewer dots to draw: three times as fast
+        br = None; n_ = 0
         while True:
             try: i = jobs.get(timeout=3)
             except Exception: break
+            if n_ % 8 == 0:      # a browser that has played many levels gets slow
+                if br: br.close()
+                br = p.chromium.launch(executable_path=shutil.which('google-chrome') or None)
+            n_ += 1; f = Phone(br, 375, 667, sharp=1)      # fewer dots to draw: three times as fast
             stop = STOPS[i]; bad = []; why = ''; mine = SUMMER if stop['season'] == 'verao' else [z for z in STOPS if z['season'] == stop['season']]; n = mine.index(stop); done = mine[:n] if stop['season'] == 'verao' else SUMMER + mine[:n]; nxt = mine[n + 1] if n + 1 < len(mine) else None; last = not nxt or nxt['district'] != stop['district']; where = f'{i:03}-{stop["id"]}'
             for tries in (1, 2):                                                    # a second try only for a phone that was too slow
                 bad.clear(); why = ''
@@ -43,8 +47,8 @@ def worker(jobs, q):
                     if nxt: f.again(); f.p.click('#play'); f.wait(600); assert f.st()['cur'] == nxt['id'], f'after a replay the button leads to {f.st()["cur"]}'
                     break
                 except Exception as e: why = f'{type(e).__name__}: {str(e).splitlines()[0]}'; f.shot(where + '-problem')
-            q.put((i, why, list(bad), list(errors))); errors.clear()
-        br.close()
+            f.c.close(); q.put((i, why, list(bad), list(errors))); errors.clear()
+        if br: br.close()
 ONLY = [a for a in sys.argv[1:] if a in {s['district'] for s in STOPS} | {z['id'] for z in SEASONS}]
 if __name__ == '__main__':
     n = int(next((a for a in sys.argv[1:] if a.isdigit()), 3)); q = mp.Queue(); jobs = mp.Queue(); D = [a for a in ONLY if a not in {z['id'] for z in SEASONS}]; Z = [a for a in ONLY if a not in D]

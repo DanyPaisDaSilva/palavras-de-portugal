@@ -68,7 +68,7 @@ To go back to an earlier version, undo the change on `staging` (`git revert`), b
   4. Put the result into `content/levels.json` with an `id` that no level ever had, `season`, `district`, `place`, a short `name`, a `title`, a `fact` and the `picture`. If it takes the place of an older level, add `"replaces"` with the old `id`: players then see an exclamation mark there, and the old `id` is never used again.
   5. Run `python3 tools/build.py`. It says which words still need a meaning; add those to `content/corrections.txt`.
 - **Try it on a computer:** `python3 -m http.server` in this folder, then open `http://localhost:8000`.
-- **Run the tests** (they need Python with Playwright and Pillow, and Chrome): `python3 tools/check-all.py results/` runs everything and prints one line for each check. It takes 2 to 3 hours, because it also plays all 260 levels twice. In parts: `python3 tools/check-seasons.py N` checks one group (the letters are in the file), `python3 tools/play-test.py` every button, saving and updates, `python3 tools/play-all.py guarda outono` plays one district.
+- **Run the tests** (they need Python with Playwright and Pillow, and Chrome): `python3 tools/check-all.py results/` runs everything and prints one line for each check. It takes about 2 hours, because it also plays all 260 levels twice. In parts: `python3 tools/check-seasons.py N` checks one group (the letters are in the file), `python3 tools/play-test.py` every button, saving and updates, `python3 tools/play-all.py guarda outono` plays one district.
 
 `tools/build.py` needs only Python 3. It writes `levels.js`, `meanings.js` and `sw.js`, so don't change those by hand. It stops when a level is too hard, a word has no meaning, a line is too long or a picture is missing.
 
