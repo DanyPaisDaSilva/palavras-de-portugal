@@ -1,0 +1,22 @@
+"""The word that the first letters of each new level are made from. Every word is used once and passes the row of its level."""
+T={'lagar':'acordeão','chaves':'medieval','mateus':'mordomia','fisgas':'vibrante','vindima':'colheita','bisalhaes':'cerâmica','douro':'degustar',
+'braganca':'castelão','mirandela':'oliveira','castanhas':'fogueira','azibo':'observar','pauliteiros':'harmonia','douro-internacional':'penhasco','rio-de-onor':'calmaria',
+'guarda':'catedral','cao':'guardião','queijo':'digestão','loriga':'lentidão','almeida':'marechal','zezere':'pastoral','faias':'floresta',
+'viseu':'espírito','dao':'produção','ucanha':'peculiar','macas':'macieira','ecopista':'inspetor','remedios':'calvário','pena-aldeia':'regional',
+'figueira':'descanso','santa-clara':'aposento','canoagem':'praticar','fado-coimbra':'cantoria','veados':'espantar','coimbra':'mestrado','lousa':'encostar',
+'batalha':'gloriosa','vidro':'formação','praia-nazare':'pescaria','caldas':'cerâmico','berlengas':'comandar','obidos':'portaria','alcobaca':'mosteiro',
+'belem':'imperial','nata':'adoçante','roca':'vertical','eletrico':'elétrica','alfama':'adorável','pena':'sedutora','assadas':'mercador',
+'almourol':'aparição','campinos':'veterano','dornes':'calmante','castelo-do-bode':'deslocar','portas-do-sol':'radiante','tomar':'claustro','golega':'montaria',
+'paco':'estático','adufe':'vibração','pego':'descrito','colchas':'costurar','rodao':'compadre','miscaros':'perigosa','monsanto':'escalado',
+'marvao':'estreita','alter':'lusitano','castelo-de-vide':'amigável','elvas':'integral','sao-mamede':'toupeira','montado':'perdigão','azeitona':'agridoce',
+'templo':'religião','arraiolos':'desfilar','almendres':'mistério','estremoz':'escultor','planicie':'agrícola','evoramonte':'realista','monsaraz':'camponês',
+'palmela':'salvador','sado':'mamífero','azeitao':'sociável','espichel':'lendário','carrasqueira':'pescador','flamingos':'migração','arrabida':'espreita',
+'beja':'mouraria','cante':'verónica','mertola':'mercante','sardao':'vistoria','talha':'tradição','pulo-do-lobo':'tremendo','porco-preto':'malandro',
+'piedade':'luminosa','chamines':'charmosa','ria-formosa':'estuário','cataplana':'linguado','silves':'poderosa','medronho':'tentador','sao-vicente':'tormenta',
+'santana':'acolhida','cestos':'empurrão','sao-tiago':'custódia','porto-santo':'calorosa','levada':'canteiro','arieiro':'temporal','fanal':'metáfora',
+'portas-da-cidade':'cardinal','furnas':'refeição','biscoitos':'estourar','angra':'lendária','pico':'tropeçar','cagarros':'mocidade','sete-cidades':'simetria',
+'santa-luzia':'presença','garranos':'levantar','ponte-de-lima':'ponteiro','moledo':'congelar','trajes':'criadora','soajo':'capoeira','desfolhada':'namorada',
+'galo':'condenar','guimaraes':'patriota','lencos':'namorado','canicada':'repousar','bom-jesus':'gratidão','arado':'cortante','albergaria':'dimensão',
+'clerigos':'diagonal','rabelos':'negociar','caves':'seletiva','foz':'registar','senhor-da-pedra':'profecia','ribeira':'pontaria','serralves':'tropical',
+'ria':'transpor','costa-nova':'costeiro','barra':'desperta','leitao':'engordar','luso':'cisterna','fonte-fria':'comprida','bucaco':'cortesia'}
+S={'barra':'empatar','canoagem':'apontar','praia-nazare':'passeio','pego':'escutar','marinha':'ocultar','porto-santo':'escapar','biscoitos':'robusta','pedras-salgadas':'término','azibo':'caseiro','loriga':'encosta','ecopista':'mochila'}

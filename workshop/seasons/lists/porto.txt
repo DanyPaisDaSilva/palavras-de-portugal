@@ -1,0 +1,9 @@
+- clerigos-outono | Torre dos Clérigos | summer fact: É obra do italiano Nicolau Nasoni e ficou pronta em 1763. São mais de 200 degraus até ao topo da torre.
+- rabelos-outono | Barcos rabelos no Douro | summer fact: Traziam as pipas de vinho do Porto rio abaixo até Gaia. Agora fazem uma regata no São João.
+- caves-outono | Caves do vinho do Porto, Gaia | new place, no fact yet
+- foz-outono | Farol de Felgueiras, Foz do Douro | summer fact: O farol é de 1886 e feito de granito. No inverno, as ondas chegam a passar-lhe por cima.
+- senhor-da-pedra-outono | Capela do Senhor da Pedra | summer fact: Está num rochedo da praia há mais de 250 anos. Antes dela, já se rezava aqui a deuses antigos.
+- ribeira-outono | Ribeira e Ponte Luís I | summer fact: A ponte abriu em 1886 e foi desenhada por Théophile Seyrig, antigo sócio de Eiffel. Tem dois tabuleiros.
+- serralves-outono | Parque de Serralves | new place, no fact yet
+- sao-joao | São João do Porto | CHECK ONLY: summer festival, for comparing the drawing
+- sao-joao | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

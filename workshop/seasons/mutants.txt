@@ -1,0 +1,7 @@
+PASS hints: every puzzle starts with 3 hints instead of 2 -> D1, D6, D8 failed, 5 others in group D passed
+PASS feathers: every letter of a bonus word is a feather, instead of every two -> R1, R2, R3, R4, R5, R8 failed, 3 others in group R passed
+PASS lock: autumn is open from the start -> S1, S3, S6, S7 failed, 5 others in group S passed
+PASS sign: the exclamation mark is missing -> N2, N16, N4 failed, 14 others in group N passed
+PASS grey: the pieces have their colours from the start -> B1, B2, B3 failed, 2 others in group B passed
+PASS old: feathers from before the seasons are not halved -> O3, O4, O6, O7 failed, 9 others in group O passed
+6 of 6 mistakes were noticed

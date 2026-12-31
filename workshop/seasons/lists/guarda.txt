@@ -1,0 +1,10 @@
+- loriga | Praia fluvial de Loriga | SUMMER picture (light, trees and people of July/August); no fact yet
+- guarda-outono | Sé da Guarda | summer fact: É a cidade mais alta de Portugal, a 1056 metros. Chamam-lhe forte, farta, fria, fiel e formosa.
+- cao-outono | Cão da Serra da Estrela | summer fact: É uma das raças mais antigas da Península. Protege os rebanhos dos lobos e dos ladrões.
+- queijo-outono | Queijo Serra da Estrela | summer fact: É feito com leite de ovelha e flor de cardo. Fica a curar pelo menos 60 dias.
+- loriga-outono | Praia fluvial de Loriga | returns from the new summer level above, needs another fact
+- almeida-outono | Fortaleza de Almeida | summer fact: Vista do ar, a muralha parece uma estrela. Começou a ser construída em 1641.
+- zezere-outono | Vale do Zêzere, Manteigas | summer fact: Um glaciar desenhou este vale em forma de U. Quando o gelo derreteu, ficou o rio Zêzere.
+- faias-outono | Faias de São Lourenço, Manteigas | new place, no fact yet
+- cao | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- queijo | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

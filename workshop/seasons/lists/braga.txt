@@ -1,0 +1,11 @@
+- guimaraes-outono | Castelo de Guimarães | summer fact: A condessa Mumadona Dias começou-o no século X. Diz a tradição que D. Afonso Henriques nasceu aqui.
+- galo-outono | Galo de Barcelos | summer fact: Um peregrino acusado sem culpa disse que um galo assado ia cantar por ele. O galo cantou, e ele salvou-se.
+- lencos-outono | Lenços dos namorados | summer fact: A rapariga bordava o lenço para o rapaz de quem gostava. Se ele o usasse em público, estavam a namorar.
+- canicada-outono | Albufeira da Caniçada | summer fact: A barragem ficou pronta em 1955 e guarda aqui as águas do rio Cávado, entre as serras.
+- bom-jesus-outono | Bom Jesus do Monte, Braga | summer fact: São mais de 570 degraus até lá acima. Se te cansares, há um elevador de 1882 que ainda funciona a água.
+- arado-outono | Cascata do Arado, Gerês | summer fact: A cascata fica no Parque Nacional da Peneda-Gerês, criado em 1971. É o único parque nacional do país.
+- albergaria-outono | Mata da Albergaria, Gerês | new place, no fact yet
+- arado | GREEN: the old summer picture shows autumn leaves; make arado-verde with green trees as in July
+- canicada | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- galo | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- lencos | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

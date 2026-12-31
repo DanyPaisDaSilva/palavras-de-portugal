@@ -1,0 +1,57 @@
+Summer pictures whose drawing file names no photo. Compare each with a real photo (check X12).
+
+== Summer festivals, not in autumn (4) ==
+campo-maior	Festas do Povo, Campo Maior	portalegre
+santo-antonio	Festas de Santo António	lisboa
+sao-joao	São João do Porto	porto
+sao-mateus	Feira de São Mateus, Viseu	viseu
+
+== Also in autumn, the same photo serves both (48) ==
+adufe	Adufeiras de Idanha-a-Nova	castelo-branco
+agonia	Trajes de Viana do Castelo	viana
+almendres	Cromeleque dos Almendres	evora
+arieiro	Pico do Arieiro	madeira
+arraiolos	Tapetes de Arraiolos	evora
+azeitao	Queijo e moscatel de Azeitão	setubal
+batalha	Mosteiro da Batalha	leiria
+belem	Torre de Belém	lisboa
+berlengas	Forte das Berlengas	leiria
+bisalhaes	Barro preto de Bisalhães	vila-real
+caldas	Louça das Caldas da Rainha	leiria
+campinos	Campinos do Ribatejo	santarem
+canicada	Albufeira da Caniçada	braga
+cante	Cante alentejano	beja
+cao	Cão da Serra da Estrela	guarda
+carrasqueira	Cais palafítico da Carrasqueira	setubal
+castelo-do-bode	Albufeira de Castelo do Bode	santarem
+cataplana	Cataplana algarvia	faro
+cestos	Carros de cesto do Monte	madeira
+chamines	Chaminés algarvias	faro
+colchas	Colchas de Castelo Branco	castelo-branco
+costa-nova	Palheiros da Costa Nova	aveiro
+dao	Vinhas do Dão	viseu
+douro	Socalcos do Douro, Pinhão	vila-real
+douro-internacional	Arribas do Douro	braganca
+estremoz	Bonecos de Estremoz	evora
+figueira	Praia da Figueira da Foz	coimbra
+fisgas	Fisgas de Ermelo	vila-real
+furnas	Cozido das Furnas	acores
+galo	Galo de Barcelos	braga
+leitao	Leitão da Bairrada	aveiro
+lencos	Lenços dos namorados	braga
+levada	Levadas da Madeira	madeira
+lousa	Aldeias do xisto, Lousã	coimbra
+montado	Sobreiros do Alto Alentejo	portalegre
+nata	Pastéis de nata, Lisboa	lisboa
+pauliteiros	Pauliteiros de Miranda	braganca
+pena	Palácio da Pena, Sintra	lisboa
+portas-do-sol	Portas do Sol, Santarém	santarem
+queijo	Queijo Serra da Estrela	guarda
+ria	Moliceiros na Ria de Aveiro	aveiro
+ria-formosa	Ria Formosa	faro
+rodao	Portas de Ródão	castelo-branco
+sado	Golfinhos do Sado	setubal
+santa-clara	Mosteiro de Santa Clara-a-Velha	coimbra
+sao-mamede	Serra de São Mamede	portalegre
+tomar	Convento de Cristo, Tomar	santarem
+vidro	Vidro da Marinha Grande	leiria

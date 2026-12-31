@@ -1,0 +1,74 @@
+== belem-outono | Torre de Belém
+page: https://www.grupodicas.com/europa/portugal/lisboa/conheca-a-torre-de-belem-em-lisboa
+photo: belem-outono.png - from the riverside promenade, river on the left; evening sun, season not stated (light clothes)
+details: tall square tower of pale limestone on the right of a lower bastion that juts into the river (left); small domed turrets on the corners of tower and bastion; battlements with shield-shaped merlons; a projecting balcony/gallery near the top of the tower, then a set-back top storey; arched windows; palm trees and dark round tree on the far right
+fact: A torre tem um baluarte para a artilharia e assenta numa rocha que já foi uma ilhota no Tejo.
+factpage: https://www.grupodicas.com/europa/portugal/lisboa/conheca-a-torre-de-belem-em-lisboa - stands on a basalt outcrop, once an islet; has an artillery bastion
+autumn: grey or golden low light, clouds, choppier river, visitors in jackets
+winter: rain clouds, rough brown-grey Tejo, coats and umbrellas
+spring: clear blue sky, green trees and grass
+
+== nata-outono | Pastéis de nata, Lisboa
+page: https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata
+photo: nata-outono.png - close view of a pile of pastéis on a tray; no season
+details: round cups of many thin golden flaky pastry layers; yellow custard filling; irregular dark brown/black burnt spots; piled in two layers; white lace paper doily under them; no whipped cream or topping
+fact: Comem-se ainda quentes, com canela e açúcar, e sabem bem com uma bica.
+factpage: https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata - eat hot with sugar and cinnamon; goes well with a bica
+autumn: eaten warm indoors with a steaming coffee, rain on the window
+winter: same, coats, early dark, Christmas lights outside
+spring: outdoor café table, bright sun
+
+== roca-outono | Cabo da Roca
+page: https://www.timeout.pt/lisboa/pt/coisas-para-fazer/cabo-da-roca
+photo: roca-outono.png - lighthouse on the headland from the path to the south/north side, sea on the left (season not stated, reddish ground plants); roca-outono-2.png - the stone cross monument from the cliff path, from https://turismo.eurodicas.com.br/cabo-da-roca/ (spring/summer)
+details: square cream tower with stone corners and a red lantern dome; low white buildings and white wall around it; steep tan rock cliffs dropping to blue sea with white surf; low mat plants, green and rusty; wooden post-and-rail fence along sandy paths; monument is a tall tapering stone pillar with a small cross on top
+fact: O farol do cabo começou a funcionar em 1772 e continua a guiar os navios.
+factpage: https://www.timeout.pt/lisboa/pt/coisas-para-fazer/cabo-da-roca - lighthouse opened in 1772, still operating
+autumn: ground plants turn reddish and brown, bigger waves, wind, moving clouds, jackets
+winter: rough foamy sea, grey sky or fog, few visitors
+spring: bright green cover with yellow flowers
+
+== eletrico-outono | Elétrico 28, Lisboa
+page: https://www.nomadotravel.app/pt/attractions/tram-28
+photo: eletrico-outono.png - tram 28 (Prazeres) on the curve at Portas do Sol, São Vicente de Fora behind; SPRING (pink Judas tree)
+details: small single-car tram, mustard-yellow lower half, white window band, grey roof with "PRAZERES | 28" box; wood-framed windows, folding door, one round headlight, dark red base with slatted guard; pole to overhead wires; cobbles with steel rails; old red-pink house on the left; church with two bell towers in the distance
+fact: A linha 28 funciona desde 1914 e passa pela Graça, por Alfama e pela Estrela.
+factpage: https://www.grupodicas.com/europa/portugal/lisboa/passeio-de-eletrico-28-por-lisboa - line operating since 1914 through Graça, Alfama, Estrela
+autumn: wet shiny cobbles, grey sky, some yellow leaves, coats and umbrellas
+winter: rain, lit windows at dusk, bare trees
+spring: Judas trees in pink flower, more people
+
+== alfama-outono | Telhados de Alfama
+page: https://dicadeportugal.com/pontos-turisticos/miradouro-de-santa-luzia-em-lisboa/
+photo: alfama-outono.png - from Santa Luzia / Portas do Sol looking east, pink sunset (season not stated; small original 687x386)
+details: dense stepped red tile roofs; white, yellow, pink and pale blue facades with many small windows; big dome of the Panteão top left; white church of Santo Estêvão with one bell tower on the right; wide Tejo behind on the right; a near roof in the lower left corner
+fact: Do miradouro vê-se a cúpula do Panteão, as torres de São Miguel, os telhados e o Tejo.
+factpage: https://dicadeportugal.com/pontos-turisticos/miradouro-de-santa-luzia-em-lisboa/ - lists the dome, São Miguel towers, red roofs and river
+autumn: low warm light or grey cloud, pink evenings, washing taken in on rainy days
+winter: rain-darkened roofs, mist over the river
+spring: bright sun, flowers on balconies and terraces
+
+== pena-outono | Palácio da Pena, Sintra
+page: https://www.sintra-portugal.com/pt/palacio-da-pena-sintra-br.html
+photo: pena-outono.png - whole palace from a distance, from below on a neighbouring height (summer-like)
+details: red clock tower with white clock face on the left; yellow wings and a big round yellow tower with grey dome on the right of centre; two small golden domes between; crenellated turrets; grey rock outcrops under the walls; dense dark green forest covering the hill
+fact: O palácio fica a cerca de 480 metros de altitude, num monte coberto de arvoredo.
+factpage: https://www.sintra-portugal.com/pt/palacio-da-pena-sintra-br.html - wooded peak about 480 m high
+autumn: mist and low cloud around the hill, some yellow and brown trees among evergreens
+winter: thick fog, rain, darker wet forest
+spring: fresh green, flowering shrubs in the park
+
+== assadas-outono | Castanhas assadas em Lisboa
+page: https://www.guiarepsol.com/pt/comer/assadoras-castanhas-lisboa/
+photo: assadas-outono.png - seller at her cart on Av. Almirante Reis, smoke rising; assadas-outono-2.png - close view of roasted chestnuts and roaster, from https://www.timeout.pt/lisboa/pt/coisas-para-fazer/quentes-e-boas-saiba-onde-estao-os-vendedores-de-castanhas-em-lisboa
+details: conical metal roaster with two wooden handles; bluish-white smoke above it; cart front with "CASTANHAS quentes e boas" and a sack picture; woman in dark top, checked apron-bib and black gloves; price sign "3,00€ dúzia"; chestnuts grey-white from salt and ash, slit showing yellow (paper cone "cartucho" not visible in the photos)
+fact: Em Lisboa, o cheiro a castanhas anuncia o São Martinho, a 11 de novembro.
+factpage: https://www.guiarepsol.com/pt/comer/assadoras-castanhas-lisboa/ - tradition peaks at São Martinho, 11 November; sellers use paper cartuchos
+autumn: season starts (October): smoke in cool air, long sleeves, falling leaves
+winter: thicker smoke in cold air, coats and scarves
+spring: carts switch to fruit such as strawberries and cherries (page says so)
+
+== santo-antonio | Festas de Santo António
+page: https://www.visitlisboa.com/pt-pt/eventos/arraiais-populares-de-lisboa
+photo: santo-antonio.png - evening arraial in a small old Lisbon square (bairro not stated), photo Ana Sofia Serra/CML; June festival
+details: strings of bare light bulbs with coloured cloth flags criss-crossing; tree in the middle; iron street lantern; pastel houses with iron balconies; crowd standing, some with green wigs like manjericos; no sardines or manjerico pots visible

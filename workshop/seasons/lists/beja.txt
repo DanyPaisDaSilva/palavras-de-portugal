@@ -1,0 +1,8 @@
+- beja-outono | Torre de Menagem de Beja | summer fact: D. Dinis começou a construí-la em 1310. Com cerca de 40 metros, é a torre de menagem mais alta de Portugal.
+- cante-outono | Cante alentejano | summer fact: Canta-se em coro, sem instrumentos. A UNESCO distinguiu-o em 2014.
+- mertola-outono | Mértola | summer fact: A igreja matriz foi antes uma mesquita. Ainda lá está o mihrab, o nicho virado para Meca.
+- sardao-outono | Cegonhas do Cabo Sardão | summer fact: Portugal é o único sítio do mundo onde se sabe que as cegonhas fazem ninho em falésias sobre o mar.
+- talha-outono | Vinho de talha, Vidigueira | summer fact: Faz-se em grandes potes de barro, as talhas, como já faziam os Romanos.
+- pulo-do-lobo-outono | Pulo do Lobo, Guadiana | summer fact: O Guadiana cai aqui de uns 16 metros. Diz a lenda que um lobo saltou de uma margem à outra.
+- porco-preto-outono | Porco preto no montado, Barrancos | new place, no fact yet
+- cante | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

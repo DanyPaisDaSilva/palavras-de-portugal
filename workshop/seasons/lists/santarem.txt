@@ -1,0 +1,12 @@
+- almourol-outono | Castelo de Almourol | summer fact: Fica numa ilha no meio do Tejo. Foi terminado em 1171 por Gualdim Pais, mestre dos Templários.
+- campinos-outono | Campinos do Ribatejo | summer fact: São os cavaleiros que guiam os touros na lezíria, de barrete verde e colete encarnado. A vara chama-se pampilho.
+- dornes-outono | Dornes, à beira do Zêzere | new place, no fact yet
+- castelo-do-bode-outono | Albufeira de Castelo do Bode | summer fact: A barragem ficou pronta em 1951, no rio Zêzere. É daqui que vem água para Lisboa.
+- portas-do-sol-outono | Portas do Sol, Santarém | summer fact: Daqui vês o Tejo e a lezíria. D. Afonso Henriques tomou Santarém numa noite de março de 1147.
+- tomar-outono | Convento de Cristo, Tomar | summer fact: Nasceu no século XII como castelo dos Templários. É Património Mundial desde 1983.
+- golega-outono | Feira do Cavalo, Golegã | new place, no fact yet
+- tomar | GREEN: the old summer picture shows autumn leaves; make tomar-verde with green trees as in July
+- campinos | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- castelo-do-bode | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- portas-do-sol | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- tomar | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

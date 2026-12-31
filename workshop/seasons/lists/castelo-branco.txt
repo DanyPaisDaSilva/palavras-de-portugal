@@ -1,0 +1,11 @@
+- pego | Praia do Pego, Penha Garcia | SUMMER picture (light, trees and people of July/August); no fact yet
+- paco-outono | Jardim do Paço Episcopal | summer fact: As estátuas da escadaria são os reis de Portugal. Repara: os três reis espanhóis são mais pequenos que os outros.
+- adufe-outono | Adufeiras de Idanha-a-Nova | summer fact: O adufe é quadrado, tem pele dos dois lados e sementes lá dentro. Nesta região são as mulheres que o tocam.
+- pego-outono | Praia do Pego, Penha Garcia | returns from the new summer level above, needs another fact
+- colchas-outono | Colchas de Castelo Branco | summer fact: São de linho, bordadas com fio de seda natural. Dois pássaros representam os noivos.
+- rodao-outono | Portas de Ródão | summer fact: O Tejo passa apertado entre penhascos de 170 metros. É casa de uma grande colónia de grifos.
+- miscaros-outono | Míscaros do Alcaide, Fundão | new place, no fact yet
+- monsanto-outono | Aldeia de Monsanto | summer fact: Em 1938 ganhou o título de aldeia mais portuguesa de Portugal. O prémio foi um galo de prata.
+- adufe | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- colchas | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- rodao | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

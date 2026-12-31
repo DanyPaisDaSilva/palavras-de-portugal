@@ -1,0 +1,76 @@
+== clerigos-outono | Torre dos Clérigos
+page: https://www.timeout.pt/porto/pt/atraccoes/torre-dos-clerigos
+photo: clerigos-outono.png - the whole tower from the square on its west side, at street level, with statue and houses; season not stated (green tree, yellow flowers, not clearly autumn)
+details: one single tall granite tower, grey-beige, in stacked tiers that narrow towards the top; small top lantern with balcony, pinnacles, a ball and an iron cross; round clock faces high up and a second balustraded balcony; arched bell openings in the middle tier, small brown-red door at the foot with a niche above; to the right a row of narrow 4-5 storey houses (blue tiles, red, yellow) with iron balconies; to the left a pale stone statue of a bishop on a plinth and a round green tree
+fact: A torre de granito tem 75 metros. Lá de cima vêem-se o Douro e os telhados antigos da cidade.
+factpage: https://www.theportugalnews.com/news/2026-06-02/have-you-visited-torre-dos-clerigos-in-porto/1031955 - about 75 m; view over historic centre, Douro and rooftops
+autumn: low soft light and cloudier skies; flower beds and some street trees lose colour; people in jackets, umbrellas, roast chestnut sellers in the streets
+winter: grey rainy sky, wet dark granite, umbrellas, coats, Christmas lights in the streets
+spring: bright flower beds, fresh green trees, more visitors in light clothes
+
+== rabelos-outono | Barcos rabelos no Douro
+page: https://porto.travel/porto-rabelo-boats/
+photo: rabelos-outono.png - a rabelo with barrels moored on the Douro, seen from the Gaia bank, with the Porto Ribeira houses behind; grey overcast day (season not stated)
+details: dark red wooden hull, long and low, with both ends rising to yellow tips; row of dark barrels with light wooden ends lying amidships; one very long steering oar sticking out from one end; raised wooden lookout frame (yellow and red) by the steering end; one tall bare mast with ropes, small Portuguese flag behind; white name board on the side and tall coloured houses with red roofs climbing the hill across the river
+fact: Um remo muito comprido à ré, a espadela, servia de leme nas águas bravas do antigo Douro.
+factpage: https://porto.travel/porto-rabelo-boats/ - long wooden boats steered with a large stern oar; strong currents and rapids before the dams
+autumn: grey soft sky, darker water, morning mist on the river; fewer boats and people on the quays
+winter: low mist, rain, brown high river water after heavy rain; sails furled
+spring: blue sky, fresh green on the banks, more tourist boats; in June the regatta with square sails
+
+== caves-outono | Caves do vinho do Porto, Gaia
+page: https://www.timeout.pt/porto/pt/coisas-para-fazer/as-caves-de-vinho-do-porto-que-tem-de-conhecer
+photo: caves-outono.png - inside the Ferreira lodge in Gaia, looking down the central aisle (indoors, no season)
+details: stacked rows (4-5 high) of dark casks on the left, lying on their sides, light round ends with white chalk writing; on the right big upright wooden vats with many black iron hoops, raised on white stone blocks; pale stone-slab floor aisle running to the back; back wall white with "Ferreira Porto" and more casks; very dark ceiling with a few warm hanging lamps
+fact: Em Gaia, há caves com tanoeiros próprios, que cuidam das pipas onde o vinho envelhece.
+factpage: https://www.timeout.pt/porto/pt/coisas-para-fazer/as-caves-de-vinho-do-porto-que-tem-de-conhecer - Cockburn's ageing lodge has its own team of coopers
+autumn: inside the lodge the same dim warm light; outside, vintage time is over in the Douro and leaves turn; visitors in jackets
+winter: same cellar; outside rain and river mist, visitors in coats
+spring: same cellar; outside sunny quays and more visitors; traditionally the season when the new wine came down to Gaia
+
+== foz-outono | Farol de Felgueiras, Foz do Douro
+page: https://accidentallywesanderson.com/places/farol-de-felgueiras/
+photo: foz-outono.png - raised view from the landward end of the jetty: whole lighthouse, rough foamy sea on both sides (season not stated; low bright sun, wet stones, looks like the cold months)
+details: slim hexagonal grey granite tower with two small square windows above each other on the near face; red gallery railing and red lantern with red domed cap and a small weathervane; small white round-topped hut with a red door right in front of the tower; rounded jetty head with a thick curved stone wall; paved stone walkway with a thin iron handrail and steps on the left; dark rocks and white surf around, other breakwater at far left
+fact: No molhe, à entrada do Douro, o farol ainda tem uma buzina para os dias de nevoeiro.
+factpage: https://accidentallywesanderson.com/places/farol-de-felgueiras/ - stands on the Felgueiras jetty at the river mouth; light switched off but foghorn still works
+autumn: big Atlantic swells start, waves break over the jetty, grey or stormy skies, mist; people watch from the shore in jackets
+winter: the roughest seas, spray higher than the tower, jetty closed and empty, dark sky
+spring: calmer blue sea, bright light, people strolling and fishing on the jetty
+
+== senhor-da-pedra-outono | Capela do Senhor da Pedra
+page: https://www.futura-sciences.com/planete/actualites/exploration-miramar-chapelle-senhor-da-pedra-eglise-posee-ocean-fascine-portugal-123517/
+photo: senhor-da-pedra-outono.png - the chapel on its rock seen from the beach, sea to the left, dark blue cloudy sky with a breaking wave (season not stated, looks autumn/winter)
+photo: senhor-da-pedra-outono-2.png - from https://www.timeout.pt/porto/pt/atraccoes/praia-do-senhor-da-pedra, the other side from farther along the beach (summer)
+details: small hexagonal chapel, white walls with brown stone corners; pointed tiled roof, pale, with a cross on top and stone pinnacles at each corner; small porch with a red tile roof on thin columns on one side; big rounded brown rock under it, reaching into the sea; low stone wall with a pale balustrade and stairs running down to the sand; loose dark stones and surf on the beach
+fact: A capela tem seis lados e assenta num rochedo de granito batido pelo mar.
+factpage: https://www.futura-sciences.com/planete/actualites/exploration-miramar-chapelle-senhor-da-pedra-eglise-posee-ocean-fascine-portugal-123517/ - hexagonal plan, on a granite outcrop worn by the tides
+autumn: heavier waves, dramatic clouds, empty wet sand, few walkers in jackets
+winter: stormy grey sea, spray over the rock, deserted beach
+spring: calmer sea, clear light, walkers return; feast from Trinity Sunday
+
+== ribeira-outono | Ribeira e Ponte Luís I
+page: https://dicadeportugal.com/?p=480
+photo: ribeira-outono.png - the coloured house fronts of the Cais da Ribeira with a rabelo in front, seen from over the river; grey sky and brown water, autumn/winter look (season not stated; bridge not in this picture)
+photo: ribeira-outono-2.png - from https://www.grupodicas.com/?p=12999, Ponte Luís I from high on the Gaia side with the Ribeira beyond (summer evening light)
+details: tall narrow houses of different heights side by side, yellow, dark red, purple, blue-grey, with red tile roofs; many small windows and iron balconies with washing; long stone wall with a row of arches at street level and white parasols in front; stone quay dropping straight to the river, rabelo with barrels moored; bridge: grey-blue iron lattice, one big arch, two decks, yellow metro on the upper deck
+fact: No Cais da Ribeira vêem-se barcos rabelos e, no inverno, o Douro pode subir até às casas.
+factpage: https://dicadeportugal.com/?p=480 - rabelos moored there; river can flood the waterfront in heavy rain, typically December to March
+autumn: grey skies, brown fuller river, wet cobbles, fewer parasols, roast chestnut carts
+winter: high muddy water, rain, parasols closed, few people
+spring: blue sky, café terraces full again, green on the slopes
+
+== serralves-outono | Parque de Serralves
+page: https://www.serralves.pt/en/institucional-serralves/visitar-a-casa-de-serralves
+photo: serralves-outono.png - aerial view from the south: pink villa with central parterre, stairs and water basins (season not stated; evening light, green trees, looks spring/summer)
+photo: serralves-outono-2.png - from https://porto.pt/en/news/casa-de-serralves-featured-as-a-most-iconic-house-of-the-20th-century, close view of the same curved-bay front from the foot of the steps (no autumn photo found)
+details: smooth salmon-pink art-deco house, two storeys, flat roofline with stepped blocks; rounded tower-like bay in the middle with a small curved balcony and tall glass door; tall vertical strips of windows on both sides of the bay; wide stone steps and clipped hedges in front; turquoise rectangular basins stepping down the central axis; reddish-sand paths, lawns, big dark trees on both sides
+fact: No outono, há festa em Serralves, com oficinas, música e jogos tradicionais na quinta.
+factpage: https://porto.pt/en/news/welcome_autumn_in_serralves_and_bring_all_the_folks_ - Autumn Festival on the Serralves farm with workshops, music and traditional games
+autumn: many trees turn yellow, orange and red, fallen leaves on the sandy paths and lawns; people in jackets at the Autumn Festival (late September)
+winter: bare deciduous trees, evergreens and hedges still green, wet paths, grey sky
+spring: fresh light green leaves, flowers, bright sky
+
+
+== sao-joao | São João do Porto (CHECK ONLY)
+photo: sao-joao.png

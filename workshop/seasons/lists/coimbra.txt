@@ -1,0 +1,12 @@
+- canoagem | Canoagem no Mondego | SUMMER picture (light, trees and people of July/August); no fact yet
+- figueira-outono | Praia da Figueira da Foz | summer fact: O areal é tão largo que há mais de 500 metros entre a cidade e o mar.
+- santa-clara-outono | Mosteiro de Santa Clara-a-Velha | summer fact: O Mondego inundou o mosteiro tantas vezes que as freiras o deixaram em 1677, para um convento novo no alto.
+- canoagem-outono | Canoagem no Mondego | returns from the new summer level above, needs another fact
+- fado-coimbra-outono | Serenata de Coimbra | summer fact: Canta-se de capa e batina, com guitarra e viola. A grande serenata é nas escadas da Sé Velha.
+- veados-outono | Veados da Serra da Lousã | new place, no fact yet
+- coimbra-outono | Coimbra | summer fact: A universidade mudou-se de vez para Coimbra em 1537 e vive num antigo palácio real.
+- lousa-outono | Aldeias do xisto, Lousã | summer fact: As casas são de xisto, a pedra escura da serra. A rede das Aldeias do Xisto junta 27 aldeias.
+- coimbra | GREEN: the old summer picture shows autumn leaves; make coimbra-verde with green trees as in July
+- figueira | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- lousa | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- santa-clara | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

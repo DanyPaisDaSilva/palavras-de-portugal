@@ -1,0 +1,9 @@
+- biscoitos | Piscinas naturais dos Biscoitos | SUMMER picture (light, trees and people of July/August); no fact yet
+- portas-da-cidade-outono | Portas da Cidade, Ponta Delgada | summer fact: São de 1783 e tornaram-se o símbolo de Ponta Delgada. A praça à volta estava aberta ao mar.
+- furnas-outono | Cozido das Furnas | summer fact: A panela vai para debaixo da terra e o calor do vulcão faz o resto. A carne demora 5 a 6 horas.
+- biscoitos-outono | Piscinas naturais dos Biscoitos | returns from the new summer level above, needs another fact
+- angra-outono | Angra do Heroísmo | summer fact: Chama-se «do Heroísmo» desde 1837, por vontade de D. Maria II. Já tinha sido capital do reino em 1830.
+- pico-outono | Montanha e vinhas do Pico | summer fact: Com 2351 metros, é a montanha mais alta de Portugal. Os muros de pedra protegem as vinhas do vento e do mar.
+- cagarros-outono | Cagarros dos Açores | new place, no fact yet
+- sete-cidades-outono | Lagoa das Sete Cidades | summer fact: Diz a lenda que uma princesa e um pastor choraram tanto que nasceram duas lagoas, uma verde e outra azul.
+- furnas | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

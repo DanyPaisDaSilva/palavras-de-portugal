@@ -1,0 +1,12 @@
+- praia-nazare | Praia da Nazaré | SUMMER picture (light, trees and people of July/August); no fact yet
+- batalha-outono | Mosteiro da Batalha | summer fact: D. João I mandou construí-lo para agradecer a vitória de Aljubarrota, em 1385.
+- vidro-outono | Vidro da Marinha Grande | summer fact: Havia aqui areia para o vidro e lenha do Pinhal de Leiria para os fornos. Por isso as fábricas nasceram nesta terra.
+- praia-nazare-outono | Praia da Nazaré | returns from the new summer level above, needs another fact
+- caldas-outono | Louça das Caldas da Rainha | summer fact: Rafael Bordalo Pinheiro fez aqui louça desde 1884. As folhas de couve tornaram-se famosas.
+- berlengas-outono | Forte das Berlengas | summer fact: D. Manuel I mandou erguer um forte neste ilhéu. Em 1666 ajudou a travar uma armada espanhola.
+- obidos-outono | Muralhas de Óbidos | summer fact: Chamam-lhe Vila das Rainhas. D. Afonso II ofereceu-a à rainha D. Urraca, e outras rainhas vieram depois.
+- alcobaca-outono | Mosteiro de Alcobaça | new place, no fact yet
+- batalha | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- berlengas | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- caldas | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- vidro | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

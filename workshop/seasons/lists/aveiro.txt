@@ -1,0 +1,11 @@
+- barra | Praia da Barra | SUMMER picture (light, trees and people of July/August); no fact yet
+- ria-outono | Moliceiros na Ria de Aveiro | summer fact: Os moliceiros nasceram para apanhar moliço, as plantas da ria que adubavam os campos. Agora passeiam visitantes.
+- costa-nova-outono | Palheiros da Costa Nova | summer fact: Estas casas às riscas começaram por ser abrigos onde os pescadores guardavam as redes.
+- barra-outono | Praia da Barra | returns from the new summer level above, needs another fact
+- leitao-outono | Leitão da Bairrada | summer fact: O leitão assa inteiro num forno de lenha muito quente, a cerca de 300 graus, até a pele estalar.
+- luso-outono | Fonte de São João, Luso | summer fact: Muita gente vem aqui encher garrafões de água. Ao lado fica a Capela de São João, com seis lados.
+- fonte-fria-outono | Fonte Fria, Mata do Buçaco | new place, no fact yet
+- bucaco-outono | Palácio do Buçaco | summer fact: Construído entre 1888 e 1907, no coração da Mata do Buçaco.
+- costa-nova | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- leitao | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- ria | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

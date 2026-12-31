@@ -1,0 +1,74 @@
+== loriga | Praia fluvial de Loriga
+page: https://www.timeout.pt/lisboa/pt/atraccoes/praia-fluvial-de-loriga
+photo: loriga.png - summer, the stepped pools with bathers, seen from a higher point downstream (credit Praiafluvial.pt)
+details: curved pools one above the other, edged with low walls of rounded pale stones; one huge rounded grey boulder in the middle; small granite house with red-tile roof on the left; dense green trees on the right slope, rocky bare mountain behind; bathers in swimsuits, parasols, wooden railing on the right
+
+== guarda-outono | Sé da Guarda
+page: https://www.vagamundos.pt/visitar-guarda-roteiro/
+photo: guarda-outono.png - side with the portal and stairs, from the square below (cold clear day; month not stated)
+details: all grey-ochre granite; many pointed pinnacles and crenellated parapets; tall central bay with one arched window over a pointed carved portal with blue-green door; wide stone steps; octagonal bell tower at the far right; dark statue on a pedestal at the left
+fact: A construção da Sé foi demorada: começou no século XIV e só acabou no século XVI.
+factpage: https://www.vagamundos.pt/visitar-guarda-roteiro/ - slow construction from the 14th to the 16th century
+autumn: low warm light on the granite, long shadows, coats; leaves on the square
+winter: cold, fog or sometimes snow, wet paving, warm clothes
+spring: blue sky, flowers in planters, lighter clothes
+
+== cao-outono | Cão da Serra da Estrela
+page: https://executivedigest.sapo.pt/?p=517465
+photo: cao-outono.png - two long-haired dogs sitting on a rock, seen from below; snowy mountain behind (no sheep)
+details: large sturdy dogs; long thick golden-fawn coat; black mask on muzzle and face, dark small hanging ears; pink tongues out; bushy tail with paler underside; chain collar on one
+fact: Há cães da Serra da Estrela de pelo comprido e de pelo curto.
+factpage: https://executivedigest.sapo.pt/?p=517465 - the breed has long-coat and short-coat varieties
+autumn: dry brown grass and rust-coloured scrub, flocks on lower pastures, thicker coat
+winter: snow on the heights, full thick coat
+spring: green pastures, flowers, lambs, coat shedding
+
+== queijo-outono | Queijo Serra da Estrela
+page: https://www.vagamundos.pt/visitar-guarda-roteiro/
+photo: queijo-outono.png - soft cheese with the top cut off, close view (captioned Queijo da Serra da Estrela)
+details: low round cheese with bulging sides; smooth orange-straw rind; top cut off as a lid lying beside it on the right; creamy ivory paste filling the hollow, soft folds; crumpled white-grey paper underneath
+fact: É um queijo de ovelha amanteigado, com casca amarelo-palha e poucos ou nenhuns buracos.
+factpage: https://cm-oliveiradohospital.pt/queijodaserra - sheep's cheese, straw-yellow rind, buttery paste, few or no holes
+autumn: table with autumn things (chestnuts, leaves, bread); cheese-making season starting
+winter: cheese season in full, fairs, warm indoor light
+spring: green pastures and lambs outside
+
+== loriga-outono | Praia fluvial de Loriga
+page: https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/
+photo: loriga-outono.png - the pools and falls in late autumn/winter mist, no people, from downstream. loriga-outono-2.png - village terraces (spring, has title text; for layout only), from https://www.vagamundos.pt/loriga-o-que-visitar/
+details: white water falling over stone weirs between stepped pools; stone-walled pool on the right; huge mossy round boulder upper right; small granite house with red roof and green door upper left; rust and brown bushes, green moss, dark conifer on the left; grey mist
+fact: Os socalcos de Loriga foram construídos ao longo de gerações para cultivar o vale.
+factpage: https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/ - terraces built over generations to farm the rocky valley
+autumn: warmer colours, rust bushes, more water, mist, nobody bathing
+winter: bare branches, strong water, fog, snow on high ground
+spring: bright green terraces, clear water, blue sky
+
+== almeida-outono | Fortaleza de Almeida
+page: https://www.e-konomista.pt/almeida-guarda-roteiro/
+photo: almeida-outono.png - aerial view of the whole star fortress and village (dry season, late summer look)
+details: pointed bastions forming a star, separate triangular outworks and dry ditch; pale stone walls with grassy tops; compact village of white houses with red roofs inside; church tower and white water tower at the back; road entering at the lower right; ochre fields around
+fact: Almeida é uma das doze Aldeias Históricas de Portugal.
+factpage: https://www.e-konomista.pt/almeida-guarda-roteiro/ - one of Portugal's 12 historic villages, in Guarda district
+autumn: ditches and fields turn greener after rain, some yellow trees, long shadows
+winter: green-brown ground, fog or frost
+spring: bright green ramparts and fields, wildflowers
+
+== zezere-outono | Vale do Zêzere, Manteigas
+page: https://www.vagamundos.pt/visitar-manteigas-roteiro/
+photo: zezere-outono.png - the U-shaped valley seen lengthwise from its upper end (ochre, autumn-like colours; season not stated)
+details: wide U-shaped valley with smooth curved sides; thin winding road along the right slope; stream bed with pale stones along the bottom; rocky brown-ochre slopes with low scrub, hardly any trees; blue distant hills in the gap; big white clouds
+fact: O vale glaciar tem cerca de 13 quilómetros e pode ser percorrido a pé ou pela estrada.
+factpage: https://www.e-konomista.pt/faias-manteigas/ - about 13 km long, walked on the glacier route or driven on the N338
+autumn: grass and ferns golden and rust, soft light, low clouds
+winter: snow or frost on the slopes, grey sky
+spring: green slopes, yellow and white broom flowers, stream full
+
+== faias-outono | Faias de São Lourenço, Manteigas
+page: https://www.e-konomista.pt/faias-manteigas/
+photo: faias-outono.png - forest track among golden beeches in mist, autumn
+details: tall straight slender grey-brown trunks, mossy; yellow and orange foliage; track covered in red-orange fallen leaves; dark earth bank on the left; pale mist at the end of the track
+fact: Estas faias foram plantadas no início do século XX. No outono ficam douradas.
+factpage: https://www.e-konomista.pt/faias-manteigas/ - planted early 20th century; leaves turn yellow, gold, orange
+autumn: gold and orange canopy, leaf carpet, mist
+winter: bare trunks, brown leaves, sometimes snow
+spring: fresh light-green leaves, bright light

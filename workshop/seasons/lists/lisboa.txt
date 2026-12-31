@@ -1,0 +1,12 @@
+- belem-outono | Torre de Belém | summer fact: Foi construída no início do século XVI para proteger a entrada do porto de Lisboa. É Património Mundial desde 1983.
+- nata-outono | Pastéis de nata, Lisboa | summer fact: A receita vem do Mosteiro dos Jerónimos. Vendem-se em Belém desde 1837.
+- roca-outono | Cabo da Roca | summer fact: É o ponto mais ocidental da Europa continental. Camões chamou-lhe o sítio «onde a terra se acaba e o mar começa».
+- eletrico-outono | Elétrico 28, Lisboa | new place, no fact yet
+- alfama-outono | Telhados de Alfama | summer fact: O nome vem do árabe «al-hamma», que quer dizer fonte quente. Boa parte do bairro resistiu ao terramoto de 1755.
+- pena-outono | Palácio da Pena, Sintra | summer fact: D. Fernando II comprou um convento em ruínas em 1838 e transformou-o neste palácio colorido.
+- assadas-outono | Castanhas assadas em Lisboa | new place, no fact yet
+- santo-antonio | Festas de Santo António | CHECK ONLY: summer festival, for comparing the drawing
+- santo-antonio | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- belem | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- nata | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- pena | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

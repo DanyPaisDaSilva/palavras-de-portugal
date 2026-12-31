@@ -1,0 +1,11 @@
+- marinha | Praia da Marinha | SUMMER picture (light, trees and people of July/August); no fact yet
+- piedade-outono | Ponta da Piedade, Lagos | summer fact: As falésias chegam aos 20 metros e estão cheias de grutas. Podes vê-las de barco ou descer a escadaria.
+- chamines-outono | Chaminés algarvias | summer fact: Não há duas iguais. O mestre cobrava por dias de trabalho: quanto mais dias, mais bonita a chaminé.
+- ria-formosa-outono | Ria Formosa | summer fact: São cerca de 60 quilómetros protegidos por ilhas de areia. É parque natural desde 1987.
+- cataplana-outono | Cataplana algarvia | summer fact: São duas metades que fecham como uma concha. O marisco coze devagar lá dentro, bem tapado.
+- silves-outono | Castelo de Silves | summer fact: A muralha é de grés vermelho, a pedra da terra. No século XI, Silves foi capital de um reino mouro.
+- medronho-outono | Medronhos de Monchique | new place, no fact yet
+- sao-vicente-outono | Farol do Cabo de São Vicente | summer fact: O farol acendeu-se em 1846 e a luz vê-se a mais de 50 quilómetros. A lente é uma das maiores do mundo.
+- cataplana | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- chamines | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- ria-formosa | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

@@ -1,0 +1,757 @@
+{
+ "pedras-salgadas": {
+  "fact": "O parque tem 20 hectares, com fontes históricas, um lago e trilhos entre as árvores.",
+  "page": "https://www.e-konomista.pt/pedras-salgadas-roteiro/",
+  "says": "park of 20 hectares, historic fountains, lake that mirrors the trees, trails"
+ },
+ "lagar-outono": {
+  "fact": "As uvas pisam-se descalço, em lagares de granito, muitas vezes ao som da concertina.",
+  "page": "https://www.e-konomista.pt/vindimas-no-douro/",
+  "says": "grapes are trodden barefoot in granite tanks, often with concertina music"
+ },
+ "chaves-outono": {
+  "fact": "As duas colunas da ponte têm inscrições do tempo dos Romanos.",
+  "page": "https://www.portugalvisitor.com/portugal-attractions/ponte-trajano",
+  "says": "two columns of the Roman period on the bridge, both with inscriptions"
+ },
+ "mateus-outono": {
+  "fact": "À beira do lago há uma escultura de João Cutileiro, e ali perto uma mata de castanheiros e carvalhos.",
+  "page": "https://www.e-konomista.pt/casa-de-mateus/",
+  "says": "lake with a sculpture by João Cutileiro, large wood of chestnuts and oaks"
+ },
+ "fisgas-outono": {
+  "fact": "O trilho das Fisgas começa em Ermelo, uma aldeia de casas de xisto e ardósia.",
+  "page": "https://www.e-konomista.pt/trilho-fisgas-ermelo/",
+  "says": "trail starts in Ermelo by the parish church; houses of schist and slate"
+ },
+ "vindima-outono": {
+  "fact": "Vindima-se muitas vezes ao nascer do sol, para fugir ao calor. Em outubro, as noites já arrefecem depressa.",
+  "page": "https://www.e-konomista.pt/vindimas-no-douro/",
+  "says": "picking often at sunrise to avoid the heat; nights cool quickly, above all in October"
+ },
+ "bisalhaes-outono": {
+  "fact": "A louça coze em fornos abertos na terra, com giesta e caruma. É a terra escura que lhe dá a cor preta.",
+  "page": "https://www.dn.pt/artes/barro-preto-de-bisalhaes-e-patrimonio-da-unesco-5525750.html",
+  "says": "old open-air ovens in the earth, broom and pine needles; smothered with dark earth, which gives the black colour"
+ },
+ "douro-outono": {
+  "fact": "No outono, as vinhas parecem escadas coloridas a subir do rio.",
+  "page": "https://observador.pt/2015/11/03/o-douro-tem-mais-encanto-no-outono-diz-quem-sabe/",
+  "says": "in autumn the vines look like coloured stairs rising from the river"
+ },
+ "azibo": {
+  "fact": "A água da praia da Fraga da Pegada costuma passar dos 22 graus.",
+  "page": "https://www.e-konomista.pt/fraga-da-pegada-azibo/",
+  "says": "surface temperature usually above 22 degrees"
+ },
+ "azibo-outono": {
+  "fact": "No outono, garças e outras aves param aqui a meio da migração.",
+  "page": "https://birdingplaces.eu/birdingplaces/portugal/albufeira-do-azibo",
+  "says": "stopover for herons and shorebirds in spring and autumn migration"
+ },
+ "braganca-outono": {
+  "fact": "Desde 1936, a torre de menagem guarda o Museu Militar, com armaduras, espadas e documentos.",
+  "page": "https://dicadeportugal.com/braganca/castelo-de-braganca-em-portugal/",
+  "says": "keep houses the Museu Militar since 1936; armour, swords, firearms, documents"
+ },
+ "mirandela-outono": {
+  "fact": "O Tua parece um espelho: nele se veem a Ponte Velha, o centro histórico e os jardins.",
+  "page": "https://www.vagamundos.pt/visitar-mirandela-roteiro/",
+  "says": "the river mirrors the Ponte Velha, the old centre and the gardens"
+ },
+ "castanhas-outono": {
+  "fact": "O assador de castanhas de Vinhais é tão grande que está no Guinness desde 2007. «Quentes e boas!»",
+  "page": "https://www.e-konomista.pt/festa-da-castanha-tradicao-vinhais/",
+  "says": "roaster listed in Guinness since 2007; call Quentes e boas; festival at the end of October"
+ },
+ "pauliteiros-outono": {
+  "fact": "As danças chamam-se «lhaços», em mirandês. É o gaiteiro que dá o sinal de entrada.",
+  "page": "https://www.dnoticias.pt/2025/4/7/444426-dancas-rituais-dos-pauliteiros-nas-festas-de-miranda-sao-patrimonio-cultural-imaterial/",
+  "says": "dances are called lhaços; the piper signals the entrance"
+ },
+ "douro-internacional-outono": {
+  "fact": "Mesmo ao lado do miradouro de São João das Arribas há um castro da Idade do Ferro e uma capela.",
+  "page": "https://www.vagamundos.pt/miradouros-douro-internacional/",
+  "says": "viewpoint beside an Iron Age castro and the chapel of São João"
+ },
+ "rio-de-onor-outono": {
+  "fact": "As ruas são estreitas e as casas, de xisto escuro, ficaram como eram, sem pinturas novas.",
+  "page": "https://www.e-konomista.pt/rio-de-onor/",
+  "says": "narrow streets, dark schist houses that were not repainted"
+ },
+ "loriga": {
+  "fact": "A praia fica num antigo vale glaciar. Alguns dos blocos de pedra foram trazidos pelo gelo.",
+  "page": "https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/",
+  "says": "beach in a former glacial valley, erratic boulders"
+ },
+ "guarda-outono": {
+  "fact": "As obras da Sé foram demoradas: começaram no século XIV e só acabaram no século XVI.",
+  "page": "https://www.vagamundos.pt/visitar-guarda-roteiro/",
+  "says": "long construction from the 14th to the 16th century"
+ },
+ "cao-outono": {
+  "fact": "Há cães da Serra da Estrela de pelo comprido e de pelo curto. Estes têm o pelo comprido.",
+  "page": "https://executivedigest.sapo.pt/?p=517465",
+  "says": "long-haired and short-haired variety"
+ },
+ "queijo-outono": {
+  "fact": "A casca é amarelo-palha. Por dentro é branco-marfim, amanteigado e quase sem buracos.",
+  "page": "https://cm-oliveiradohospital.pt/queijodaserra",
+  "says": "straw-yellow rind, ivory-white buttery paste, few or no holes"
+ },
+ "loriga-outono": {
+  "fact": "Foram precisas gerações para fazer os socalcos de Loriga e cultivar um vale cheio de pedras.",
+  "page": "https://postal.pt/nacional/praia-portuguesa-de-cenario-natural-digno-de-postal-tem-bandeira-azul-e-ali-pode-ver-se-neve/",
+  "says": "terraces built over generations to farm a rocky valley"
+ },
+ "almeida-outono": {
+  "fact": "As casamatas abrigavam o povo durante os ataques. Depois foram prisão, e hoje são um museu.",
+  "page": "https://www.e-konomista.pt/almeida-guarda-roteiro/",
+  "says": "casemates: shelter for the population, later prison, now military history museum"
+ },
+ "zezere-outono": {
+  "fact": "O vale tem 13 quilómetros. É um dos maiores vales glaciares da Europa.",
+  "page": "https://www.e-konomista.pt/faias-manteigas/",
+  "says": "glacial valley of 13 km, one of the largest in Europe"
+ },
+ "faias-outono": {
+  "fact": "Plantaram-se estas faias no início do século XX. Em novembro ficam amarelas, douradas e cor de laranja.",
+  "page": "https://www.e-konomista.pt/faias-manteigas/",
+  "says": "planted in the early 20th century; colours best in early November"
+ },
+ "ecopista": {
+  "fact": "Vai de Santa Comba Dão a Viseu, em 49 quilómetros. O piso é azul, depois verde e, em Viseu, vermelho.",
+  "page": "https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao",
+  "says": "49 km; surface blue in Santa Comba Dão, green in Tondela, red in Viseu"
+ },
+ "ecopista-outono": {
+  "fact": "Na antiga estação de Torredeita ainda se vê uma locomotiva a vapor de 1911.",
+  "page": "https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao",
+  "says": "steam engine Henschel & Sohn of 1911 at the old station of Torredeita"
+ },
+ "viseu-outono": {
+  "fact": "Na fachada estão os quatro evangelistas, São Teotónio e Nossa Senhora da Assunção.",
+  "page": "https://www.allaboutportugal.pt/en/viseu/monuments/catedral-de-santa-maria-de-viseu-se-de-viseu",
+  "says": "images of Mark, Luke, John, Matthew, Teotónio and Our Lady of the Assumption on the main front"
+ },
+ "dao-outono": {
+  "fact": "As vinhas crescem em solo de granito. A Touriga Nacional, a rainha das uvas portuguesas, nasceu aqui.",
+  "page": "https://www.discoverviseu.com/pt/guias/quintas-do-dao",
+  "says": "soil of granite; Touriga Nacional queen of Portuguese grapes, born in the Dão"
+ },
+ "ucanha-outono": {
+  "fact": "Quem passava a ponte pagava aos monges de Salzedas. Dizem que foi a primeira portagem de Portugal.",
+  "page": "https://www.nit.pt/fit/ginasios-e-outdoor/esta-caminhada-leva-o-a-uma-ponte-do-seculo-xii-que-foi-a-primeira-portagem-em-portugal",
+  "says": "fee paid to the monks of Salzedas; considered the first toll in Portugal"
+ },
+ "pena-aldeia-outono": {
+  "fact": "Fica a uns 600 metros de altitude e tem só dez casas habitadas, de xisto e ardósia.",
+  "page": "https://portosecreto.co/aldeia-da-pena-uma-das-aldeias-mais-pequenas-de-portugal/",
+  "says": "about 600 m; ten inhabited houses of schist and slate"
+ },
+ "remedios-outono": {
+  "fact": "As festas são em setembro. O momento mais importante é a Procissão do Triunfo.",
+  "page": "https://www.vagamundos.pt/visitar-lamego-roteiro/",
+  "says": "festival in September, Procissão do Triunfo is its most symbolic moment"
+ },
+ "macas-outono": {
+  "fact": "Chamam-lhes maçãs de montanha, porque crescem a mais de 800 metros de altitude.",
+  "page": "https://www.almadeviajante.com/visitar-armamar-maca-de-montanha/",
+  "says": "grown above 800 m, hence Capital of Mountain Apples"
+ },
+ "canoagem": {
+  "fact": "Na descida do Mondego, as canoas saem de Penacova e vão com a corrente até Coimbra.",
+  "page": "https://godiscoverportugal.com/kayaking-mondego-river-coimbra-central-portugal/",
+  "says": "daily trips downstream from Penacova to Coimbra"
+ },
+ "canoagem-outono": {
+  "fact": "Perto de Penacova há rochas que parecem livros numa estante. Chamam-lhes a Livraria do Mondego.",
+  "page": "https://www.vagamundos.pt/visitar-penacova-roteiro-arista/",
+  "says": "Livraria do Mondego looks like books standing on a shelf"
+ },
+ "figueira-outono": {
+  "fact": "A Torre do Relógio vê-se de quase toda a praia. À beira-mar passeia-se o ano inteiro.",
+  "page": "https://www.vagamundos.pt/visitar-figueira-da-foz-roteiro/",
+  "says": "tower omnipresent over the beach; promenade busy all year round"
+ },
+ "santa-clara-outono": {
+  "fact": "Foi a Rainha Santa Isabel que o mandou construir, em 1314, à beira do Mondego.",
+  "page": "https://www.visitportugal.com/pt-pt/content/mosteiro-de-santa-clara-velha",
+  "says": "commissioned in 1314 by Queen Isabel, on the bank of the Mondego"
+ },
+ "fado-coimbra-outono": {
+  "fact": "A Latada, a festa dos estudantes no outono, abre à meia-noite com uma serenata. Ouve-se em silêncio.",
+  "page": "https://ucpages.uc.pt/en/uc-news/articles/latada-festival-kicks-off-today-with-the-traditional-serenade",
+  "says": "starts on 30 September 2025 with the serenade at midnight; students listen in silence"
+ },
+ "veados-outono": {
+  "fact": "Em setembro e outubro é a brama: os machos bramam alto para atrair as fêmeas e afastar os rivais.",
+  "page": "https://www.aldeiasdoxisto.com/en/events/observing-the-deer-mating-season/",
+  "says": "brama between September and October; males roar to attract females and drive rivals away"
+ },
+ "coimbra-outono": {
+  "fact": "É a universidade mais antiga de Portugal: nasceu em 1290. Os estudantes ainda usam capa preta.",
+  "page": "https://www.viagensecaminhos.com/coimbra-portugal/",
+  "says": "oldest in Portugal, founded in 1290; students with black capes"
+ },
+ "lousa-outono": {
+  "fact": "Foi no Talasnal que nasceram os talasnicos, uns bolos de mel e castanha.",
+  "page": "https://www.aldeiasdoxisto.com/en/villages/lousa/talasnal/",
+  "says": "Talasnicos: cakes of honey and chestnut, idea started in Talasnal"
+ },
+ "praia-nazare": {
+  "fact": "As barracas de praia ficam em filas, viradas umas para as outras e não para o mar.",
+  "page": "https://www.timeout.pt/lisboa/pt/atraccoes/praia-da-nazare",
+  "says": "beach tents in rows that face each other rather than the sea"
+ },
+ "praia-nazare-outono": {
+  "fact": "O peixe seca ao sol, em paneiros. É um saber sobretudo de mulheres, que passa de geração em geração.",
+  "page": "https://observador.pt/especiais/nazare-a-vila-azul/",
+  "says": "fish dried on paneiros; um saber maioritariamente feminino, passed down"
+ },
+ "batalha-outono": {
+  "fact": "Na Casa do Capítulo está o túmulo do Soldado Desconhecido. Ao lado arde a Chama da Pátria.",
+  "page": "https://www.vagamundos.pt/visitar-batalha-e-mosteiro-roteiro/",
+  "says": "flame burns beside the tomb of the Unknown Soldier in the Casa do Capítulo"
+ },
+ "vidro-outono": {
+  "fact": "O vidro sai do forno a 1150 graus. São precisos muitos anos para aprender esta arte.",
+  "page": "https://postal.pt/economia/centro-de-formacao-procura-alunos-para-evitar-extincao-da-profissao-de-vidreiro/",
+  "says": "glass taken from the furnace at 1150 degrees; trade takes many years to learn"
+ },
+ "caldas-outono": {
+  "fact": "Quase todas as peças são pintadas à mão. No fim batem em cada uma: se o som for limpo, não está rachada.",
+  "page": "https://observador.pt/especiais/na-fabrica-da-bordallo-pinheiro-com-caes-gatos-lagostas-e-ras/",
+  "says": "more than 95 % hand-painted; each piece is tapped, a clear ring means sound"
+ },
+ "berlengas-outono": {
+  "fact": "Milhares de aves marinhas fazem aqui ninho. Só se chega de barco, a partir de Peniche.",
+  "page": "https://www.e-konomista.pt/berlengas-ilhas-roteiro/",
+  "says": "thousands of nesting seabirds; only by boat, off Peniche"
+ },
+ "obidos-outono": {
+  "fact": "A ginja de Óbidos é um licor. Dizem que sabe ainda melhor num copo de chocolate.",
+  "page": "https://www.vagamundos.pt/visitar-obidos-guia-e-roteiro/",
+  "says": "ginja liqueur, tastes even better from a chocolate cup"
+ },
+ "alcobaca-outono": {
+  "fact": "Em novembro há em Alcobaça uma mostra de doces e licores conventuais. Faz-se desde 1999.",
+  "page": "https://www.vagamundos.pt/visitar-alcobaca-mosteiro-roteiro/",
+  "says": "Mostra Internacional de Doces e Licores Conventuais, in November, since 1999"
+ },
+ "belem-outono": {
+  "fact": "A torre foi construída sobre uma rocha que era uma ilhota no Tejo. Mais tarde serviu de prisão.",
+  "page": "https://www.grupodicas.com/europa/portugal/lisboa/conheca-a-torre-de-belem-em-lisboa",
+  "says": "built on a basalt outcrop, once an islet; political prison under Spanish rule"
+ },
+ "nata-outono": {
+  "fact": "Comem-se quentes, com açúcar e canela. De preferência aos pares, e com uma bica.",
+  "page": "https://www.visitlisboa.com/pt-pt/p/lisbon-flavours/especialidades/pastel-de-nata",
+  "says": "best hot, with sugar and cinnamon, preferably in pairs, with a bica"
+ },
+ "roca-outono": {
+  "fact": "O farol acendeu-se em 1772. Agora também há aqui um centro para visitar.",
+  "page": "https://www.timeout.pt/lisboa/pt/coisas-para-fazer/cabo-da-roca",
+  "says": "lighthouse inaugurated in 1772; interpretation centre opened in 2026"
+ },
+ "eletrico-outono": {
+  "fact": "O 28 anda desde 1914. Passa pela Graça, por Alfama, pela Sé, pela Baixa e pela Estrela.",
+  "page": "https://www.grupodicas.com/europa/portugal/lisboa/passeio-de-eletrico-28-por-lisboa",
+  "says": "line since 1914 through Graça, Alfama, Sé, Baixa, Chiado, Estrela"
+ },
+ "alfama-outono": {
+  "fact": "Num painel de azulejos do miradouro vê-se o Terreiro do Paço como era antes do terramoto de 1755.",
+  "page": "https://dicadeportugal.com/pontos-turisticos/miradouro-de-santa-luzia-em-lisboa/",
+  "says": "tile panel shows the Praça do Comércio before the 1755 earthquake"
+ },
+ "pena-outono": {
+  "fact": "O parque à volta do palácio tem cedros, sequoias e fetos gigantes. D. Fernando II mandou plantá-los.",
+  "page": "https://www.sintra-portugal.com/pt/palacio-da-pena-sintra-br.html",
+  "says": "cedars, sequoias, tree ferns planted by Fernando II, about 200 hectares"
+ },
+ "assadas-outono": {
+  "fact": "Vendem-se à dúzia, em cartuchos de papel. O dia mais forte é o São Martinho, a 11 de novembro.",
+  "page": "https://www.guiarepsol.com/pt/comer/assadoras-castanhas-lisboa/",
+  "says": "sold by the dozen in paper cones; peak day 11 November"
+ },
+ "almourol-outono": {
+  "fact": "Não há ponte para o castelo. Só se chega lá de barco.",
+  "page": "https://www.e-konomista.pt/castelo-de-almourol/",
+  "says": "only by boat, no bridge"
+ },
+ "campinos-outono": {
+  "fact": "Ao campino jovem, que ainda está a aprender, chama-se anujeiro.",
+  "page": "https://www.infopedia.pt/artigos/$campinos-do-ribatejo",
+  "says": "anujeiro: young apprentice campino"
+ },
+ "dornes-outono": {
+  "fact": "A torre tem cinco lados, e não se conhece outra igual em Portugal. Hoje é a torre dos sinos da igreja.",
+  "page": "https://www.vagamundos.pt/visitar-dornes-o-que-ver-e-fazer/",
+  "says": "pentagonal tower, no other known in Portugal, now bell tower"
+ },
+ "castelo-do-bode-outono": {
+  "fact": "Nos anos 60, a alta sociedade passava férias na ilha do Lombo, no meio da albufeira. Hoje está abandonada.",
+  "page": "https://www.e-konomista.pt/castelo-de-bode-lago-azul/",
+  "says": "Ilha do Lombo visited by high society in the 1960s, now abandoned"
+ },
+ "portas-do-sol-outono": {
+  "fact": "No meio do jardim há uma estátua de bronze de D. Afonso Henriques, o primeiro rei de Portugal.",
+  "page": "https://www.vagamundos.pt/visitar-santarem-roteiro/",
+  "says": "bronze statue of the first king in the middle of the garden"
+ },
+ "tomar-outono": {
+  "fact": "Ao lado fica a Mata dos Sete Montes. No meio das árvores esconde-se uma capelinha, a Charolinha.",
+  "page": "https://www.vagamundos.pt/visitar-tomar-roteiro-templarios/",
+  "says": "Mata Nacional dos Sete Montes with the small chapel Charolinha deep in the wood"
+ },
+ "golega-outono": {
+  "fact": "A Golegã é a capital do cavalo. A primeira Feira de São Martinho foi em 1571.",
+  "page": "https://www.e-konomista.pt/a-golega-volta-a-trotar-a-feira-nacional-do-cavalo-esta-de-regresso/",
+  "says": "horse capital since 1571, first Feira de São Martinho"
+ },
+ "pego": {
+  "fact": "Um açude segura aqui a água do rio Ponsul e faz um lago bom para nadar nos dias quentes.",
+  "page": "https://www.e-konomista.pt/penha-garcia-roteiro/",
+  "says": "weir on the Ponsul holds the water in a lake good for swimming in warm weather"
+ },
+ "pego-outono": {
+  "fact": "Nas rochas da Rota dos Fósseis há marcas muito antigas. O povo chama-lhes cobras pintadas.",
+  "page": "https://www.e-konomista.pt/penha-garcia-roteiro/",
+  "says": "cobras pintadas: marks in the rock along the fossil route"
+ },
+ "paco-outono": {
+  "fact": "O jardim tem cinco lagos. Diz-se que representam as cinco chagas de Cristo.",
+  "page": "https://www.vagamundos.pt/visitar-castelo-branco-roteiro/",
+  "says": "five ponds said to stand for the five wounds of Christ"
+ },
+ "adufe-outono": {
+  "fact": "As Adufeiras de Idanha-a-Nova gravaram um disco com 25 cantigas. Chama-se «Dá-me cá esse adufe».",
+  "page": "https://www.cm-idanhanova.pt/divulgacao/arquivo_noticias/noticias_2017/cd_adufeiras.aspx",
+  "says": "CD Dá-me cá esse adufe with 25 songs"
+ },
+ "colchas-outono": {
+  "fact": "Bordam-se colchas em Castelo Branco desde o século XVI.",
+  "page": "https://www.idealista.pt/news/node/67639",
+  "says": "embroidery goes back to the 16th century"
+ },
+ "rodao-outono": {
+  "fact": "No alto fica o castelo do rei Wamba, uma torre pequena. Dali veem-se bem as aves.",
+  "page": "https://www.e-konomista.pt/portas-de-rodao-tejo/",
+  "says": "castle of King Wamba, small tower on top, used for bird watching"
+ },
+ "miscaros-outono": {
+  "fact": "Em novembro, a aldeia do Alcaide faz uma festa do cogumelo, com passeios para os apanhar.",
+  "page": "https://observador.pt/vaidades/ode-ao-cogumelo-fundao/",
+  "says": "Míscaros festival in Alcaide in November with mushroom walks"
+ },
+ "monsanto-outono": {
+  "fact": "Há casas que têm um único penedo a fazer de telhado. Chamam-lhes casas de uma só telha.",
+  "page": "https://www.vagamundos.pt/visitar-aldeia-historica-monsanto/",
+  "says": "casas duma só telha: a single boulder as roof"
+ },
+ "marvao-outono": {
+  "fact": "Do alto do castelo avista-se quase toda a Estremadura espanhola.",
+  "page": "https://www.e-konomista.pt/marvao-castelo-vide/",
+  "says": "nearly all of Spanish Extremadura can be seen"
+ },
+ "alter-outono": {
+  "fact": "À tarde, as éguas saem para o pasto. Muitas levam os poldros ao lado.",
+  "page": "https://alterreal.pt/tourism-e-visitation/",
+  "says": "mares go to pasture at 15.30, often with their foals"
+ },
+ "castelo-de-vide-outono": {
+  "fact": "Entre o castelo e a Fonte da Vila fica a antiga judiaria, com a sinagoga.",
+  "page": "https://www.e-konomista.pt/castelo-de-vide-alentejo/",
+  "says": "former Jewish quarter between the castle and Fonte da Vila, old synagogue"
+ },
+ "elvas-outono": {
+  "fact": "Os primeiros 1300 metros do aqueduto não se veem: vão debaixo da terra.",
+  "page": "https://www.vagamundos.pt/o-que-visitar-em-elvas/",
+  "says": "first 1,300 m are underground galleries"
+ },
+ "sao-mamede-outono": {
+  "fact": "No outono, carvalhos e castanheiros enfeitam a serra, e as vinhas ficam amarelas e vermelhas.",
+  "page": "https://www.vagamundos.pt/visitar-portalegre-roteiro/",
+  "says": "oaks and chestnuts decorate the serra; vineyards yellow, orange, red"
+ },
+ "montado-outono": {
+  "fact": "A azinheira dá bolotas e o sobreiro dá landes. No outono, os porcos comem-nas debaixo das árvores.",
+  "page": "https://dspace.uevora.pt/rdpc/bitstream/10174/3626/1/Porco%20Alentejano%20de%20Montanheira%20-Garv%c3%a3o.pdf",
+  "says": "montanheira from the end of October; bolota from holm oak, lande from cork oak"
+ },
+ "azeitona-outono": {
+  "fact": "A azeitona apanha-se no fim do outono. Bate-se nos ramos com uma vara, por cima de panos.",
+  "page": "https://observador.pt/especiais/trabalhadores-precisa-se-nos-olivais-o-chao-esta-solado-de-azeitona-porque-nao-ha-ninguem-para-a-apanhar/",
+  "says": "harvest from early November, branches beaten with a stick, cloths under the trees"
+ },
+ "palmela-outono": {
+  "fact": "Palmela foi uma das sedes mais importantes da Ordem de Santiago. O antigo convento é hoje uma pousada.",
+  "page": "https://www.vagamundos.pt/visitar-palmela-roteiro/",
+  "says": "one of the main seats of the Order of Santiago; former convent is a pousada"
+ },
+ "sado-outono": {
+  "fact": "Cada golfinho do Sado tem um nome. Distinguem-se uns dos outros pela barbatana das costas.",
+  "page": "https://observador.pt/2026/01/20/bravo-e-o-mais-recente-golfinho-a-nascer-no-estuario-do-sado/",
+  "says": "each identified by its dorsal fin and has a name"
+ },
+ "azeitao-outono": {
+  "fact": "É feito com leite cru de ovelha e flor de cardo. Cura entre 20 e 40 dias.",
+  "page": "https://www.eldiario.es/viajes/setubal-gastro-mar-vinas-quesos-portugal-gastronomia_1_8750943.html",
+  "says": "raw sheep milk, curdled with cardoon flower, cured 20 to 40 days"
+ },
+ "espichel-outono": {
+  "fact": "Perto do santuário há uma capelinha, a Ermida da Memória. Os azulejos contam a lenda da Senhora do Cabo.",
+  "page": "https://euroveloportugal.com/?p=15567",
+  "says": "small 15th-century chapel near the sanctuary; tiles tell the legend of the Lady of the Cape"
+ },
+ "carrasqueira-outono": {
+  "fact": "O cais fez-se nos anos 50 e 60, com estacas de madeira tortas. Muita gente vem ver o pôr do sol.",
+  "page": "https://vortexmag.net/?p=86312",
+  "says": "built in the 1950s and 1960s on irregular stakes; visitors come for sunrise and sunset"
+ },
+ "flamingos-outono": {
+  "fact": "Nas salinas do Samouco, em Alcochete, veem-se flamingos, garças e pernilongos.",
+  "page": "https://www.timeout.pt/lisboa/pt/coisas-para-fazer/aves-das-salinas-do-samouco",
+  "says": "herons, flamingos and stilts at the Samouco salt pans, Alcochete"
+ },
+ "arrabida-outono": {
+  "fact": "Para chegar à Lapa de Santa Margarida descem-se mais de 200 degraus. A gruta tem uma capela lá dentro.",
+  "page": "https://www.vagamundos.pt/visitar-serra-da-arrabida-roteiro-com-o-melhor-do-parque-natural-da-arrabida/",
+  "says": "cave at sea level with a chapel inside, over 200 steps"
+ },
+ "evoramonte-outono": {
+  "fact": "Em 1834 assinou-se aqui a paz entre D. Pedro e D. Miguel. D. Miguel partiu para o exílio.",
+  "page": "https://www.portugalvisitor.com/portugal-castles/evoramonte-castle",
+  "says": "Concession of Evoramonte signed 1834, ended the struggle between Miguel and Pedro; Miguel went into exile"
+ },
+ "monsaraz-outono": {
+  "fact": "No outono, os campos à volta ficam cor de ocre. É também o tempo das vindimas.",
+  "page": "https://www.vagamundos.pt/visitar-monsaraz-roteiro/",
+  "says": "September and October: ochre tones, dry leaves, grape harvest"
+ },
+ "arraiolos-outono": {
+  "fact": "Ao lado do pelourinho, um centro conta a história dos tapetes de Arraiolos.",
+  "page": "https://www.e-konomista.pt/arraiolos-tapete-alentejo-roteiro/",
+  "says": "Centro Interpretativo do Tapete de Arraiolos next to the pillory"
+ },
+ "estremoz-outono": {
+  "fact": "Os primeiros bonecos eram santos. Depois vieram as cenas do Alentejo: ceifeiras, pastores e mulheres à janela.",
+  "page": "https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/estremoz-fazer-visitar-cidade-barro-marmore",
+  "says": "saints first; Alentejo scenes with reapers, shepherds, women at windows"
+ },
+ "planicie-outono": {
+  "fact": "O sobreiro não perde as folhas no inverno. Por isso há sempre verde na planície.",
+  "page": "http://lifestyle.publico.pt/viagens/275380_montado-patrimonio-da-humanidade",
+  "says": "leaves of the cork oak are evergreen, do not fall in winter"
+ },
+ "beja-outono": {
+  "fact": "São cerca de 200 degraus até ao alto da torre. Lá de cima vê-se tudo à volta.",
+  "page": "https://www.vagamundos.pt/visitar-beja-roteiro/",
+  "says": "about 200 steps, 360 degree view"
+ },
+ "cante-outono": {
+  "fact": "Há cada vez mais jovens a cantar. Nas tabernas, ainda se canta às vezes depois do trabalho.",
+  "page": "https://observador.pt/2024/11/24/cante-alentejano-ja-nao-e-so-para-velhos-e-ate-chega-a-novos-palcos/",
+  "says": "younger singers joined the groups; informal singing in taverns after work still happens"
+ },
+ "mertola-outono": {
+  "fact": "A torre de menagem guarda peças do tempo em que a Ordem de Santiago vivia em Mértola.",
+  "page": "https://www.vagamundos.pt/visitar-mertola-guia-e-dicas-de-viagem/",
+  "says": "keep holds a museum section with pieces from the time of the Order of Santiago"
+ },
+ "sardao-outono": {
+  "fact": "Estes ninhos eram das águias-pesqueiras. Agora vivem neles as cegonhas.",
+  "page": "https://www.vortexmag.net/cabo-sardao-cegonhas-falesias/",
+  "says": "storks occupy nests that originally belonged to the osprey, according to Odemira tourism"
+ },
+ "talha-outono": {
+  "fact": "No dia 11 de novembro, o São Martinho, abrem-se as primeiras talhas para provar o vinho novo.",
+  "page": "https://www.guiarepsol.com/pt/viajar/rota-dos-vinho-de-talha-vidigueira/",
+  "says": "first talhas opened on 11 November to taste the new wine"
+ },
+ "pulo-do-lobo-outono": {
+  "fact": "O Guadiana traz muita argila. Por isso a água parece turva.",
+  "page": "https://www.e-konomista.pt/vale-do-guadiana-alentejo/",
+  "says": "the water is muddy with clay"
+ },
+ "porco-preto-outono": {
+  "fact": "De novembro a março, os porcos andam no montado. Comem 7 a 10 quilos de bolotas e ervas por dia.",
+  "page": "https://casadoporcopreto.com/segredos/",
+  "says": "montanheira November to March; acorns and herbs, 7 to 10 kg a day"
+ },
+ "marinha": {
+  "fact": "Os Sete Vales Suspensos são um caminho de 6 quilómetros pelas falésias, que liga a Marinha a outras praias.",
+  "page": "https://www.barcelo.com/guia-turismo/en/portugal/algarve/things-to-do/praia-da-marinha/",
+  "says": "6 km trail that connects Marinha with other beaches and viewpoints"
+ },
+ "piedade-outono": {
+  "fact": "O farol da Ponta da Piedade é de 1913.",
+  "page": "https://www.e-konomista.pt/ponta-da-piedade/",
+  "says": "lighthouse built in 1913"
+ },
+ "chamines-outono": {
+  "fact": "Quase todas são brancas, da cal, mas também há chaminés cor de ocre e azuis.",
+  "page": "https://postal.pt/nacional/este-elemento-das-casas-do-algarve-traduz-as-posses-dos-donos/",
+  "says": "most are white from lime, some ochre or blue"
+ },
+ "ria-formosa-outono": {
+  "fact": "Outubro e novembro são os melhores meses para ver as aves que passam na migração.",
+  "page": "https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/ria-formosa-roteiro-aventura-tesouros-parque-natural",
+  "says": "October and November best for migratory birds"
+ },
+ "cataplana-outono": {
+  "fact": "Não se abre para mexer: agita-se a cataplana fechada, e o que está lá dentro mistura-se.",
+  "page": "https://guide.michelin.com/pt/pt_PT/article/travel/cataplana-de-pescado-e-marisco-um-prato-tradicional-da-regiao-do-algarve",
+  "says": "pan is shaken to mix without opening"
+ },
+ "silves-outono": {
+  "fact": "No castelo há uma cisterna moura com 5 metros de fundo e uma estátua de bronze de D. Sancho I.",
+  "page": "https://dicadeportugal.com/algarve/cidade-de-silves-no-algarve/",
+  "says": "bronze statue of D. Sancho I, Moorish cistern 5 m deep"
+ },
+ "medronho-outono": {
+  "fact": "Em Monchique, os medronhos apanham-se de outubro a dezembro. A aguardente faz-se na primavera.",
+  "page": "https://www.portugalresident.com/the-spirit-of-economic-enterprise/",
+  "says": "harvest October to December, distilling March to May, Monchique"
+ },
+ "sao-vicente-outono": {
+  "fact": "Em 1587, o corsário Francis Drake atacou o cabo, e a torre do farol foi destruída. Refez-se em 1606.",
+  "page": "https://www.e-konomista.pt/cabo-sao-vicente/",
+  "says": "Drake took the convent in 1587, tower destroyed, rebuilt in 1606"
+ },
+ "almendres-outono": {
+  "fact": "A uns 3 quilómetros há outro monumento: uma pedra enorme, de pé e sozinha, o Menir dos Almendres.",
+  "page": "https://www.vagamundos.pt/cromeleque-dos-almendres-o-stonehenge-portugues/",
+  "says": "menhir about 3 km away, solitary and colossal"
+ },
+ "templo-outono": {
+  "fact": "Restam 14 colunas, de granito e mármore. A base tem 25 metros por 15.",
+  "page": "https://turismo.eurodicas.com.br/templo-de-diana/",
+  "says": "14 columns of marble and granite; 25 m by 15 m"
+ },
+ "porto-santo": {
+  "fact": "O areal dourado do Porto Santo tem cerca de nove quilómetros.",
+  "page": "https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/",
+  "says": "beach of about nine kilometres"
+ },
+ "porto-santo-outono": {
+  "fact": "De outubro a abril, a ilha fica sossegada, e a temperatura continua amena.",
+  "page": "https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/",
+  "says": "low season October to April, air temperatures stay mild"
+ },
+ "santana-outono": {
+  "fact": "A palha do telhado é de trigo ou centeio. No sótão guardava-se a colheita.",
+  "page": "https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/casas-de-santana/",
+  "says": "thatch of wheat and rye straw; attic stored produce"
+ },
+ "cestos-outono": {
+  "fact": "São uns 2 quilómetros em 10 minutos. Os travões são as solas de borracha das botas dos carreiros.",
+  "page": "https://visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/passear-na-cidade/carrinhos-de-cesto/",
+  "says": "about 2 km and 10 minutes; thick rubber soles as brakes"
+ },
+ "sao-tiago-outono": {
+  "fact": "Em 1803 houve uma grande cheia no Funchal. O forte deu abrigo às vítimas.",
+  "page": "https://visitmadeira.com/pt/o-que-fazer/apaixonados-por-cultura/patrimonio/monumentos-e-arquitetura/fortaleza-de-sao-tiago/",
+  "says": "sheltered victims of the 1803 flood"
+ },
+ "levada-outono": {
+  "fact": "Algumas levadas passam por túneis escuros e compridos. A do Caldeirão Verde tem cinco.",
+  "page": "https://www.e-konomista.pt/levadas-da-madeira/",
+  "says": "several routes cross long dark tunnels; Caldeirão Verde has five"
+ },
+ "arieiro-outono": {
+  "fact": "Nos dias mais limpos, vê-se daqui a ilha do Porto Santo.",
+  "page": "https://www.visitmadeira.com/pt/onde-ir/madeira/cordilheira-central/pico-do-areeiro/",
+  "says": "on the clearest days Porto Santo can be seen"
+ },
+ "fanal-outono": {
+  "fact": "Alguns destes tis já aqui estavam quando os Portugueses descobriram a Madeira.",
+  "page": "https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/floresta-laurissilva/fanal",
+  "says": "til trees are centuries old, some older than the discovery of the archipelago"
+ },
+ "biscoitos": {
+  "fact": "As piscinas são de lava. Ficam na costa norte da ilha Terceira.",
+  "page": "https://www.e-konomista.pt/piscinas-naturais-de-biscoitos-terceira/",
+  "says": "lava formations on the north coast of Terceira"
+ },
+ "biscoitos-outono": {
+  "fact": "Junto ao mar crescem vinhas em terra vulcânica. Delas faz-se o vinho verdelho.",
+  "page": "https://www.e-konomista.pt/piscinas-naturais-de-biscoitos-terceira/",
+  "says": "terraced vineyards towards the sea, verdelho wine from volcanic soil"
+ },
+ "portas-da-cidade-outono": {
+  "fact": "As portas estavam no cais antigo. Em 1952 mudaram-nas para esta praça.",
+  "page": "https://byacores.com/en/portas-da-cidade-ponta-delgada-sao-miguel-azores",
+  "says": "built 1783 on the old quay, moved to the square in 1952"
+ },
+ "furnas-outono": {
+  "fact": "As panelas vão embrulhadas em panos, para a terra não entrar. Enterram-se antes de o sol nascer.",
+  "page": "https://www.guiarepsol.com/pt/comer/cozido-furnas-sao-miguel/",
+  "says": "pots wrapped in cloths; buried before dawn"
+ },
+ "angra-outono": {
+  "fact": "O centro histórico de Angra é Património Mundial desde 1983.",
+  "page": "https://www.e-konomista.pt/angra-do-heroismo-acores/",
+  "says": "World Heritage since 1983"
+ },
+ "pico-outono": {
+  "fact": "As vinhas nascem na própria rocha, quase sem terra. O vinho do Pico chegou à corte da Rússia.",
+  "page": "https://azoresgetaways.com/pt-pt/destinations/azores/pico/paisagem-vinha-ilha-pico-unesco",
+  "says": "vines grow on volcanic rock with almost no soil; Verdelho reached the Russian court"
+ },
+ "cagarros-outono": {
+  "fact": "Em outubro e novembro, há voluntários que apanham os cagarros perdidos nas estradas e os soltam de manhã.",
+  "page": "https://portal.azores.gov.pt/web/drpm/a-campanha-sos-cagarro",
+  "says": "1 October to 15 November; brigades collect young birds near roads and release them next morning"
+ },
+ "sete-cidades-outono": {
+  "fact": "É a maior lagoa dos Açores. São duas águas lado a lado: a Lagoa Azul e a Lagoa Verde.",
+  "page": "https://parquesnaturais.azores.gov.pt/en/parques/9/areasprotegidas/122",
+  "says": "largest lake in the Azores, two bodies of water"
+ },
+ "santa-luzia-outono": {
+  "fact": "As rosáceas estão entre as maiores da Península Ibérica. Do adro veem-se o rio Lima e o mar.",
+  "page": "https://www.portugalvisitor.com/portugal-attractions/santuario-de-santa-luzia",
+  "says": "rose windows among the largest in Iberia; view of Lima and Atlantic"
+ },
+ "garranos-outono": {
+  "fact": "Têm o pelo castanho e a crina escura. O seu maior inimigo é o lobo.",
+  "page": "https://www.comprerural.com/conheca-o-pais-onde-os-cavalos-da-raca-garranos-vivem-livremente/",
+  "says": "brown coat, dark mane; wolves are the biggest threat"
+ },
+ "ponte-de-lima-outono": {
+  "fact": "De quinze em quinze dias, à segunda-feira, o areal junto ao rio enche-se com a feira.",
+  "page": "https://www.vagamundos.pt/visitar-ponte-de-lima-roteiro/",
+  "says": "fortnightly Monday market fills the riverside field, one of the oldest in Portugal"
+ },
+ "moledo-outono": {
+  "fact": "O Forte da Ínsua tem forma de estrela. Lá dentro há um convento de franciscanos.",
+  "page": "https://www.e-konomista.pt/caminha-forte-de-insua/",
+  "says": "star-shaped plan, Franciscan convent inside"
+ },
+ "trajes-outono": {
+  "fact": "As lavradeiras usavam este traje ao domingo e na feira de sexta-feira. O ouro era uma herança de família.",
+  "page": "https://oladaniela.com/traje-viana/",
+  "says": "worn on Sundays and at the Friday market; gold is heirloom jewellery given to girls"
+ },
+ "soajo-outono": {
+  "fact": "São 24 espigueiros, e o mais antigo é de 1782. A cruz no telhado pede proteção.",
+  "page": "https://www.vagamundos.pt/visitar-soajo-espigueiros/",
+  "says": "24 espigueiros, oldest 1782, cross asks for divine protection"
+ },
+ "desfolhada-outono": {
+  "fact": "Quem encontra uma espiga vermelha, o milho-rei, tem de dar um abraço a toda a gente.",
+  "page": "https://www.radiovaledominho.com/municipio-recria-desfolhada-tradicional-minhota/",
+  "says": "whoever finds the milho-rei must hug everyone present"
+ },
+ "guimaraes-outono": {
+  "fact": "Uma escada estreita de pedra leva ao alto da torre. Num dia limpo, vê-se todo o vale do Ave.",
+  "page": "https://dicadeportugal.com/guimaraes/castelo-de-guimaraes/",
+  "says": "narrow stone staircase to the keep, view of Guimarães and the Ave valley"
+ },
+ "galo-outono": {
+  "fact": "Diz a lenda que o peregrino voltou anos depois e mandou fazer um cruzeiro, o do Senhor do Galo.",
+  "page": "https://www.vortexmag.net/galo-de-barcelos/",
+  "says": "the pilgrim returned years later and built the Cruzeiro do Senhor do Galo"
+ },
+ "lencos-outono": {
+  "fact": "Desde maio de 2026, o nome destes lenços está protegido em toda a União Europeia.",
+  "page": "https://portugal.gov.pt/gc25/comunicacao/noticias/lencos-de-namorados-do-minho-recebem-protecao-de-indicacao-geografica-na-ue",
+  "says": "Geographical Indication in the EU since 26 May 2026"
+ },
+ "canicada-outono": {
+  "fact": "O miradouro da Pedra Bela, a 800 metros de altitude, tem uma das melhores vistas da albufeira.",
+  "page": "https://www.e-konomista.pt/canicada-geres/",
+  "says": "Pedra Bela at about 800 m, one of the most popular spots, view of the reservoir"
+ },
+ "arado-outono": {
+  "fact": "Depois das primeiras chuvas do outono, a cascata do Arado cai com muito mais força.",
+  "page": "https://www.e-konomista.pt/geres-no-outono/",
+  "says": "flow strengthens after the first autumn rains"
+ },
+ "albergaria-outono": {
+  "fact": "A Geira é uma estrada romana do século I, de Braga a Astorga. Aqui passa entre carvalhos.",
+  "page": "https://www.e-konomista.pt/geres-no-outono/",
+  "says": "Roman road from Braga to Astorga, 1st century, past milestones, through oaks"
+ },
+ "bom-jesus-outono": {
+  "fact": "São três escadórios: o do Pórtico, o dos Cinco Sentidos e o das Três Virtudes. É Património Mundial desde 2019.",
+  "page": "https://postal.pt/cultura/conheca-este-santuario-em-portugal-que-foi-considerado-patrimonio-cultural-pela-unesco/",
+  "says": "World Heritage since 2019; three stairways: Pórtico, Cinco Sentidos, Três Virtudes"
+ },
+ "clerigos-outono": {
+  "fact": "A torre tem cerca de 75 metros. Lá de cima veem-se o Douro e os telhados da cidade.",
+  "page": "https://www.theportugalnews.com/news/2026-06-02/have-you-visited-torre-dos-clerigos-in-porto/1031955",
+  "says": "about 75 m; view of the old town, Douro and rooftops"
+ },
+ "rabelos-outono": {
+  "fact": "Os rabelos andavam à vela e a remos. O leme era um remo muito comprido, na parte de trás.",
+  "page": "https://porto.travel/porto-rabelo-boats/",
+  "says": "propelled by sails and oars, steered with a large oar at the stern"
+ },
+ "caves-outono": {
+  "fact": "O vinho envelhece em madeira durante anos, às vezes durante mais de um século.",
+  "page": "https://www.timeout.pt/porto/pt/coisas-para-fazer/as-caves-de-vinho-do-porto-que-tem-de-conhecer",
+  "says": "casks where wine ages for years, decades or even centuries"
+ },
+ "foz-outono": {
+  "fact": "A luz do farol já não se acende, mas a buzina ainda toca nos dias de nevoeiro.",
+  "page": "https://accidentallywesanderson.com/places/farol-de-felgueiras/",
+  "says": "light deactivated, foghorn still active"
+ },
+ "senhor-da-pedra-outono": {
+  "fact": "A capela tem seis lados. Está em cima de um rochedo de granito, virada para o mar.",
+  "page": "https://www.futura-sciences.com/planete/actualites/exploration-miramar-chapelle-senhor-da-pedra-eglise-posee-ocean-fascine-portugal-123517/",
+  "says": "hexagonal plan on a granite outcrop, faces the ocean"
+ },
+ "ribeira-outono": {
+  "fact": "Quando chove muito no inverno, o Douro sobe e às vezes chega à rua da Ribeira.",
+  "page": "https://dicadeportugal.com/?p=480",
+  "says": "in heavy rain, December to March, the river can flood the riverside road"
+ },
+ "serralves-outono": {
+  "fact": "No fim de setembro costuma haver aqui a Festa do Outono, com música, teatro e jogos tradicionais.",
+  "page": "https://porto.pt/en/news/welcome_autumn_in_serralves_and_bring_all_the_folks_",
+  "says": "Festa do Outono at the end of September: workshops, theatre, music, traditional games"
+ },
+ "barra": {
+  "fact": "O farol tem 62 metros de altura.",
+  "page": "https://www.dn.pt/opiniao-dn/entre-dois-faris",
+  "says": "62 m"
+ },
+ "barra-outono": {
+  "fact": "O farol abriu em 1893. A areia e os temporais obrigaram logo a fazer muros e esporões para o proteger.",
+  "page": "https://lifecooler.com/artigo/atividades/farol-da-barra-de-aveiro/356832/",
+  "says": "inaugurated in 1893; sandy, exposed to storms, groynes and walls needed from the start"
+ },
+ "ria-outono": {
+  "fact": "Cada moliceiro tem quatro painéis pintados à mão. Ajudavam quem não sabia ler a encontrar o seu barco.",
+  "page": "https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/writer_file/document/16512/guia_miniguias_barcomoliceiro_artefinal_digital_port.pdf",
+  "says": "four hand-painted panels; helped illiterate owners recognise their boats"
+ },
+ "costa-nova-outono": {
+  "fact": "Antes das riscas de hoje, os palheiros eram pintados de ocre vermelho e de preto.",
+  "page": "https://www.theportugalnews.com/news/2026-01-16/the-palheiros-of-costa-nova/946203",
+  "says": "originally red ochre and black"
+ },
+ "leitao-outono": {
+  "fact": "Serve-se com batatas fritas às rodelas, salada de alface com laranja e um espumante da região.",
+  "page": "https://postal.pt/vida-lazer/gastronomia/este-prato-tipico-e-uma-das-7-maravilhas-da-gastronomia-portuguesa-e-o-ingrediente-principal-deve-ser-escolhido-a-risca/",
+  "says": "thin fried potatoes, lettuce and orange salad, local sparkling wine"
+ },
+ "luso-outono": {
+  "fact": "É a famosa água do Luso, a mesma que se vende em garrafas.",
+  "page": "https://rotadabairrada.pt/en/where-to-go/fonte-de-sao-joao",
+  "says": "renowned Luso water, now bottled and sold"
+ },
+ "fonte-fria-outono": {
+  "fact": "Juntam-se aqui as duas maiores linhas de água da mata. Depois seguem pelo Vale dos Fetos.",
+  "page": "https://rotadabairrada.pt/en/where-to-go/fonte-fria",
+  "says": "the two main water lines of the forest meet and run through the Fern Valley"
+ },
+ "bucaco-outono": {
+  "fact": "Quem o desenhou foi Luigi Manini, um pintor de cenários. Inspirou-se na Torre de Belém e nos Jerónimos.",
+  "page": "https://centerofportugal.com/poi/the-palace-of-bucaco",
+  "says": "stage designer Luigi Manini, inspired by Belém Tower and Jerónimos"
+ }
+}

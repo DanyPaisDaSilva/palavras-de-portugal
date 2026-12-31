@@ -1,0 +1,84 @@
+== ecopista | Ecopista do Dão
+page: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao
+photo: ecopista.png - old Torredeita station with the displayed steam train, seen along the path (summer)
+details: red pavement on the left of the train; black steam locomotive with tall chimney, two domes, red buffer beam "C.P."; green wagons behind; white gabled station with chimney and black letters TORREDEITA; small tile-roofed shed on the right; wooden fence, lamp posts, deep blue sky
+fact: Na antiga estação de Torredeita está exposta uma locomotiva a vapor de 1911.
+factpage: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao - a Henschel locomotive dated 1911 is shown at Torredeita station
+autumn: riverside and track-side trees turn yellow and brown, leaves on the path, soft light, jackets
+winter: bare trees, wet pavement, mist
+spring: fresh green, flowers on the verges
+
+== viseu-outono | Sé de Viseu
+page: https://www.allaboutportugal.pt/en/viseu/monuments/catedral-de-santa-maria-de-viseu-se-de-viseu
+photo: viseu-outono.png - main front from the Adro (spring/summer light)
+details: two square dark granite towers with two bell openings each and balustrades; clock only on the right tower; pale central front in three tiers with statues in niches, triangular pediment and cross; one arched doorway with steps; on the right a white upper storey with red roof, windows with pointed pediments; granite building on the left
+fact: Na fachada há imagens dos quatro evangelistas, de São Teotónio e de Nossa Senhora da Assunção.
+factpage: https://www.allaboutportugal.pt/en/viseu/monuments/catedral-de-santa-maria-de-viseu-se-de-viseu - main facade shows these saints
+autumn: grey changing sky, wet stone paving, people in coats; few trees in the square
+winter: low cold light, fog, warm coats
+spring: bright sky, people lingering in the square
+
+== dao-outono | Vinhas do Dão
+page: https://turismodocentro.pt/artigo/vinhos-do-dao/
+photo: dao-outono.png - vineyard rows rising to a long low modern winery (early autumn by the colours; no date on the page)
+details: straight vine rows running uphill, dark green turning yellow and rust; sandy bare slope below the building; long low curved white building with a band of glass; pines and eucalyptus on the skyline; clear blue sky
+fact: No Dão, a vindima começa em setembro e pode ir até meados de outubro.
+factpage: https://www.discoverviseu.com/pt/guias/quintas-do-dao - harvest usually from late September into October, sometimes to mid-October
+autumn: pickers early on, then yellow and red leaves
+winter: bare pruned vines, frost, pines still green
+spring: new bright shoots, grass between rows
+
+== ucanha-outono | Ponte fortificada de Ucanha
+page: https://www.allaboutportugal.pt/pt/tarouca/monumentos/torre-fortificada-de-ucanha
+photo: ucanha-outono.png - tower gate face with the arch onto the bridge (summer); ucanha-outono-2.png - side of the bridge with its pointed arches (summer), from https://www.allaboutportugal.pt/en/tarouca/monuments/ponte-de-ucanha
+details: tall square golden-grey granite tower with low tiled hip roof; dark slatted openings under the eaves; stone balcony boxes on corbels high on the faces; twin small window and a saint niche above a wide arched passage; iron stair on one side; bridge with slightly pointed arches, humped parapet and square cutwaters
+fact: Na torre de Ucanha cobrava-se portagem a quem entrava nas terras do mosteiro de Salzedas.
+factpage: https://www.nit.pt/fit/ginasios-e-outdoor/esta-caminhada-leva-o-a-uma-ponte-do-seculo-xii-que-foi-a-primeira-portagem-em-portugal - tower collected tolls for the Salzedas monastery
+autumn: trees by the Varosa turn yellow, leaves on the water and cobbles
+winter: bare trees, fuller river, mist
+spring: bright green banks, flowers
+
+== pena-aldeia-outono | Aldeia da Pena, São Pedro do Sul
+page: https://www.allaboutportugal.pt/pt/sao-pedro-do-sul/aldeias/pena-3
+photo: pena-aldeia-outono.png - the whole village from the opposite slope (spring, yellow broom)
+details: tight cluster of dark stone houses with grey-blue slate roofs; a few taller two or three storey houses; deep V valley with steep rocky ridges closing behind; dirt road arriving from the left; green trees and small terraces below
+fact: A aldeia fica a uns 600 metros de altitude, num vale da serra de São Macário.
+factpage: https://portosecreto.co/aldeia-da-pena-uma-das-aldeias-mais-pequenas-de-portugal/ - village at about 600 m in the São Macário valley
+autumn: slopes go brown and rust, some trees yellow, broom no longer in flower, chimney smoke
+winter: bare trees, wet shining slate, low cloud
+spring: green slopes with yellow broom
+
+== ecopista-outono | Ecopista do Dão
+page: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao
+photo: ecopista-outono.png - Mosteirinho iron bridge seen from below (summer); ecopista-outono-2.png - tunnel mouth with red path, from https://www.infraestruturasdeportugal.pt/pt-pt/node/64
+details: long dark-grey iron lattice bridge on tall tapering granite piers; red tile roofs below; wooded valley and far mountains; tunnel: round arch in stained grey masonry, lamps inside, red pavement, mossy rock banks
+fact: A cor do piso muda: azul em Santa Comba Dão, verde em Tondela e vermelho em Viseu.
+factpage: https://ondasdaserra.pt/index.php/portugal/item/1675-ecopista-do-dao - pavement colour differs by municipality
+autumn: valley woods yellow and brown with green pines, fallen leaves on the path
+winter: bare trees, fog in the valley, wet path
+spring: fresh green, flowers on the banks
+
+== remedios-outono | Santuário dos Remédios, Lamego
+page: https://www.vagamundos.pt/visitar-lamego-roteiro/
+photo: remedios-outono.png - church and top flights of the staircase from below (summer)
+details: two ornate bell towers, each with a clock, white plaster panels with granite frames; curved gable with cross and statues; zigzag double stairs with stone balustrades and urn finials; large blue-and-white tile panel at the bottom; tall conifers on the right, clipped bush on the left
+fact: A festa de Nossa Senhora dos Remédios é em setembro, com a Procissão do Triunfo.
+factpage: https://www.vagamundos.pt/visitar-lamego-roteiro/ - festivities in September with the Procissão do Triunfo
+autumn: the park's broadleaf trees turn yellow and orange, conifers stay green, leaves on steps
+winter: bare branches, grey sky or mist, wet dark granite
+spring: new leaves, flowers, clear light
+
+== macas-outono | Maçãs de Armamar
+page: https://www.almadeviajante.com/visitar-armamar-maca-de-montanha/
+photo: macas-outono.png - two pickers with a large bin between apple rows (autumn); macas-outono-2.png - close view of red apples on the branch
+details: tall narrow hedge-like rows of apple trees; grass alley between; large dark plastic bin (not baskets); pickers with hats and dark work clothes; orange autumn vineyard on the hill behind; apples red with pale dots
+fact: As maçãs de Armamar chamam-se de montanha: crescem a mais de 800 metros de altitude.
+factpage: https://www.almadeviajante.com/visitar-armamar-maca-de-montanha/ - apples grown above 800 m
+autumn: picking, full bins, vineyards orange nearby
+winter: bare apple trees, frost
+spring: white-pink blossom
+
+== sao-mateus | Feira de São Mateus, Viseu (CHECK ONLY)
+page: https://alivefm.pt/feira-de-sao-mateus-com-noivos-novas-esplanadas-e-roda-gigante-de-30-metros/
+photo: sao-mateus.png - illuminated entrance at night with fireworks (small photo, 640 px; year not given)
+details: black sky; fireworks upper left; lit letters "FEIRA S.MATEUS"; tall blue-white plant-shaped light arches with red balls; blue lit dome on the right; chain of light circles on the left; dark crowd and cars below

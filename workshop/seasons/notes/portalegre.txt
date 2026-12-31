@@ -1,0 +1,77 @@
+== marvao-outono | Castelo de Marvão
+page: https://www.e-konomista.pt/marvao-castelo-vide/
+photo: marvao-outono.png - aerial view of the whole rock ridge with castle and village, from the air to one side; soft autumn-looking light (season not stated on the page)
+details: long sharp ridge of bare grey slanted rock layers; castle with square towers at the highest, far left end; white houses with orange-red roofs strung along the crest; grey-brown walls and angular bastions at the lower right end; green scrub and olive trees on the slope at left; hazy wide plain far below
+fact: Do alto do castelo de Marvão avista-se quase toda a Estremadura espanhola.
+factpage: https://www.e-konomista.pt/marvao-castelo-vide/ - from the top one sees almost all of Spanish Extremadura
+autumn: some yellow and orange trees among the houses, low golden light, morning mist in the plain, chestnuts around
+winter: grey sky, fog filling the valleys, bare deciduous trees, damp dark rock
+spring: bright green slopes with yellow and white flowers, clear sky
+
+== alter-outono | Cavalos de Alter do Chão
+page: https://alterreal.pt/tourism-e-visitation/
+photo: alter-outono.png - the mare herd with foals trotting along the sandy lane beside the stud building (green grass, fruit on the trees; season not stated)
+details: many bay (brown) horses with black manes and legs, some with white blaze; small long-legged foal in front; long white building with ochre-yellow window frames and ochre base band; row of small orange trees along the wall; sandy track with ruts; one rider or handler far behind the herd
+fact: As éguas de Alter saem para pastar ao fim da tarde, muitas vezes com os poldros.
+factpage: https://alterreal.pt/tourism-e-visitation/ - Tuesday to Friday the mares go out to pasture around 15h30-16h, often with foals
+autumn: first rains turn pasture green again, low warm light, riders in jackets, leaves turning
+winter: wet ground, thicker shaggier coats, grey sky
+spring: foaling time, many young foals, tall green grass and flowers
+
+== castelo-de-vide-outono | Castelo de Vide
+page: https://www.e-konomista.pt/castelo-de-vide-alentejo/
+photo: castelo-de-vide-outono.png - the town seen from the castle through a gap in its stone wall, late spring or summer
+details: dense white houses with red-brown tile roofs; big white church Santa Maria da Devesa with grey stone edging, two bell towers with pointed grey caps at its right end; long square with a small monument right of the church; small white belfry further right; wooded hill with rocky top behind at right, blue hills at left; rough stone with lichen framing the view
+fact: Do castelo de Castelo de Vide avista-se Marvão e, mais ao longe, a Espanha.
+factpage: https://www.e-konomista.pt/castelo-de-vide-alentejo/ - the castle overlooks Marvão and Spain
+autumn: chestnut and other deciduous trees on the hills turn yellow and brown, smoke from chimneys, softer light
+winter: grey or misty sky, wet darker roofs, bare trees in the square
+spring: fresh green hills, flowers in pots and streets
+
+== elvas-outono | Aqueduto da Amoreira, Elvas
+page: https://www.vagamundos.pt/o-que-visitar-em-elvas/
+photo: elvas-outono.png - the aqueduct crossing the valley seen from the town side, spring
+photo 2: elvas-outono-2.png - from the foot, at the corner where the road passes through
+details: up to several tiers of round arches stacked (three large tiers at the foot); tall buttresses, stepped or rounded, against the piers; round banded tower-like buttress; painted coat-of-arms tile panel over the road arch; ochre-beige weathered masonry with a row of tiny arches on top; olive trees at the base, zigzag line of the wall across the fields
+fact: Os primeiros 1300 metros do Aqueduto da Amoreira são galerias debaixo da terra.
+factpage: https://www.vagamundos.pt/o-que-visitar-em-elvas/ - the first about 1,300 m are underground galleries
+autumn: fields greening after rain, some yellow-leaved trees, olives dark on the branches, cloudier sky
+winter: green wet fields, bare deciduous trees, grey sky or fog
+spring: bright green grass, wild flowers, blue sky
+
+== sao-mamede-outono | Serra de São Mamede
+page: https://www.vagamundos.pt/visitar-portalegre-roteiro/
+photo: sao-mamede-outono.png - view from high in the serra over the valleys and a reservoir, cloudy day (season not stated)
+details: jagged rock outcrop with orange and yellow lichen at left; lone pine leaning beside it; patchwork of woods and reddish-brown fields below; pale reservoir with irregular shores in the middle; several blue ridges to the horizon; big cloudy sky
+fact: No outono, a folhagem dos carvalhos e castanheiros enfeita a Serra de São Mamede.
+factpage: https://www.vagamundos.pt/visitar-portalegre-roteiro/ - autumn foliage of oaks and chestnuts decorates the serra
+autumn: chestnut and oak woods turn yellow, orange and brown; fallen burrs; mist in valleys
+winter: bare chestnuts, green pines and cork oaks, low cloud
+spring: white and yellow cistus and broom, purple heather, fresh green
+
+== montado-outono | Sobreiros do Alto Alentejo
+page: https://susanngtaw.blogspot.com/2019/11/portugal-is-king-of-cork.html
+photo: montado-outono.png - stripped cork oak seen from below, November 2019 post; Alentejo, exact place not stated
+photo 2: montado-outono-2.png - scattered cork oaks on red earth, from a moving vehicle
+details: smooth reddish to dark brown stripped trunk; sharp edge where the thick rough grey-brown cork begins above; thick crooked branches; small grey-green leaves; round wide crowns spaced well apart; red-orange soil with a green circle under each tree
+fact: No outono, caem as bolotas, e o porco alentejano engorda com elas no montado.
+factpage: https://dspace.uevora.pt/rdpc/bitstream/10174/3626/1/Porco%20Alentejano%20de%20Montanheira%20-Garv%c3%a3o.pdf - from late October/November to February the pigs fatten on acorns in the montado
+autumn: acorns fall, pigs graze under the trees, soil ploughed or first green grass
+winter: evergreen crowns, green grass, fog
+spring: flowers under the trees, pale new leaves
+
+== azeitona-outono | Apanha da azeitona, Campo Maior
+page: https://www.theportugalnews.com/it/notizia/2026-06-10/la-raccolta-delle-olive-di-ottobre-un-lavoro-damore/744543
+photo: azeitona-outono.png - hand harvest with tarps, poles and ladder, October, BUT in Vila Nova de Poiares (central Portugal), not Alto Alentejo: use for the method only
+photo 2: azeitona-outono-2.png - old olive grove in Sousel (Portalegre district), December, no harvest; from https://observador.pt/especiais/trabalhadores-precisa-se-nos-olivais-o-chao-esta-solado-de-azeitona-porque-nao-ha-ninguem-para-a-apanhar/
+details: large pale grey and beige cloths spread overlapping under the trees; long thin poles raised into the crown; metal ladder against a trunk; people in caps, jeans, sweaters; (Alentejo) short gnarled dark trunks, silvery-green crowns, spaced on green grass with red-earth track
+fact: Em Sousel, há quem mantenha olivais tradicionais para preservar a qualidade do azeite.
+factpage: https://observador.pt/especiais/trabalhadores-precisa-se-nos-olivais-o-chao-esta-solado-de-azeitona-porque-nao-ha-ninguem-para-a-apanhar/ - Sousel growers' cooperative wants to keep traditional groves for oil quality
+autumn: harvest: cloths, poles, crates of green and black olives, warm clothes, grey sky
+winter: harvest ending, pruned branches, green grass, rain
+spring: tiny cream olive blossom, flowers between the trees
+
+== campo-maior | Festas do Povo, Campo Maior
+page: https://observador.pt/especiais/festas-do-povo-em-campo-maior/
+photo: campo-maior.png - decorated street at eye level (summer 2026), with a sponsor's arch in front
+details: ceiling of thousands of white paper flowers strung over the street; arch and posts wound with large red, orange, yellow, pale blue and cream paper flowers; green garlands hanging in swags; white houses with yellow window borders and iron balconies; wall lantern; sponsor sign (do not draw)

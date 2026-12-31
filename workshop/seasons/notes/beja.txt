@@ -1,0 +1,69 @@
+== beja-outono | Torre de Menagem de Beja
+page: https://www.vagamundos.pt/visitar-beja-roteiro/
+photo: beja-outono.png - the keep from the castle yard, framed by a stone gateway arch (bare tree, looks like winter)
+details: tall square tower of pale grey-ochre stone; a projecting gallery on corbels with small merlons about two thirds up, corner balconies; narrower top section with pointed merlons; small balcony window in the middle of the face; crenellated walls left and right; bare tree at the right
+fact: Cerca de 200 degraus levam ao alto da torre, de onde se vê a cidade a toda a volta.
+factpage: https://www.vagamundos.pt/visitar-beja-roteiro/ - about 200 steps, 360 degree view from the top
+autumn: brown ploughed plain around, yellowing and falling leaves, soft light
+winter: bare trees, clear cold blue sky or mist, frosty nights
+spring: green plain, leafy trees, flowers
+
+== cante-outono | Cante alentejano
+page: https://observador.pt/2024/11/27/classificacao-da-unesco-deu-visibilidade-ao-cante-mas-falta-estrategia-diz-coordenador-de-candidatura/
+photo: cante-outono.png - row of men singing, seen at an angle (Alentejo cante parade in LISBON, Sept 2023, not taken in Beja district)
+details: men close together in a row with arms linked; black felt hats with brim and band; brown jackets on some, black on others; dark waistcoats; white collarless or open shirts buttoned high; mouths open, serious faces, many grey-haired, some with glasses
+fact: Em Serpa, ao fim da tarde, ainda há quem se junte para cantar, entre copos e petiscos.
+factpage: https://observador.pt/2024/11/24/cante-alentejano-ja-nao-e-so-para-velhos-e-ate-chega-a-novos-palcos/ - groups still sing informally after work, with drinks and snacks (Serpa area)
+autumn: warm jackets, singing indoors in taverns, new wine
+winter: heavier coats or capes, indoor gatherings
+spring: shirts and waistcoats, outdoor parades and festivals
+
+== mertola-outono | Mértola
+page: https://www.vagamundos.pt/visitar-beja-roteiro/
+photo: mertola-outono.png - the white town on its hill with castle above and the Guadiana below, from across the river (summer)
+details: brown stone castle on the top left with a square keep and a smaller tower; white houses with red-orange roofs stepping down the slope; white church with small bell turret right of the castle, below it; old stone walls at the foot of the town; calm river in front with green bushes on the banks; dry ochre slopes
+fact: A torre de menagem do castelo guarda hoje um núcleo do museu de Mértola.
+factpage: https://www.vagamundos.pt/visitar-mertola-guia-e-dicas-de-viagem/ - the keep holds a museum section
+autumn: dry slopes start turning green after rain, riverside trees yellowing, softer light
+winter: green hills, morning mist on the river, fuller water
+spring: bright green slopes with flowers
+
+== sardao-outono | Cegonhas do Cabo Sardão
+page: https://www.naturettl.com/?p=15192
+photo: sardao-outono.png - stork on its stick nest on a rock pinnacle, sea behind; sardao-outono-2.png - the sharp dark rock stacks with two nests, from the cliff top (place matched from the article text, no captions; season not autumn)
+details: white stork with black rear wings, long red bill and red legs; big round nest of dry twigs on the tip of a rock; grey-dark layered schist with orange lichen and small green tufts; turquoise sea with white foam; rocks stand in steep, slanted blades
+fact: Diz o turismo de Odemira que estes ninhos foram antes da águia-pesqueira.
+factpage: https://www.vortexmag.net/cabo-sardao-cegonhas-falesias/ - storks use nests that once belonged to ospreys (quoting Odemira tourism)
+autumn: rougher grey-blue sea, low warm light, few visitors (pages say nothing about whether storks are there)
+winter: storm waves, grey sky, green tufts
+spring: busy nests with chicks, flowers on the cliff top
+
+== talha-outono | Vinho de talha, Vidigueira
+page: https://www.guiarepsol.com/pt/viajar/rota-dos-vinho-de-talha-vidigueira/
+photo: talha-outono.png - man crouching at the foot of a talha, opening it over a clay basin; talha-outono-2.png - several talhas standing in a white vaulted cellar (Vila de Frades, around São Martinho)
+details: huge egg-shaped reddish-brown clay jars taller than a man's waist, narrow rimmed mouth, some covered with white cloth; chalk writing on the belly; white vaulted ceiling, hanging lamp; wide glazed clay basin under the tap near the bottom; wooden tap; man in T-shirt and jeans
+fact: No São Martinho abrem-se as primeiras talhas, para provar o vinho novo.
+factpage: https://www.guiarepsol.com/pt/viajar/rota-dos-vinho-de-talha-vidigueira/ - first talhas of the year are opened on 11 November
+autumn: grapes fermenting then talhas opened in November, wine running into basins, chestnuts, festive lunches
+winter: talhas stay open into February, tasting in cellars
+spring: talhas empty and clean
+
+== pulo-do-lobo-outono | Pulo do Lobo, Guadiana
+page: https://www.vagamundos.pt/visitar-beja-roteiro/
+photo: pulo-do-lobo-outono.png - the falls seen from the rocks just below, looking upstream (spring or summer)
+details: narrow white chute squeezed between dark grey, rounded, hollowed rocks; small steps of foam above; calm river upstream; green scrub hills, higher on the right with a dirt path; old stone pillar with small arches on the right bank; wide bare rock shelves with orange lichen
+fact: O Guadiana leva muitas vezes água barrenta, por causa da argila que arrasta.
+factpage: https://www.e-konomista.pt/vale-do-guadiana-alentejo/ - muddy-looking water because of clay
+autumn: more and browner water after first rains, vegetation turning green again, grey skies
+winter: strong foaming flow, rocks partly covered
+spring: green hills with yellow and white flowers
+
+== porco-preto-outono | Porco preto no montado, Barrancos
+page: https://fornodatelha.pt/2026/07/27/o-porco-preto-no-alentejo-uma-heranca-de-tradicao-sabor-e-identidade/
+photo: porco-preto-outono.png - two Alentejo pigs grazing under a holm oak (page is about Alentejo; exact spot not said, not confirmed as Barrancos; looks autumn/winter)
+details: dark slate-grey hairless-looking pigs, one lit olive-grey; long snout to the ground, floppy ears forward, short curly tail, slim legs; thick rough holm-oak trunk forking; small dark-green leaves; lush green grass; dry pale grass behind
+fact: Na montanheira, de novembro a março, os porcos comem bolota e ervas no montado.
+factpage: https://casadoporcopreto.com/segredos/ - Barrancos producer: montanheira runs November to March, acorns and herbs
+autumn: acorns ripe on the ground, new green grass, pigs fattening
+winter: pigs rounder, damp green pasture, mist
+spring: flowers in the montado, few fattened pigs left

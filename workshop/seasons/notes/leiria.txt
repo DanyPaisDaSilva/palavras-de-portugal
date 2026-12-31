@@ -1,0 +1,74 @@
+== praia-nazare | Praia da Nazaré
+page: https://www.timeout.pt/lisboa/pt/atraccoes/praia-da-nazare
+photo: praia-nazare.png - summer; rows of striped tents seen from the promenade side looking to the sea, Sítio headland on the right. praia-nazare-2.png - painted boats with the Sítio cliff and lift behind (https://www.vagamundos.pt/visitar-nazare-roteiro/)
+details: long straight rows of pointed cloth tents with thin grey/white vertical stripes, some green or pink roofs, on coloured poles; pale sand with wide aisles; tall ochre-reddish cliff on the right with a small rock in the sea beyond; white houses on top of the cliff and a sloping lift track (photo 2); boats with upturned pointed bows, yellow, green, blue, with white and red bands, resting on wooden blocks; blue-green sea
+
+== praia-nazare-outono | Praia da Nazaré
+page: https://www.vagamundos.pt/visitar-nazare-roteiro/
+photo: praia-nazare-outono.png - a woman in traditional dress behind the fish drying racks on the sand, town behind (season not stated, cloudy sky). praia-nazare-outono-2.png - boats on the empty beach, Sítio behind
+details: tilted wooden frames with netting, rows of split pinkish fish with silver heads; woman barefoot with a headscarf tied on top, dark flowered blouse, plaid skirt to the knee (photo shows no visible layers of seven skirts); tall wooden posts; pale sand; white buildings behind; grey cloudy sky
+fact: Na praia, o peixe seca ao sol em redes, um saber passado sobretudo pelas mulheres.
+factpage: https://observador.pt/especiais/nazare-a-vila-azul/ - fish dried in the sun on racks, a tradition mostly passed on by women
+autumn: beach nearly empty, no tents, softer light and more clouds, bigger waves
+winter: empty sand, rough sea, grey sky, warm clothes and shawls
+spring: clear light, few walkers, green on the cliff
+
+== batalha-outono | Mosteiro da Batalha
+page: https://www.vagamundos.pt/visitar-batalha-e-mosteiro-roteiro/
+photo: batalha-outono.png - west front with the main portal, from the square (blue sky, season not stated)
+details: deep pointed portal with many carved arches and a red-brown double door; large traceried window above; flying buttresses on both sides of the raised centre and many thin pinnacles; openwork stone balustrades, flat roofline, no tall bell tower; Founder's Chapel block on the right with two big windows; darker wall with a small red door on the left; honey-orange and grey stone
+fact: Na Sala do Capítulo está o túmulo do Soldado Desconhecido, junto à Chama da Pátria.
+factpage: https://www.vagamundos.pt/visitar-batalha-e-mosteiro-roteiro/ - tomb of the Unknown Soldier in the chapter house with the flame beside it
+autumn: trees around the square turn yellow, wet paving, low warm light
+winter: grey sky, bare trees, darker wet stone
+spring: fresh green trees, bright light
+
+== vidro-outono | Vidro da Marinha Grande
+page: https://postal.pt/economia/centro-de-formacao-procura-alunos-para-evitar-extincao-da-profissao-de-vidreiro/
+photo: vidro-outono.png - glassworker shaping a glowing gather at the furnace mouth (credit "D.R."; page is about Marinha Grande, the photo itself has no place caption)
+details: glowing white-orange ball of glass on a long iron; held against a black wet shaping block with a handle; man in a pale T-shirt and light trousers, bare arms; square furnace opening glowing on the right with a second rod in it; brick and tile workshop; a second worker behind
+fact: O vidro sai do forno a cerca de 1150 graus. Aprender a arte de vidreiro leva muitos anos.
+factpage: https://postal.pt/economia/centro-de-formacao-procura-alunos-para-evitar-extincao-da-profissao-de-vidreiro/ - glass leaves the furnace at about 1150 degrees; the trade takes many years
+autumn: indoor work, no visible change; outside, pinewood and cooler days
+winter: furnace glow stands out in the dark, coats outside
+spring: indoor work, doors open to mild light
+
+== caldas-outono | Louça das Caldas da Rainha
+page: https://www.avidaportuguesa.com/en/store/home-decoration/utility-china/tureen-cabbage-bordallo-pinheiro
+photo: caldas-outono.png - Bordallo Pinheiro cabbage tureen, front view (studio shot)
+details: bowl shaped as a closed cabbage with overlapping leaves; wavy scalloped rim; lid made of another leaf rising above the rim; thick white central rib with side veins on each leaf; crinkled glossy dark-to-mid green glaze; white base showing between leaves
+fact: Na fábrica Bordallo Pinheiro, quase todas as peças são pintadas à mão.
+factpage: https://observador.pt/especiais/na-fabrica-da-bordallo-pinheiro-com-caes-gatos-lagostas-e-ras/ - over 95% of pieces are hand painted (article of 2017)
+autumn: table with chestnuts, soup, dry leaves around the pieces
+winter: hot soup served in the tureen
+spring: flowers, fresh salad in the leaf dishes
+
+== berlengas-outono | Forte das Berlengas
+page: https://www.e-konomista.pt/berlengas-ilhas-roteiro/
+photo: berlengas-outono.png - the fort from the cliff above, with the stone bridge (summer, wide-angle)
+details: compact squarish many-sided fort with brown-grey walls and flat top, on a rock in the sea; zigzag stone causeway with low parapet and an arch leading to it; rocky hump between bridge and fort; orange-brown cliffs on both sides; turquoise-to-deep-blue clear water; small boats, dry yellow scrub in front
+fact: Às Berlengas só se chega de barco, e o acesso à ilha é controlado.
+factpage: https://www.e-konomista.pt/berlengas-ilhas-roteiro/ - access is restricted and only by boat
+autumn: hardly any boats or visitors, rougher sea, clouds, dry brown vegetation
+winter: heavy waves, grey sky, deserted
+spring: green and flowering cliffs, many seabirds
+
+== obidos-outono | Muralhas de Óbidos
+page: https://www.vagamundos.pt/visitar-obidos-guia-e-roteiro/
+photo: obidos-outono.png - white houses seen from the wall walk, castle towers in the distance (blue sky, season not stated; small original, 600 px)
+details: white houses with red-orange tiled roofs stepping up the hill; blue (also yellow, red) painted bands on corners; white church tower with pointed white spire on the left; tall dark cypresses; stone wall walk without railing on the right; square castle towers on the skyline
+fact: Em Óbidos, a ginja bebe-se muitas vezes em copinhos de chocolate, que sabem bem no outono.
+factpage: https://www.vagamundos.pt/visitar-obidos-guia-e-roteiro/ - ginja is the town's famous drink, even better from a chocolate cup
+autumn: some yellow leaves and reddening creepers, softer light, jackets
+winter: wet cobbles, grey sky, Christmas decorations
+spring: bougainvillea and flowers on the walls, green fields
+
+== alcobaca-outono | Mosteiro de Alcobaça
+page: https://www.vagamundos.pt/visitar-alcobaca-mosteiro-roteiro/
+photo: alcobaca-outono.png - main facade from the square (cloudy sky, season not stated)
+details: two bell towers with small dark domes and a central gable with statue and cross between; round rose window; deep pointed portal with dark wooden door; wide stone steps; long two-storey white wings with red tile roofs on both sides; ochre-beige stone, sandy square
+fact: Em novembro, o mosteiro recebe uma mostra de doces e licores conventuais.
+factpage: https://www.vagamundos.pt/visitar-alcobaca-mosteiro-roteiro/ - international fair of convent sweets every November since 1999 (held at the monastery per https://observador.pt/2017/11/13/mostra-de-doces-conventuais-de-alcobaca-reinventa-pao-de-lo-das-monjas-de-coz/)
+autumn: Alcobaça apples harvested (mid-August to end October, https://www.agroportal.pt/mais-de-400-milhoes-de-macas-de-alcobaca-colhidas-ate-afinal-de-outubro/), crates of red and yellow apples; fair stalls with sweets and liqueurs in November
+winter: bare orchards, grey sky, coats
+spring: apple trees in white-pink blossom, green hills

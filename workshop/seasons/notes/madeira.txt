@@ -1,0 +1,79 @@
+== porto-santo | Praia do Porto Santo
+page: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/
+photo: porto-santo.png - aerial view along the beach in bright summer-like light, sand on the left, sea on the right (empty beach, no people)
+details: long wide golden sand curving into the distance; turquoise water near shore turning deep blue, white foam lines; low dunes with sparse green tufts behind the sand; one sharp conical peak and bare brown hills; few small white houses; clear deep-blue sky. Summer drawing must ADD people, sunshades and green trees (not in the photo)
+fact: O Porto Santo tem um areal de areia dourada com cerca de nove quilómetros junto ao mar.
+factpage: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/ - golden beach about nine kilometres long
+autumn: beach quiet, few walkers, sea still inviting, soft light
+winter: empty beach, more clouds and waves, light jackets
+spring: greener dunes and hills, a few walkers
+
+== porto-santo-outono | Praia do Porto Santo
+page: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/
+photo: porto-santo-outono.png - aerial view along the empty beach the other way, sea left, sand right (season not stated)
+details: empty golden sand with darker wet strip; clear turquoise sea with dark rock patches; rocky islet on the horizon; bare brown ridge on the right; low scrub at the back of the beach; blue sky with small white clouds
+fact: Fora do verão, a praia do Porto Santo fica tranquila e o tempo continua ameno.
+factpage: https://visitmadeira.com/pt/blog/visit-madeira/5-razoes-para-visitar-o-porto-santo-na-epoca-baixa/ - low season (October to April) is calm and mild
+autumn: no sunshades, a few people walking or bathing, warm lower sun
+winter: more cloud, rougher sea, sweaters
+spring: greener scrub, walkers
+
+== santana-outono | Casas de Santana
+page: https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/casas-de-santana/
+photo: santana-outono.png - the houses from the garden path (spring-like, flowers)
+details: steep triangular thatch roofs reaching almost to the ground; white gable front with red door and small red window above, blue frames; green shutters on the side windows and red base; rustic branch fence; tree fern on the left, cobbled path; white house with orange roof at far right
+fact: As casas de Santana são de madeira, e o telhado inclinado de colmo deixa escorrer a chuva.
+factpage: https://visitmadeira.com/pt/onde-ir/madeira/costa-norte/santana/casas-de-santana/ - wooden houses, steep thatched roofs shed rain
+autumn: grey-blue cloudy skies, wet cobbles, fewer flowers, light jackets
+winter: mist and rain, darker wet thatch
+spring: blue and white flowers, bright sun
+
+== cestos-outono | Carros de cesto do Monte
+page: https://visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/passear-na-cidade/carrinhos-de-cesto/
+photo: cestos-outono.png - from behind, two carreiros pushing a basket down the road above Funchal (bare trees, cool season)
+details: two men, straw boater hats with band; white trousers, dark sweaters (cool weather); brown leather boots with thick soles, one foot on the runner; brown wicker basket with wooden rail on wooden skids, two passengers; high stone wall on the left; Funchal's white houses and orange roofs below
+fact: Os carreiros vestem de branco, usam chapéu de palha e travam o cesto com as solas das botas.
+factpage: https://visitmadeira.com/pt/o-que-fazer/viver-a-cidade-do-funchal/passear-na-cidade/carrinhos-de-cesto/ - white dress, straw hats, braking with thick rubber soles
+autumn: dark sweaters over white, some yellow leaves, damp road
+winter: bare trees, grey sky
+spring: white shirts, flowers over walls
+
+== sao-tiago-outono | Forte de São Tiago, Funchal
+page: https://visitmadeira.com/pt/o-que-fazer/apaixonados-por-cultura/patrimonio/monumentos-e-arquitetura/fortaleza-de-sao-tiago/
+photo: sao-tiago-outono.png - aerial view from the sea, low warm light (season not stated)
+details: ochre-yellow angular walls with battlements; grey lower bastion with yellow caps; small round sentry turret with yellow dome at the left corner; black rocks and sea in front, narrow walkway; white houses with orange roofs and a white domed church tower at right; green-brown mountains behind
+fact: O Forte de São Tiago serviu de abrigo a vítimas da grande cheia de 1803 no Funchal.
+factpage: https://visitmadeira.com/pt/o-que-fazer/apaixonados-por-cultura/patrimonio/monumentos-e-arquitetura/fortaleza-de-sao-tiago/ - sheltered victims of the 1803 flood
+autumn: low golden sun, clouds on the hills, few bathers
+winter: rougher sea, grey clouds
+spring: bright light, flowering gardens
+
+== levada-outono | Levadas da Madeira
+page: https://www.e-konomista.pt/levadas-da-madeira/
+photo: levada-outono.png - path beside a levada in the laurel/heath forest, two hikers (summer clothes)
+details: narrow curved concrete channel with flowing water on the right of the path; stone steps with thin metal post-and-wire rail; earth path; twisted mossy branches arching overhead; many ferns on the right bank; two hikers with backpacks and a walking pole
+fact: No outono, uma luz dourada muito especial acompanha quem caminha pelas levadas da Madeira.
+factpage: https://www.e-konomista.pt/levadas-da-madeira/ - autumn has a very special golden light
+autumn: golden light, damp path, forest stays evergreen, some brown ferns, long sleeves
+winter: mist, rain jackets, fuller water
+spring: fresh green fronds, flowers
+
+== arieiro-outono | Pico do Arieiro
+page: https://www.visitmadeira.com/pt/onde-ir/madeira/cordilheira-central/pico-do-areeiro/
+photo: arieiro-outono.png - the Vereda do Areeiro ridge path with sea of clouds on the left (summer light; radar dome not shown)
+details: narrow stone-slab path along a sharp ridge; thin metal posts with cables on both sides; reddish-brown earth and dark jagged rock peaks; white sea of clouds below on the left and wisps in the right valley; low green-yellow shrubs; deep blue sky
+fact: Em dias limpos, do alto do Pico do Arieiro avista-se ao longe a ilha do Porto Santo.
+factpage: https://www.visitmadeira.com/pt/onde-ir/madeira/cordilheira-central/pico-do-areeiro/ - on clear days Porto Santo is visible from the summit
+autumn: thicker clouds, browner grass, low warm sun, jackets
+winter: cold, fog, sometimes frost
+spring: greener slopes, small flowers
+
+== fanal-outono | Floresta do Fanal
+page: https://mymodernmet.com/fanal-forest-albert-dros/
+photo: fanal-outono.png - two old til trees on a grassy rise in thick fog (season not stated)
+details: short very thick knotted trunks; wide twisted crowns of dense small leaves; one long branch drooping almost to the ground on the left of the big tree; second smaller tree to the right and behind; bare short-grass ground; flat grey-white fog, no horizon
+fact: No Fanal há tis centenários, alguns mais velhos do que a descoberta do arquipélago.
+factpage: https://visitmadeira.com/pt/o-que-fazer/exploradores-da-natureza/floresta-laurissilva/fanal - some tis date from before the archipelago was discovered
+autumn: frequent fog, damp dull-green grass, evergreen crowns, mossy trunks
+winter: fog and rain, puddles, wind
+spring: bright green grass, sunny spells, pond reflections, cows

@@ -1,0 +1,11 @@
+- azibo | Praia do Azibo | SUMMER picture (light, trees and people of July/August); no fact yet
+- braganca-outono | Castelo de Bragança | summer fact: A torre tem mais de 30 metros. A Torre da Princesa, ao lado, tem a sua lenda de amor.
+- mirandela-outono | Ponte de Mirandela | summer fact: Os arcos não são todos iguais. São mais de 230 metros de pedra sobre o rio Tua, só para quem anda a pé.
+- castanhas-outono | Castanhas de Vinhais | new place, no fact yet
+- azibo-outono | Praia do Azibo | returns from the new summer level above, needs another fact
+- pauliteiros-outono | Pauliteiros de Miranda | summer fact: São oito dançadores, cada um com dois paus. A música é de gaita-de-foles, caixa e bombo.
+- douro-internacional-outono | Arribas do Douro | summer fact: O Douro corre entre arribas altíssimas e faz de fronteira com Espanha. Aqui vivem grifos e cegonhas-pretas.
+- rio-de-onor-outono | Rio de Onor | summer fact: A fronteira passa pelo meio: metade da aldeia é portuguesa, metade é espanhola. O forno é de todos.
+- rio-de-onor | GREEN: the old summer picture shows autumn leaves; make rio-de-onor-verde with green trees as in July
+- douro-internacional | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- pauliteiros | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

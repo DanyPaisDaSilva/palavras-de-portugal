@@ -85,6 +85,7 @@ Phones download an update in the background and use it the next time the game is
 | `pictures/`, `icons/`, `manifest.webmanifest` | Original drawings and the Home Screen icon |
 | `fonts/` | Baloo 2 |
 | `tools/` | The build, the level maker, the picture check and the tests. `tools/phones/` has made-up progress for the tests, from no real phone |
+| `workshop/` | The drawing kit, one script per picture and the notes, for drawing the next seasons. Phones never download it |
 
 ## Credits and licences
 

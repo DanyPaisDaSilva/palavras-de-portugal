@@ -1,0 +1,69 @@
+== guimaraes-outono | Castelo de Guimarães
+page: https://dicadeportugal.com/guimaraes/castelo-de-guimaraes/
+photo: guimaraes-outono.png - the castle from a little above, across its lawn (summer or early autumn light)
+details: tall square keep in the middle, behind the outer wall, with pointed merlons; several square towers of different heights around it, all with pointed merlons; golden-grey granite; two dark pointed cypress-like trees before the wall; green lawn on a low mound with curving pale paths; the blue-and-white cross banner on the keep is temporary (festive), leave it out
+fact: Na torre de menagem, uma escada estreita de pedra leva até uma vista sobre a cidade.
+factpage: https://dicadeportugal.com/guimaraes/castelo-de-guimaraes/ - the keep has a narrow stone stair and views over the city
+autumn: surrounding broadleaf trees yellow and brown, fallen leaves on lawn and paths, cypresses stay green, coats
+winter: bare trees, grey sky, wet dark granite
+spring: fresh green lawn and leaves, flowers
+
+== galo-outono | Galo de Barcelos
+page: https://www.vortexmag.net/galo-de-barcelos/
+photo: galo-outono.png - painted rooster figure, side view facing right, on a ledge (background is a river town, not necessarily Barcelos); skip the page's top image, it looks like a 3D render
+details: glossy black body; very tall curved red comb, small red wattle, yellow beak, orange-ringed eye; high arched tail with flowers, a red heart and white dot border; red heart and flowers on the wing; bright blue round foot with thin yellow-green lines
+fact: Conta a lenda que o peregrino voltou anos depois e ergueu o Cruzeiro do Senhor do Galo.
+factpage: https://www.vortexmag.net/galo-de-barcelos/ - the pilgrim returned years later to build the Cruzeiro do Senhor do Galo
+autumn: the figure itself does not change; around it chestnuts, dry leaves, warm low light
+winter: indoor or cool light setting
+spring: flowers around
+
+== lencos-outono | Lenços dos namorados
+page: https://portugal.gov.pt/gc25/comunicacao/noticias/lencos-de-namorados-do-minho-recebem-protecao-de-indicacao-geografica-na-ue
+photo: lencos-outono.png - one real Minho handkerchief laid flat, seen from the front
+details: square cream linen; red scalloped edge with a red zigzag border inside; curling green stems with red, blue and yellow flowers; two small birds facing inwards in the upper half; handwritten verse along the four sides ("Bordado com amor", "Raminhos em flor")
+fact: Os Lenços de Namorados do Minho têm Indicação Geográfica protegida na União Europeia.
+factpage: https://portugal.gov.pt/gc25/comunicacao/noticias/lencos-de-namorados-do-minho-recebem-protecao-de-indicacao-geografica-na-ue - headline and image say they got EU Geographical Indication
+autumn: object unchanged; embroidering indoors, shawls, warm lamp light, autumn leaves beside it
+winter: by the fireside
+spring: fresh flowers beside it
+
+== canicada-outono | Albufeira da Caniçada
+page: https://www.e-konomista.pt/canicada-geres/
+photo: canicada-outono.png - aerial view of the reservoir with both bridges (bare and tawny trees: late autumn or winter)
+details: deep blue water branching between mountains; two long low bridges on many pillars with arches, the near one running diagonally; wooded round hill on the peninsula where they meet; white houses with red roofs on the shores; rocky blue-green mountains behind; pale shoreline edge
+fact: Do miradouro da Pedra Bela vê-se a albufeira da Caniçada entre as serras do Gerês.
+factpage: https://www.e-konomista.pt/canicada-geres/ - the Pedra Bela viewpoint looks over the reservoir and mountains
+autumn: yellow and orange patches among the pines, reflections on calm water
+winter: bare trees, mist over the water, grey or clear cold light
+spring: bright green slopes, high water
+
+== bom-jesus-outono | Bom Jesus do Monte, Braga
+page: https://www.visitportugal.com/pt-pt/content/santu%C3%A1rio-do-bom-jesus-do-monte
+photo: bom-jesus-outono.png - from the foot of the stairs looking up to the church (spring or summer)
+details: church at the top with two bell towers and a triangular pediment with a cross; zigzag stairway with white walls and dark granite edging; two tall spiral-ringed granite columns in the foreground; two small white chapels with pointed pyramid roofs left and right; clipped round green shrubs beside the upper stairs; broad straight granite flight in front
+fact: A escadaria tem 17 patamares, decorados com fontes e estátuas, até chegar à igreja.
+factpage: https://www.visitportugal.com/pt-pt/content/santu%C3%A1rio-do-bom-jesus-do-monte - 17 landings with symbolic fountains and statues
+autumn: trees yellow and russet, red creeper on the walls, leaves on the steps, clipped shrubs stay green
+winter: bare deciduous trees, mist, wet shiny stone
+spring: bright green, flowers in the gardens
+
+== arado-outono | Cascata do Arado, Gerês
+page: https://www.world-of-waterfalls.com/waterfalls/europe-cascata-do-arado/
+photo: arado-outono.png - the falls from the viewpoint, across the gorge (green season)
+details: small high fall at the top into a green pool; below it two falls split by a big rounded grey rock, the right one wide and vertical, the left one thin and slanting; grey granite gorge; mossy twisted oak in the left foreground; pines on the right; shrubs along the bottom
+fact: Depois das primeiras chuvas do outono, a cascata do Arado corre com mais força.
+factpage: https://www.e-konomista.pt/geres-no-outono/ - flow is stronger after the first autumn rains
+autumn: oaks and shrubs yellow and rust, more white water, wet dark rock, pines stay green
+winter: strong flow, bare oak branches, brown scrub
+spring: fresh green, full falls
+
+== albergaria-outono | Mata da Albergaria, Gerês
+page: https://clicksememorias.vmribeiro.net/2026/02/entre-historia-e-natureza-o-outono-na.html
+photo: albergaria-outono.png - autumn wood floor beside a stream (dated 9 Nov 2024); albergaria-outono-2.png - group of Roman milestones at Milha XXXII, small and hazy, from https://es.wikiloc.com/waypoints/Ce93DX/milha-xxxii
+details: thick carpet of orange-brown leaves; tall trunks with pale grey mottled bark; yellow and orange leaves on half-bare branches; small dark stream at the left; milestones are upright round grey granite pillars with carved letters, standing together beside the path; mossy trunks and rocks
+fact: Na Mata da Albergaria, a antiga estrada romana passa entre carvalhos centenários.
+factpage: https://www.e-konomista.pt/geres-no-outono/ - centuries-old oak wood crossed by the old Roman road
+autumn: orange leaf carpet, yellow and brown crowns, moss bright after rain
+winter: bare branches, brown leaves, green moss, grey sky (see https://assets.e-konomista.pt/uploads/2023/07/mata-albergaria1.jpg)
+spring: fresh green canopy, ferns, full stream

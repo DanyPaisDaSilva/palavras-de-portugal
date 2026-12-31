@@ -1,0 +1,79 @@
+== marinha | Praia da Marinha
+page: https://www.barcelo.com/guia-turismo/en/portugal/algarve/things-to-do/praia-da-marinha/
+photo: marinha.png - the double rock arch from the clifftop (summer); marinha-2.png - beach, cliffs and pointed sea stack from the western/upper path (summer)
+details: two rounded arches side by side in one golden-ochre rock arm that reaches from the cliff on the right into the sea; layered limestone; separate pointed stacks in the water on the left and front; turquoise-green shallows over dark blue; scrub on the clifftop; wooden rail path at bottom right
+fact: Da Marinha parte o Percurso dos Sete Vales Suspensos, um passeio de 6 km pelo alto das falésias.
+factpage: https://www.barcelo.com/guia-turismo/en/portugal/algarve/things-to-do/praia-da-marinha/ - 6 km Seven Hanging Valleys trail links Marinha to other beaches
+autumn: empty sand, no parasols, walkers in light jackets, lower warm sun, some clouds
+winter: rougher sea with more foam, grey skies, greener scrub, nobody swimming
+spring: green clifftops with wild flowers, walkers, few bathers
+
+== piedade-outono | Ponta da Piedade, Lagos
+page: https://www.e-konomista.pt/ponta-da-piedade/
+photo: piedade-outono.png - aerial view of the headland with the lighthouse (season not stated; clear light)
+details: jagged ochre-orange cliffs with stacks and an arch; small lighthouse house with red roof and short red-topped tower inside a white wall; metal mast beside it; car park and road on the left; sand paths and wooden walkway over low green-brown scrub; deep blue sea turning green by the rocks
+fact: O farol da Ponta da Piedade, no alto das falésias, foi construído em 1913.
+factpage: https://www.e-konomista.pt/ponta-da-piedade/ - lighthouse built in 1913, not open to visitors
+autumn: fewer cars and boats, softer low light, scrub greening after first rains
+winter: rough sea, clouds, green ground
+spring: flowers on the clifftop, bright green scrub
+
+== chamines-outono | Chaminés algarvias
+page: https://expatinportugal.substack.com/p/algarve-chimneys
+photo: chamines-outono.png - close view of a lace-like white chimney against blue sky; chamines-outono-2.png - round chimney on a tiled roof with hills behind (summer)
+details: white limewashed round shaft; pierced lace panel of scrolls and eight-petal flowers; projecting mouldings above and below; scalloped cap with a small ball on top; (photo 2) small slotted lantern, pointed finial, orange-brown curved roof tiles, white wall
+fact: Nas chaminés do Algarve manda o branco da cal, mas também há algumas ocres ou azuis.
+factpage: https://postal.pt/nacional/este-elemento-das-casas-do-algarve-traduz-as-posses-dos-donos/ - lime white dominates, some are ochre or blue
+autumn: smoke begins to rise on cool evenings, lower sun, clouds
+winter: fires lit, smoke, grey sky, wet tiles
+spring: blue sky, flowers, green hills
+
+== ria-formosa-outono | Ria Formosa
+page: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/ria-formosa-roteiro-aventura-tesouros-parque-natural
+photo: ria-formosa-outono.png - aerial view of sandbanks, channels and a white town (Fuseta by the look, not stated), summer; no close boats or birds visible
+details: wide pale sandbanks; turquoise-green channels winding between them; dark green salt marsh on the left; one small boat with a wake; low white town on the far shore; blue hills behind
+fact: Outubro e novembro são bons meses para ver aves migratórias de passagem pela Ria Formosa.
+factpage: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/ria-formosa-roteiro-aventura-tesouros-parque-natural - October and November are good for migrating birds
+autumn: migrating birds and flamingos in the shallows and salt pans, softer light, quiet beaches
+winter: many waders and flamingos, grey-blue water, empty islands
+spring: green marsh with flowers, nesting birds
+
+== cataplana-outono | Cataplana algarvia
+page: https://www.barcelo.com/guia-turismo/es/portugal/algarve/que-ver/platos-tipicos-del-algarve/
+photo: cataplana-outono.png - open copper pan with seafood seen from above (no lid visible; photo origin not stated)
+details: round copper pan with rolled copper rim; prawns with heads arranged like spokes; black-blue mussels with orange flesh; a few clams; red tomato sauce; clay dish with parsley and a lemon beside it on wood (the closed pan is two hinged domed halves)
+fact: Para misturar o que coze lá dentro, abana-se a cataplana sem a abrir.
+factpage: https://guide.michelin.com/pt/pt_PT/article/travel/cataplana-de-pescado-e-marisco-um-prato-tradicional-da-regiao-do-algarve - the pan is shaken to mix without opening it
+autumn: eaten indoors or on a sheltered terrace, warmer light, sweet potato in the pot
+winter: indoor table, steam, warm clothes
+spring: terrace table, fresh herbs, bright light
+
+== silves-outono | Castelo de Silves
+page: https://dicadeportugal.com/algarve/cidade-de-silves-no-algarve/
+photo: silves-outono.png - entrance gate and square tower seen from the forecourt (summer)
+details: red sandstone blocks; tall square tower on the right, lower wall in the middle, another wall on the left in shadow; square merlons with arrow slits; round arched gate in the middle wall; dark bronze statue with long sword in front of the tower; pale cobbled ground
+fact: À entrada do castelo, uma estátua de bronze recorda o rei D. Sancho I.
+factpage: https://dicadeportugal.com/algarve/cidade-de-silves-no-algarve/ - bronze statue of D. Sancho I at the castle (page does not say "at the entrance"; the photo shows it there)
+autumn: clouds, lower warm sun on the red stone, visitors in light jackets
+winter: wet darker red stone, grey sky
+spring: flowers and fresh green around the walls
+
+== medronho-outono | Medronhos de Monchique
+page: https://www.barlavento.pt/?p=378288
+photo: medronho-outono.png - open hand holding ripe medronhos (very polished image, possibly edited or generated: check before relying on it for fine detail)
+details: small round fruits with a grainy, bumpy skin; bright red, orange and yellow together; about marble to cherry size; tiny dark dot at one end of some; blurred brown-green background; no leaves shown
+fact: Em Monchique, apanham-se os medronhos de outubro a dezembro; a aguardente destila-se na primavera.
+factpage: https://www.portugalresident.com/the-spirit-of-economic-enterprise/ - harvest October to December, distilling March to May, Monchique main area
+autumn: red and yellow fruit and white flowers on the tree, people picking into baskets
+winter: fruit fermenting in vats, evergreen leaves
+spring: distilling in copper stills, new growth
+
+== sao-vicente-outono | Farol do Cabo de São Vicente
+page: https://www.viagensecaminhos.com/sagres-portugal/
+photo: sao-vicente-outono.png - aerial view from over the sea (cloudy; season not stated; site watermark)
+details: tall cliffed headland with a cave-like cleft; white walled compound with orange-red roofs; one round tower with red lantern dome; straight road leading inland with parked coaches; separate rock stack at front right; flat scrub plateau, teal sea with white surf
+fact: Em 1587, o corsário Francis Drake atacou o convento do cabo e destruiu a torre do farol.
+factpage: https://www.e-konomista.pt/cabo-sao-vicente/ - Drake attacked the convent in 1587 and destroyed the tower; rebuilt 1606
+autumn: grey-blue clouds, bigger surf, windy, visitors in jackets, red sunsets
+winter: storm waves, dark sky
+spring: yellow and white flowers on the clifftops

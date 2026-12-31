@@ -1,0 +1,80 @@
+== fonte-fria-outono | Fonte Fria, Mata do Buçaco
+page: https://rotadabairrada.pt/en/where-to-go/fonte-fria
+photo: fonte-fria-outono.png - autumn; seen from the foot of the stairs looking straight uphill
+details: central water channel falling in small cascades with a stone flight of steps on each side; the flights repeat upwards, narrowing into the distance; small round pool at the bottom between mossy rocks and two pale white stones; low stone walls with lichen and patterned panels, ending in square posts, with stone benches; dense trees and ivy-covered banks on both sides, orange leaves on the steps; wooden picnic table at the right
+fact: Na Fonte Fria juntam-se duas condutas de água da Mata, que seguem em ribeiro pelo Vale dos Fetos.
+factpage: https://rotadabairrada.pt/en/where-to-go/fonte-fria - says the forest's two main water channels meet there and form a stream through the Fern Valley
+autumn: fallen orange-brown leaves cover steps and ground, some yellow crowns among evergreens
+winter: bare branches on deciduous trees, fuller water, wet dark stone, moss, mist
+spring: fresh light-green leaves, ferns unfurling, clean steps, strong water
+
+== luso-outono | Fonte de São João, Luso
+page: https://rotadabairrada.pt/en/where-to-go/fonte-de-sao-joao
+photo: luso-outono.png - summer; people filling bottles at the spouts, seen from above and across the square; luso-outono-2.png - summer; the whole square from a higher terrace
+details: low semicircular pale granite fountain with a flat top and curved rim; row of small square windows between short stone pillars above thin metal spouts pouring water; many large clear plastic bottles on the wet ground, people bending to fill them; pale stone paving with a rectangular stone trough in front; white walls behind, big plane tree and black wrought-iron ornament in the foreground; in -2: glass pyramid skylight, café with "Casa de Chá" awning above
+fact: No largo do Luso, a água corre das bicas da Fonte de São João, mesmo ao lado da Capela de São João.
+factpage: https://rotadabairrada.pt/en/where-to-go/fonte-de-sao-joao - fountain in the village centre, with the 18th-century Capela de S. João Evangelista beside it
+autumn: plane trees turn yellow-brown and drop big leaves on the paving; jackets and jumpers, grey or soft light, wet stone
+winter: bare plane trees, coats, umbrellas, dark wet granite, fewer people
+spring: fresh green leaves, flowers in beds, light jackets
+
+== barra | Praia da Barra
+page: https://observador.pt/2025/02/25/mar-avancou-mais-de-30-metros-na-praia-da-barra/
+photo: barra.png - clear blue-sky day (month not stated); from a raised point at the north end of the beach, lighthouse at left, sand and water curving to the right
+details: very tall slim round lighthouse with alternating red and white horizontal bands; red dome and glazed lantern on a corbelled gallery; low white and cream buildings with tile roofs at its foot; wide pale sand beach with calm water curving on the right; long dark breakwater on the horizon at right
+fact: Com 62 metros de altura, o Farol da Barra ergue-se à entrada da Ria de Aveiro.
+factpage: https://www.dn.pt/opiniao-dn/entre-dois-faris - says the lighthouse is 62 m tall, at the entrance of the Ria de Aveiro
+autumn: greyer sky, rougher sea, empty sand, people in jackets walking
+winter: storm waves breaking over the breakwaters, spray, dark clouds, sand moved by the sea
+spring: bright changeable sky, dune plants in flower, a few walkers
+
+== barra-outono | Praia da Barra
+page: https://www.routard.com/fr/guide/europe/portugal/beira-litoral/aveiro/praia-da-barra
+photo: barra-outono.png - overcast day (season not stated); from the sandy boardwalk on the beach, lighthouse at right
+details: red and white banded lighthouse with dark lantern at right of centre; sandy walkway with short wooden posts joined by rope leading towards it; wide smooth empty sand at left; low apartment buildings with orange roofs below the tower; strip of water and flat far shore on the horizon; heavy grey clouds
+fact: O Farol da Barra começou a funcionar em 1893, num areal exposto aos temporais do Atlântico.
+factpage: https://lifecooler.com/artigo/atividades/farol-da-barra-de-aveiro/356832/ - says it dates from 1893, on sandy ground exposed to Atlantic storms, which needed protective groynes
+autumn: empty beach, grey heavy sky, wind, rougher sea, jackets
+winter: big waves, rain, sea spray, wet dark sand
+spring: blue gaps in the clouds, green dune plants and flowers
+
+== ria-outono | Moliceiros na Ria de Aveiro
+page: https://dicadeportugal.com/?p=15702
+photo: ria-outono.png - Canal Central with moliceiros and the house fronts, seen from a bridge looking along the canal (looks like early spring: bare trees); ria-outono-2.png - spring/summer, boats close up, from https://www.melhoresdestinos.com.br/aveiro-portugal.html
+details: moliceiros with very high curved prow, red, white, blue and black hulls with painted panels; straight wide canal with low white quay walls; row of 3-4 storey houses in white, cream, yellow and pink with orange tile roofs on the left bank; palm trees along the paved quay; large white building with arches at the far end; metal gangway to the boats at lower left
+fact: Cada moliceiro leva quatro painéis pintados à mão, dois à proa e dois à ré, muitos com humor.
+factpage: https://www.regiaodeaveiro.pt/regiaodeaveiro/uploads/writer_file/document/16512/guia_miniguias_barcomoliceiro_artefinal_digital_port.pdf - four hand-painted panels, two at bow and two at stern, many funny
+autumn: soft low light or mist on the water, grey skies, yellowing leaves on plane trees, palms stay green, passengers in jackets
+winter: bare trees, grey rainy sky, few passengers in coats
+spring: bright sky, new pale-green leaves, more boat trips
+
+== costa-nova-outono | Palheiros da Costa Nova
+page: https://www.queroviajarmais.com/aveiro-portugal-o-que-fazer-cidade/
+photo: costa-nova-outono.png - three striped fronts seen straight on (sunny, season not stated); costa-nova-outono-2.png - the seafront row with palm trees, from https://www.melhoresdestinos.com.br/aveiro-portugal.html
+details: vertical stripes, white alternating with one strong colour per house (blue, red, blue); pointed gable fronts with a broad edge band in the house colour; orange tile roofs; white-framed small windows with flower boxes and white door; in this photo a wooden bench, two small round shrubs and a lifebuoy sign; in -2 balconies, palm trees at left and patterned cobbled promenade
+fact: Os palheiros da Costa Nova eram armazéns de material de pesca, antes pintados de ocre vermelho e preto.
+factpage: https://www.theportugalnews.com/news/2026-01-16/the-palheiros-of-costa-nova/946203 - says they stored fishing gear and were originally painted red ochre and black
+autumn: quiet promenade, lower warm light or grey sky, jackets, empty flower boxes or late flowers; palms stay green
+winter: rain-wet paving, grey sky, wind in the palms, closed shutters
+spring: flowers in boxes and gardens, clear sky, people strolling
+
+== leitao-outono | Leitão da Bairrada
+page: https://www.deco.proteste.pt/familia-consumo/ferias-lazer/noticias/melhor-leitao-bairrada-roteiro-restaurantes
+photo: leitao-outono.png - serving dish seen from above (season not relevant); no sparkling wine in the photo
+details: rectangular-cut pieces with glossy reddish-brown crackling skin and pale meat; thin round golden potato crisps (not stick chips) heaped at the top; half orange slices at both sides; white oval dish on a beige woven cloth; serving fork and spoon across the dish; add a bottle and flute of espumante beside it
+fact: Na Bairrada, o leitão serve-se com batata às rodelas, salada com laranja e um espumante da região.
+factpage: https://postal.pt/vida-lazer/gastronomia/este-prato-tipico-e-uma-das-7-maravilhas-da-gastronomia-portuguesa-e-o-ingrediente-principal-deve-ser-escolhido-a-risca/ - lists thin fried potato rounds, lettuce and orange salad and local sparkling wine
+autumn: table by a window with vine leaves turned yellow and red, warmer indoor light
+winter: indoor table, fire or lamp light
+spring: outdoor table, fresh green vines
+
+== bucaco-outono | Palácio do Buçaco
+page: https://centerofportugal.com/poi/the-palace-of-bucaco
+photo: bucaco-outono.png - summer; from the formal garden facing the palace; bucaco-outono-2.png - summer; same side across the pond, from https://aportugueseaffair.com/bucaco-palace-hotel
+details: tall slender carved tower topped by a dark armillary sphere, right of centre; ornate projecting pavilion with big arched window and three ground arches; taller block with crenellations and a small round turret at its right corner; lower wing at left with red tile roofs; low clipped box hedges in curling patterns with sandy paths; forest rising at the right
+fact: O palácio, desenhado por Luigi Manini, inspira-se na Torre de Belém e no Mosteiro dos Jerónimos.
+factpage: https://centerofportugal.com/poi/the-palace-of-bucaco - designed by stage designer Luigi Manini, recreating Manueline works such as those two
+autumn: forest behind shows yellow, orange and brown among evergreens, fallen leaves on paths, mist; hedges stay green
+winter: grey sky, mist, bare deciduous trees, no roses
+spring: flowering beds and climbers, fresh green trees
+

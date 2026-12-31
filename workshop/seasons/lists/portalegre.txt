@@ -1,0 +1,11 @@
+- marvao-outono | Castelo de Marvão | summer fact: A vila fica a mais de 800 metros de altitude. D. Sancho II mandou aumentar o castelo em 1226.
+- alter-outono | Cavalos de Alter do Chão | summer fact: A coudelaria foi fundada em 1748, no reinado de D. João V. É a mais antiga de Portugal.
+- castelo-de-vide-outono | Castelo de Vide | new place, no fact yet
+- elvas-outono | Aqueduto da Amoreira, Elvas | summer fact: Tem 843 arcos e cerca de 8 quilómetros. A água só chegou à cidade por volta de 1620, quase um século depois.
+- sao-mamede-outono | Serra de São Mamede | summer fact: Com mais de 1000 metros, é a serra mais alta a sul do Tejo. Tem castanheiros, sobreiros, veados e javalis.
+- montado-outono | Sobreiros do Alto Alentejo | summer fact: A cortiça só se tira de nove em nove anos. Portugal produz cerca de metade da cortiça do mundo.
+- azeitona-outono | Apanha da azeitona, Campo Maior | new place, no fact yet
+- campo-maior | Festas do Povo, Campo Maior | CHECK ONLY: summer festival, for comparing the drawing
+- campo-maior | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- montado | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- sao-mamede | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

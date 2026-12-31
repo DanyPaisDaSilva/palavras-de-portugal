@@ -1,0 +1,75 @@
+== canoagem | Canoagem no Mondego
+page: https://godiscoverportugal.com/kayaking-mondego-river-coimbra-central-portugal/
+photo: canoagem.png - yellow two-seat canoe on the Mondego seen from just behind, looking down the valley (summer)
+details: yellow plastic sit-on-top canoe, two people one behind the other; red life jackets; double-bladed paddles with blue/black blades; white barrel tied at the stern; dark river with white foam; steep wooded green hills on both sides, pale sand bank on the right, deep blue sky
+
+== figueira-outono | Praia da Figueira da Foz
+page: https://www.vagamundos.pt/visitar-figueira-da-foz-roteiro/
+photo: figueira-outono.png - Torre do Relógio from the promenade, sand and Buarcos hill behind (summer light)
+details: one tall slim tower of pale pinkish-beige stone, rounded on the left and flat slab on the right; a single white clock with green hands at the very top of the higher slab; flag on a thin mast; row of small stone blocks up the face; small door at the base; very wide flat sand, sea at left, town and dark green hill at right; cobbled promenade with low balustrade
+fact: A alta Torre do Relógio marca a avenida à beira-mar, um bom passeio para os dias calmos de outono.
+factpage: same as photo page - the tower is a landmark on the seafront promenade
+autumn: lower grey-blue sky or low golden sun, almost empty sand, walkers in jackets
+winter: rough grey sea, rain clouds, wet empty promenade
+spring: clear light, first walkers, some flowers by the promenade
+
+== santa-clara-outono | Mosteiro de Santa Clara-a-Velha
+page: https://www.viagensecaminhos.com/coimbra-portugal/
+photo: santa-clara-outono.png - church side front and excavated cloister from above (grey day, looks like late autumn)
+details: long golden-stone Gothic church with red tile roof; one gabled bell-gable tower with a single open arch, left of centre; round rose window right of it; tall pointed double windows with buttresses; arched door at the foot of the tower; low ruined walls with square basin in the cloister in front; houses on the hill at left
+fact: A rainha Santa Isabel mandou fundar este mosteiro em 1314, mesmo junto ao rio Mondego.
+factpage: https://www.visitportugal.com/pt-pt/content/mosteiro-de-santa-clara-velha - commissioned in 1314 by Queen Isabel, on the river bank
+autumn: grey cloudy sky, mossy wet stones, orange and yellow trees on the hill
+winter: water and puddles in the ruins, bare trees, dark sky
+spring: bright green lawn, blue sky
+
+== canoagem-outono | Canoagem no Mondego
+page: https://ncultura.pt/livraria-do-mondego-a-biblioteca-mais-antiga-do-mundo
+photo: canoagem-outono.png - Livraria do Mondego rocks from the opposite bank (summer green; no autumn photo found)
+details: upright grey rock slabs like books on a shelf, three main ridges; shrubs between and at the foot; eucalyptus and scrub above; very still dark green river with reflections; lichen-covered rock in the foreground
+fact: Perto de Penacova, as rochas da Livraria do Mondego parecem livros arrumados numa estante.
+factpage: https://www.vagamundos.pt/visitar-penacova-roteiro-arista/ - rocks shaped by the river look like books standing on a shelf
+autumn: morning mist on the water, some yellow and brown riverside trees, brown grass; eucalyptus stays green
+winter: fuller muddy faster river, mist, bare riverside trees
+spring: fresh green, yellow flowers, full river
+
+== fado-coimbra-outono | Serenata de Coimbra
+page: https://www.rtp.pt/noticias/pais/canta-se-a-serenata-monumental-na-escadaria-da-se-de-coimbra_a1145085
+photo: fado-coimbra-outono.png - serenade on the Sé Velha doorway steps at night, from the square. fado-coimbra-outono-2.png - close view of capes at the autumn Latada serenade, from https://www.noticiasdecoimbra.pt/serenata-monumental-quando-na-cidade-se-fez-silencio-para-ouvir-coimbra/
+details: night; Romanesque stone doorway with carved columns and arches; musicians seated with pear-shaped Portuguese guitars; singers standing behind; all in black capes, white shirt collars barely visible; dense crowd of heads below; blue and warm floodlights on the stone
+fact: No outono, a Festa das Latas abre com uma serenata para receber os novos estudantes.
+factpage: https://ucpages.uc.pt/en/uc-news/articles/latada-festival-kicks-off-today-with-the-traditional-serenade - Latada starts with a fado serenade around 30 September
+autumn: Latada serenade: capes closed against the cool night, sometimes rain
+winter: cold nights, few outdoor serenades, capes wrapped tight
+spring: May Queima das Fitas serenade, mild night, big crowd
+
+== veados-outono | Veados da Serra da Lousã
+page: https://www.aldeiasdoxisto.com/en/events/observing-the-deer-mating-season/
+photo: veados-outono.png - red deer stag standing in dry grass (event page for the brama at Aigra Nova; looks like early autumn)
+details: stag seen side-on with head turned right; large branched antlers with several points; reddish-brown body, darker shaggy neck, pale muzzle ring and belly; tall straw-coloured grass; low green and rusty scrub
+fact: No outono é a brama: os veados machos bramam na serra para atrair as fêmeas e afastar rivais.
+factpage: same as photo page - brama in September and October, males roar to attract females and drive off rivals
+autumn: roaring stags, fights, golden grass, mist at dawn and dusk
+winter: thicker grey-brown coat, cold grey hills
+spring: antlers shed and regrowing, green grass, calves born late spring
+
+== coimbra-outono | Coimbra
+page: https://www.viagensecaminhos.com/coimbra-portugal/
+photo: coimbra-outono.png - University hill from the far bank of the Mondego beside the Santa Clara bridge (spring; a man sits in the foreground, leave him out)
+details: hill packed with white, cream and yellow houses with orange roofs; long university building on top with one square clock tower; low green-grey bridge with several shallow arches crossing to the right; stone river wall; calm river with reflections; trees at far right
+fact: A universidade de Coimbra nasceu em 1290 e todos os outonos a cidade recebe novos estudantes.
+factpage: same as photo page - university founded 1290 (autumn arrival of students supported by the UC Latada page)
+autumn: yellow and orange trees on the banks, soft low light, students in black capes
+winter: grey sky, higher brown river, bare trees
+spring: blue sky, green trees
+
+== lousa-outono | Aldeias do xisto, Lousã
+page: https://www.aldeiasdoxisto.com/en/villages/lousa/talasnal/
+photo: lousa-outono.png - Talasnal seen from across the valley (late spring or summer, cloudy)
+details: compact cluster of brown-ochre schist houses low on a steep slope; dark roofs, few pale walls; small green meadow at left of the village; dense forest all round and above; bare brown clearing at right; grey heavy sky
+fact: No Talasnal fazem-se os talasnicos, bolinhos de mel e castanha que sabem a outono.
+factpage: same as photo page - Talasnicos are honey and chestnut cakes
+autumn: chestnuts and oaks yellow and brown, ferns rust, chimney smoke, mist
+winter: smoke, bare deciduous trees, fog, Christmas decorations
+spring: bright green, small flowers on walls
+

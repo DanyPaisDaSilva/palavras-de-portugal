@@ -1,0 +1,11 @@
+- porto-santo | Praia do Porto Santo | SUMMER picture (light, trees and people of July/August); no fact yet
+- santana-outono | Casas de Santana | summer fact: São casas em triângulo, cobertas de palha. Tornaram-se uma das imagens da Madeira.
+- cestos-outono | Carros de cesto do Monte | summer fact: Desde meados do século XIX que dois carreiros empurram cada cesto pela ladeira do Monte abaixo.
+- sao-tiago-outono | Forte de São Tiago, Funchal | summer fact: Ficou pronto em 1614 para defender o lado nascente da cidade. Depois até foi museu de arte.
+- porto-santo-outono | Praia do Porto Santo | returns from the new summer level above, needs another fact
+- levada-outono | Levadas da Madeira | summer fact: Levam a água da serra até aos campos desde o século XV. Ao todo, são mais de 2 mil quilómetros.
+- arieiro-outono | Pico do Arieiro | summer fact: Com 1818 metros, é o terceiro pico mais alto da Madeira. Um trilho com túneis liga-o ao Pico Ruivo.
+- fanal-outono | Floresta do Fanal | new place, no fact yet
+- arieiro | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- cestos | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- levada | OLD: summer picture drawn without a photo, compare it (see DRAW.md)

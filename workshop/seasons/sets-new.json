@@ -1,0 +1,1814 @@
+{
+ "barra": [
+  {
+   "letters": "EMPATAR",
+   "grid": "AAADDE AADDDE AACEEE BCCFFF BCCFGG BBBFGG",
+   "hints": "para área arte tema parte matar etapa preta prata marta trama empatar"
+  },
+  {
+   "letters": "TEORICA",
+   "grid": "CCCAAA CBBBAA CDBBAA DDEFGG DDEFGG EEEFFF",
+   "hints": "arte tiro cair rico certo certa corte troca terça tocar ética citar teórica"
+  }
+ ],
+ "canoagem": [
+  {
+   "letters": "APONTAR",
+   "grid": "EEEFFF DEEGGF DDAGGF DDAAAB CCAAAB CCCBBB",
+   "hints": "para nota ator rota porta torna ponta prata prato parto notar tropa apontar"
+  },
+  {
+   "letters": "TORCIDA",
+   "grid": "EEECCC EEDCBB GGDCBB GDDDAB GFFAAA FFFAAA",
+   "hints": "toda tiro cair dito rádio troca tocar ácido corda citar caído odiar torcida"
+  }
+ ],
+ "praia-nazare": [
+  {
+   "letters": "PASSEIO",
+   "grid": "DDCCCB DDECBB FEEGBB FFEGAA HFGGAA HHHAAA",
+   "hints": "isso essa após pois sopa seio sapo posse passeio"
+  },
+  {
+   "letters": "CARATER",
+   "grid": "CDDDEE CCCDEE HBBFFF HHBBFA HGBAAA GGGAAA",
+   "hints": "cara área arte raça taça crer reta acre rara terra certa carta terça caráter"
+  }
+ ],
+ "pego": [
+  {
+   "letters": "ESCUTAR",
+   "grid": "FFFCCC EFFCBB EEECBB GEDDAB GGDAAA GDDAAA",
+   "hints": "três usar arte trás estar certa terça césar secar cesta turca escutar"
+  },
+  {
+   "letters": "COLEIRA",
+   "grid": "BBBAAA BBEDAA EEEDAA FEDDDC FFGGCC FFGGCC",
+   "hints": "real cair rico leão claro calor lição colar loira coral licor loiça coleira"
+  }
+ ],
+ "marinha": [
+  {
+   "letters": "OCULTAR",
+   "grid": "DDDBBB DGGGBB DEGCCC EEECCA FEFAAA FFFAAA",
+   "hints": "alto luta auto caro outra claro autor troca tocar lutar calor louca ocultar"
+  },
+  {
+   "letters": "IMORTAL",
+   "grid": "BBBAAA BCCCAA BDCCAA DDDEEF DGEEEF GGGFFF",
+   "hints": "amor alto maio irmã maior irmão tomar moral ótima morta ritmo loira imortal"
+  }
+ ],
+ "porto-santo": [
+  {
+   "letters": "ESCAPAR",
+   "grid": "BBCCCD BBBCCD GGGDDD GFEEAA FFEEAA FFEAAA",
+   "hints": "para cara área peça praça casar césar perca persa secar pesar escapar"
+  },
+  {
+   "letters": "ADENTRO",
+   "grid": "DDEBBB DDEEBB DCCEEG AACCGG AACFFG AAAFFF",
+   "hints": "onde toda arte nota então tarde norte torna renda aonde notar ronda adentro"
+  }
+ ],
+ "biscoitos": [
+  {
+   "letters": "ROBUSTA",
+   "grid": "AAABBB AAABBC ADDDCC EDGDCC EEGFFF EEGGFF",
+   "hints": "usar obra trás auto outra autor sabor bruto botar astro robusta"
+  },
+  {
+   "letters": "MATADOR",
+   "grid": "DDEEFF DDEFFG CDEEFG CCCAGG CBBAAA BBBAAA",
+   "hints": "toda amor data mata tomar matar morta drama marta trama matador"
+  }
+ ],
+ "pedras-salgadas": [
+  {
+   "letters": "TERMINO",
+   "grid": "HGFFFE HGGGFE HHDDEE AADDCC AAABBC AABBBC",
+   "hints": "nome meio tiro trem neto mito trio item teor noite morte norte ontem término"
+  },
+  {
+   "letters": "ACEITAR",
+   "grid": "AACCCD AAACDD AAHHDE GGGHEE GBBHFE BBBFFF",
+   "hints": "cara área arte cair tira rica cria raça taça certa carta terça areia aceitar"
+  }
+ ],
+ "azibo": [
+  {
+   "letters": "CASEIRO",
+   "grid": "FEEECC FFGEDC FGGGDC AAHHDD AAHHBB AAABBB",
+   "hints": "sair cair rosa rico raio rica caro cria arco coisa sério crise césar caseiro"
+  },
+  {
+   "letters": "TALENTO",
+   "grid": "GHHAAA GGHHAA GEFFAA EEFCCC EDFBBC DDDBBB",
+   "hints": "alto nota nela tela leão neto teto anel ante então tanto total lento talento"
+  }
+ ],
+ "loriga": [
+  {
+   "letters": "ENCOSTA",
+   "grid": "CEEEBB CCEBBB CDDHHH AADGGH AADGFF AAAGFF",
+   "hints": "nota cena neto toca ante cota sena tona cano então conta nesta costa encosta"
+  },
+  {
+   "letters": "COMBATE",
+   "grid": "AAADGG AADDEG AADEEG CCCFEH BBCFFH BBBFHH",
+   "hints": "boca tema cabo mato toma meta toca moça coma batom combate"
+  }
+ ],
+ "ecopista": [
+  {
+   "letters": "MOCHILA",
+   "grid": "CCCAAA CDDDAA CEDDAA BEEFFG BEEFFG BBBFGG",
+   "hints": "maio cima ilha chão clima lição milho macho limão loiça mochila"
+  },
+  {
+   "letters": "ORIUNDA",
+   "grid": "BBBGGG BBFFFG CCFAAA CCFAAA CDDEEA DDDEEE",
+   "hints": "raio onda dura dona união rádio áudio odiar ronda oriunda"
+  }
+ ],
+ "lagar-outono": [
+  {
+   "letters": "ACORDEAO",
+   "grid": "BBBCAAA BBCCAAA BFGCCAA FFGGEEE DFGIIIE DHHHIJE DDDHJJJ",
+   "hints": "cada cara área ação cedo doce caro raça coroa corda credo acordo reação oração recado acordeão"
+  },
+  {
+   "letters": "COMPARAR",
+   "grid": "FGGGEEE FFGIEED CFCIIDD CCCIHDD AAABHHH AAABBJJ AABBBJJ",
+   "hints": "para cara amor ação copa cama capa mapa março campo carro parar marca praça compra marcar comparar"
+  }
+ ],
+ "chaves-outono": [
+  {
+   "letters": "MEDIEVAL",
+   "grid": "AAABBJJ AABBBJJ AAABCII DDCCCIH DDFFCIH DEEFGHH EEEFGGG",
+   "hints": "vida além dela vale leva meia vila lima média ideal email deviam medieval"
+  },
+  {
+   "letters": "CAMINHAR",
+   "grid": "BBBDDEE CBBDEEE CBDDJJJ CCCIIIJ GGHHIAA GHHFAAA GFFFAAA",
+   "hints": "cara acha cima irmã cama cair arma rica minha manhã acima chama china marca chamar rainha marcha caminhar"
+  }
+ ],
+ "mateus-outono": [
+  {
+   "letters": "MORDOMIA",
+   "grid": "FFGGGJJ EFFGHHJ EEEHHIJ EDDDIII CDDBAAA CCBBBAA CCBBAAA",
+   "hints": "amor maio modo irmã raio ódio mora moda maior irmão rádio odiar marido mordomia"
+  },
+  {
+   "letters": "INFORMAR",
+   "grid": "BBIIAAA BBHIAAA BBHIAJA DDHHJJJ CDDGGGF CCDEEGF CCEEEFF",
+   "hints": "fora amor maio irmã frio raio mora fria forma maior irmão morar norma firma formar informar"
+  }
+ ],
+ "fisgas-outono": [
+  {
+   "letters": "VIBRANTE",
+   "grid": "AAAHHHJ AAAGHJJ AAFGGIJ FFFGIII EEDDBBB EEDCCCB EDDCCBB",
+   "hints": "arte tira anti vira nave reta beta ante bater vinte verba evitar enviar vibrante"
+  },
+  {
+   "letters": "RADIACAO",
+   "grid": "IIIJAAA HHIJAAA HGJJDAA HGBBDDD EGGBBDC EEFBBCC EEFFFCC",
+   "hints": "cada cara ação cair rico raio rica caro rádio ácido corda caído odiar criado criada adição radiação"
+  }
+ ],
+ "vindima-outono": [
+  {
+   "letters": "COLHEITA",
+   "grid": "BBCCDDD BBCCCDD BBHHGGG IHHFFFG IIJJFAA EIEJAAA EEEJAAA",
+   "hints": "alto ilha chão tela leão toca cola cela hotel cheio cheia lição ética chato aceito colheita"
+  },
+  {
+   "letters": "CONTAGEM",
+   "grid": "AABBBEE AAABBEE AAACBEF JJCCCFF IJJCGFD IHHHGDD IIHGGDD",
+   "hints": "nome tema nota cena mato toma gato meta então conta ontem monte canto cento menção contagem"
+  }
+ ],
+ "bisalhaes-outono": [
+  {
+   "letters": "CERAMICA",
+   "grid": "HHEEEJJ HIEEGJJ HIFGGCC IIFFGCC AAFDBBC AAADDBB AAADDBB",
+   "hints": "cara área cima irmã cama meia cair arma cerca acima crime marca areia caçar acerca cerâmica"
+  },
+  {
+   "letters": "REDENCAO",
+   "grid": "AAAHHII AAAGHHI AAGGEJI CCGEEJJ BCCEEJD BBCFDDD BBBFFFD",
+   "hints": "onde cedo cena doce onda caro dona roda carne renda aonde aéreo corda conde doença recado redenção"
+  }
+ ],
+ "douro-outono": [
+  {
+   "letters": "DEGUSTAR",
+   "grid": "GGEEJJJ GHEEEIJ GHFIIID HHFFFDD AAABBDD AAABBCC AABBCCC",
+   "hints": "três duas usar arte trás grau dura reta estar tarde adeus deusa grade detrás degustar"
+  },
+  {
+   "letters": "OPERACAO",
+   "grid": "AAACBBB AAACBBB AACCCDD EEIIIDD EEEIGDF JJHGGGF JJHHHFF",
+   "hints": "para cara área ação copa peça capa caro corpo época preço praça opção coroa reação oração porção operação"
+  }
+ ],
+ "braganca-outono": [
+  {
+   "letters": "CASTELAO",
+   "grid": "CCCEEEH CFIEEHH CFIIIJH FFGGJJJ DGGBAAA DDBBBAA DDBBAAA",
+   "hints": "alto ação sala alta tela leão cala toca costa casal salão acaso lesão atlas escola castelão"
+  },
+  {
+   "letters": "EXTRACAO",
+   "grid": "EEEIAAA EEIIAAA HJJIABA HHJJBBB HGGGBCB DDGFFCC DDDFFCC",
+   "hints": "cara área ação arte caro raça toca ator certo certa corte carta troca terça cartão reação acerto extração"
+  }
+ ],
+ "mirandela-outono": [
+  {
+   "letters": "OLIVEIRA",
+   "grid": "JJDDDCC JBBDDCC JBBFFFC IBBFGGG IIAAAEG HIAAAEE HHHAAEE",
+   "hints": "real vale veio leva vila alvo leão raio levar livre valor verão valer loira vieira alívio oliveira"
+  },
+  {
+   "letters": "CARTORIO",
+   "grid": "EEEDHHH EEDDJHI GGDDJII GAAAJJI GAAACCB FAACCBB FFFCBBB",
+   "hints": "oito tiro cair rico tira raio rica caro carro tirar criar troca tocar coroa cortar trocar cartório"
+  }
+ ],
+ "castanhas-outono": [
+  {
+   "letters": "FOGUEIRA",
+   "grid": "GGJJICC FGJIICC FGJIDCD FFHHDDD EHHBAAA EEBBBAA EEBBAAA",
+   "hints": "fora frio raio grau guia agir fria fuga fugir fúria feira região fogueira"
+  },
+  {
+   "letters": "LEOPARDO",
+   "grid": "CCDDBBB CCDJBBB CDDJEEE HIIJJEE HHIFFAA HGIFAAA GGGFAAA",
+   "hints": "pelo pela lado dela real leão óleo roda poder perda padre pedra dólar apelo perdão leopardo"
+  }
+ ],
+ "azibo-outono": [
+  {
+   "letters": "OBSERVAR",
+   "grid": "CCCDFFF CCDDHHF BBDDHGG BBBIHGG ABAIIEE AAAIJJE AAAJJEE",
+   "hints": "base obra erro rosa raro voar erva vaso saber verão sabor bravo verbo verba versão árvore observar"
+  },
+  {
+   "letters": "NOVIDADE",
+   "grid": "AAAEEBB AAAEEBB AAFEDBB GFFHDDD GGFHHDC GIIJHCC IIJJJCC",
+   "hints": "onde vida nova veio dado nove onda dona vídeo idade venda aonde navio vinda devido novidade"
+  }
+ ],
+ "pauliteiros-outono": [
+  {
+   "letters": "HARMONIA",
+   "grid": "EEBBDDD EEEBDDC JBBBFCC JJIFFCC JIIIFAA HHHGAAA HGGGAAA",
+   "hints": "hora amor maio irmã arma raio mora amar minha maior manhã irmão honra norma rainha romana harmonia"
+  },
+  {
+   "letters": "INTEGRAR",
+   "grid": "IHHHBBB IHGGGBB IIJGFFB JJJEEFF AAEECDD AAAECCD AAACCDD",
+   "hints": "arte tira anti agir reta gira ante neta terra tirar negra gerar negar tigre entrar gritar reagir integrar"
+  }
+ ],
+ "douro-internacional-outono": [
+  {
+   "letters": "PENHASCO",
+   "grid": "BBDDDJJ BBDEDJJ BBCEEEI CCCFEII AACFFHI AAAFGHH AAAGGGH",
+   "hints": "após pena copa cena chão peça sopa pano época senão senha censo penha pensão penhasco"
+  },
+  {
+   "letters": "MANTEIGA",
+   "grid": "JJJBBEE JIBBBEE GIIIBEC GGHHCCC GFHHCAA FFDDAAA FDDDAAA",
+   "hints": "tema meia mata anti meta maia mina ante magia mania amiga antiga manteiga"
+  }
+ ],
+ "rio-de-onor-outono": [
+  {
+   "letters": "CALMARIA",
+   "grid": "AAAFGGG AAAFFFG AACCIII DCCCIJJ DDEHBJJ DDEHBBB EEEHHBB",
+   "hints": "cara cima irmã cama alma lima cair arma acima marca clima clara calar câmara racial calmaria"
+  },
+  {
+   "letters": "OPERANDO",
+   "grid": "CBBBAAA CBBBAAA CCCGFAA HGGGFFF HHIEEDD HJIIEED JJJIEDD",
+   "hints": "onde pena dono onda dona roda dano pano poder perda padre pedra renda aonde perdão operando"
+  }
+ ],
+ "guarda-outono": [
+  {
+   "letters": "CATEDRAL",
+   "grid": "IIIDAAA EEIDAAA EEDDDAA HEJJCCC HHJJCCB HGFFFBB GGGFBBB",
+   "hints": "cada cara área dela real arte data alta tarde certa carta terça clara letra alerta cartel catedral"
+  },
+  {
+   "letters": "INFORMAL",
+   "grid": "AAAEEFF AAAEEEF AACHGGF CCCHHGG BBCDHII BBDDJII BBDDJJJ",
+   "hints": "fora amor maio irmã frio lima raio mora forma maior final irmão moral loira normal formal filmar informal"
+  }
+ ],
+ "cao-outono": [
+  {
+   "letters": "GUARDIAO",
+   "grid": "DDIIIHH DDIIHHG DEFFHGG EEEFFGG AAEFBCC AAABBCC AAABBBC",
+   "hints": "agora rádio áudio droga gorda odiar águia guarda dragão guardião"
+  },
+  {
+   "letters": "PREGADOR",
+   "grid": "EEHHIII EEHHIBI EDDHBBB DDGGGBB DCFGGAA CCFFAAA CCFFAAA",
+   "hints": "poder pegar redor perda padre pedra droga gerar grade gorda perdão operar pregador"
+  }
+ ],
+ "queijo-outono": [
+  {
+   "letters": "DIGESTAO",
+   "grid": "AAAEDDD AAAEDCD AAEEECC FFHHHCC FFHHIBB FGGIIBB GGGIIBB",
+   "hints": "dieta gesto estão desta gosta disto odeia gestão digestão"
+  },
+  {
+   "letters": "LECIONAR",
+   "grid": "DDDCAAA DDCCAAA HHCCEAA HHHEEEF BBIEFFF BBIIFGG BBIIGGG",
+   "hints": "claro reino carne calor lance lição colar loira ícone coral colina lecionar"
+  }
+ ],
+ "loriga-outono": [
+  {
+   "letters": "LENTIDAO",
+   "grid": "CBBBAAA CBBBAAA CCCIHAA DDIIHHH DDIIHGG DEEFFGG EEEFFFG",
+   "hints": "então noite linda lindo aonde lenda ideal dieta lento delta diante latino lentidão"
+  },
+  {
+   "letters": "PELICANO",
+   "grid": "IIGGFFF IIGGFEF IHHGEEE HHHDDDE CCCDDAA CBBBAAA CBBBAAA",
+   "hints": "plano época palco penal cópia lance pleno lição plena piano pânico painel colina pelicano"
+  }
+ ],
+ "almeida-outono": [
+  {
+   "letters": "MARECHAL",
+   "grid": "CCIIAAA CCIIAAA CCFFBAA GGGFBBB GGDFFBB DDDHEEE DDHHHEE",
+   "hints": "além cara área real acha chama marca achar clara calar alemã chamar marcha charme alarme calhar marechal"
+  },
+  {
+   "letters": "FAVORITA",
+   "grid": "FFBBBAA FFBBAAA EFGBAAA EGGGIII EEEGHHI CCCDDHI CCDDDHH",
+   "hints": "favor raiva avião votar frota ativo fator trava ativar favorita"
+  }
+ ],
+ "zezere-outono": [
+  {
+   "letters": "PASTORAL",
+   "grid": "CCCGGBB CCGGGBB CHAAABB HHAAAEE HDAIAEE DDDIFFE DDIIFFF",
+   "hints": "para após alto sala alta atrás porta solar salão prata prato portal pastor postar soltar sapato patrão pastoral"
+  },
+  {
+   "letters": "ATRIBUEM",
+   "grid": "FFFGAAA FFGGAAA IIHGGAA IIHHHBB DIHEBBB DDEECBC DDEECCC",
+   "hints": "muita bater turma teria abriu beira bateu teriam atribuem"
+  }
+ ],
+ "faias-outono": [
+  {
+   "letters": "FLORESTA",
+   "grid": "EDDDAAA EDDDAAA EEEIIAA GGGIIHH GGBCHHF BBBCCFF BBCCCFF",
+   "hints": "três fora real fato alto estar forte festa sorte setor frase oferta relato soltar sertão floresta"
+  },
+  {
+   "letters": "MATERIAL",
+   "grid": "EBBBAAA EEBBAAA EEFBCAA GFFFCCC GGFDCIC HGGDDII HHHDDDI",
+   "hints": "além área real arte alta matar letra areia metal email alemã alerta alarme teriam material"
+  }
+ ],
+ "viseu-outono": [
+  {
+   "letters": "ESPIRITO",
+   "grid": "EEFFAAA EEEFAAA CCGFJAA CCGGJJJ CBGHIID BBHHIDD BBBHIDD",
+   "hints": "três tipo pois site isto pior tiro trio perto sério sorte preto setor sítio repito espírito"
+  },
+  {
+   "letters": "MELHORAR",
+   "grid": "EJJJCCC EEJICCB EEIIBBB GGIHHBB FGGHHAA FFDDAAA FDDDAAA",
+   "hints": "além hora amor real erro leão mora ramo olhar moral morar rolar melhor orelha melhorar"
+  }
+ ],
+ "dao-outono": [
+  {
+   "letters": "PRODUCAO",
+   "grid": "DDHHAAA DDHHAAA EDHICAA EEIICCC EEIICBB GGGFFBB GGFFFBB",
+   "hints": "pouco corpo roupa opção pouca coroa corda porco couro prado acordo ocupar porção produção"
+  },
+  {
+   "letters": "AMOLECER",
+   "grid": "DDEEEII DDDEEII CCBBBHI CCBBHHH CAABHFF AAAGGGF AAAGGFF",
+   "hints": "claro março comer moral calor recém aéreo colar creme coral mereço amolecer"
+  }
+ ],
+ "ucanha-outono": [
+  {
+   "letters": "PECULIAR",
+   "grid": "FFGGIII FGGHBII FFGHBBB EEHHHBB EECCAAA EDDCAAA DDDCCAA",
+   "hints": "perca cruel pular pilar liceu culpa parei culpar peculiar"
+  },
+  {
+   "letters": "NOGUEIRA",
+   "grid": "DDDEAAA DDEEAAA FEEIIAA FFIIIBB FFHHCBB GGHHCBB GGGHCCC",
+   "hints": "união reino negro negra negar gerou negou região nogueira"
+  }
+ ],
+ "macas-outono": [
+  {
+   "letters": "MACIEIRA",
+   "grid": "BBBCAAA BBBCAAA DDCCCAA DDEEEHH DFGEEHH FFGGIIH FFGGIII",
+   "hints": "acima crime marca areia ceará iriam criei caíram macieira"
+  },
+  {
+   "letters": "EXPORTAR",
+   "grid": "BBEEECC BBEEFCC BBFFFDC HHHFDDD GHHIDAA GGIIAAA GGIIAAA",
+   "hints": "parte terra perto porta preto preta extra torre prato poeta operar aperto exportar"
+  }
+ ],
+ "ecopista-outono": [
+  {
+   "letters": "INSPETOR",
+   "grid": "AAABEEE AABBBEF AAABBEF HGGGFFF HGGDDCC HHIDDDC IIIDCCC",
+   "hints": "três tipo pois site isto noite norte perto sério sorte preto sentir treino inseto pintor inspetor"
+  },
+  {
+   "letters": "ROBOTICA",
+   "grid": "AAADFFF AAADDDF AAEDEGF BBEEEGG BBCIGGH BBCIIHH CCCIIHH",
+   "hints": "troca tocar braço coroa barco cobra botão tribo citar troco órbita robótica"
+  }
+ ],
+ "remedios-outono": [
+  {
+   "letters": "CALVARIO",
+   "grid": "BBDDAAA BBBDAAA CBDDDAA CCEEEFF CCCEEFF GGGIIHF GGIIHHH",
+   "hints": "cara ação vila alvo cair claro valor clara calor raiva avião cavalo carvão racial calvário"
+  },
+  {
+   "letters": "PROTECAO",
+   "grid": "AAACCCD AAACCDD ABACDDD BBBHHGG BBFHHGG EEFFIIG EEEFFII",
+   "hints": "copa arte peça caro topo parte certo corpo perto porto época pacote portão porção acerto aperto proteção"
+  }
+ ],
+ "pena-aldeia-outono": [
+  {
+   "letters": "REGIONAL",
+   "grid": "HHCCCDD GHHCCDD GGICDDF GGIIIFF AAABFFE AABBBEE AAABBEE",
+   "hints": "algo real liga nela leão geral longe longa reino negro ligar região glória legião genial regional"
+  },
+  {
+   "letters": "PALHEIRO",
+   "grid": "AAAIIIB AAAIBBB AAEIHBB CCEEHHH CCEEHGG CDDFFFG DDDFFGG",
+   "hints": "pirão olhar herói loira apelo ópera pilar hélio poeira orelha palheiro"
+  }
+ ],
+ "figueira-outono": [
+  {
+   "letters": "DESCANSO",
+   "grid": "DEEEHHH DDDEHII CCDEIIB CCFFBBB ACAFGBB AAAFGJJ AAAGGJJ",
+   "hints": "onde essa cedo cena doce onda dona dano nossa nessa aonde senão senso censo doença senado descanso"
+  },
+  {
+   "letters": "RECLAMAR",
+   "grid": "GGGHCCC JJGHCBB JIHHCBB JIIIFBB EEFFFAA EDDDAAA EEDDAAA",
+   "hints": "além cara área real cama alma arma amar marca clara calar alemã marcar alarme reclamar"
+  }
+ ],
+ "santa-clara-outono": [
+  {
+   "letters": "APOSENTO",
+   "grid": "BIIIAAA BBIIAAA BBBFDAA HHFFDDD HHFFDCC HGGEECC GGGEEEC",
+   "hints": "então ponto nesta santo ponte ponta senão poeta tensão pensão aposento"
+  },
+  {
+   "letters": "FORMATAR",
+   "grid": "GGGIHHH GFGIIHH FFFIIBB FEEEBBB DDECAAB DDECAAA DCCCAAA",
+   "hints": "forma tomar matar morta morar frota fator marta trama formar formatar"
+  }
+ ],
+ "canoagem-outono": [
+  {
+   "letters": "PRATICAR",
+   "grid": "FFIIHHH FFIIIHH FEECBBB EECCCBB EDGCABA DDGGAAA DDGGAAA",
+   "hints": "parar tirar criar praia carta praça prata citar trair partir atrair pátria atirar praticar"
+  },
+  {
+   "letters": "CAUTELAR",
+   "grid": "BBEEEGG BBBEFGG BCCEFGH CCCFFFH AADDHHH AAADIII AAADDII",
+   "hints": "atual certa carta terça clara lutar letra atuar calar cruel altura alerta cartel cautelar"
+  }
+ ],
+ "fado-coimbra-outono": [
+  {
+   "letters": "CANTORIA",
+   "grid": "AABBBDD AAABBDD AAABEED IIIFFEE HHIGFFE HHIGFCC HGGGCCC",
+   "hints": "conta carta torna troca tocar canto nação notar citar cinto contra contar cartão cantar cantoria"
+  },
+  {
+   "letters": "MULTIDAO",
+   "grid": "EEFFGGG EEEFFGG CDDDFII CCCDIII AACDHBB AAAHHBB AAAHHBB",
+   "hints": "muito muita ótima áudio limão latim matou última último adulto multidão"
+  }
+ ],
+ "veados-outono": [
+  {
+   "letters": "ESPANTAR",
+   "grid": "AAABBBC AAABBCC AADBCCC DDDEEII DDEEEHI FFGGGHI FFFGGHH",
+   "hints": "para três área pena arte parte estar atrás nesta santa etapa apenas apesar pensar sentar espantar"
+  },
+  {
+   "letters": "ELUCIDAR",
+   "grid": "AAAFFFG AAAFGGG CAAFIIG CCCHHII CDEHHIB DDEEHBB DDEEBBB",
+   "hints": "líder lidar ideal cruel liceu cuida cuide cuidar educar elucidar"
+  }
+ ],
+ "coimbra-outono": [
+  {
+   "letters": "MESTRADO",
+   "grid": "HHFFEEE HGFFFEE HGGDDII GGDDDII CCCBDAA CCBBAAA CBBBAAA",
+   "hints": "três toda amor medo arte estar tarde morte ordem tomar sorte demora sertão detrás mestrado"
+  },
+  {
+   "letters": "OPORTUNA",
+   "grid": "FEEECCC FFFECBB FGGECBB GGDDDBB GHHDDAA IIHHAAA IIIHAAA",
+   "hints": "outro outra ponto porto porta autor torna roupa torno ponta pronto pronta portão oportuna"
+  }
+ ],
+ "lousa-outono": [
+  {
+   "letters": "ENCOSTAR",
+   "grid": "HHHIIDD GGHIIDD GGFFDDE GFFFEEE AACCCEB AAACBBB AAACCBB",
+   "hints": "três arte trás nota cena então estar conta certo norte nesta contra centro contar cantor tensão sentar encostar"
+  },
+  {
+   "letters": "PLENARIO",
+   "grid": "IIDDCCC IIDDDCC IGFFFEE GGFFEEE HGGBAAA HHBBAAA HHBBBAA",
+   "hints": "pirão plano reino penal perna pleno plena loira piano apelo painel poeira plenário"
+  }
+ ],
+ "batalha-outono": [
+  {
+   "letters": "GLORIOSA",
+   "grid": "BBBCAAA BBCCAAA BCCDDAA EEEDDDF JEEHHHF JJIHGFF JIIIGGG",
+   "hints": "algo sair logo liga solo rosa raio agir ligar solar órgão largo loira sigla glória gloriosa"
+  },
+  {
+   "letters": "PARCERIA",
+   "grid": "EDDDBBB EEDCCCB EEDCCBB FFFJJGG AAFIJJG AAAIIHG AAAIHHH",
+   "hints": "para cara área peça cair capa rica cria parar criar praia praça areia perca pareça parceria"
+  }
+ ],
+ "vidro-outono": [
+  {
+   "letters": "FORMACAO",
+   "grid": "AAABBII AABBBII AAACBIH DCCCHHH DDECHGG DDEFFGG EEEFFFG",
+   "hints": "forma março marca coroa fraco fraca focar oração formação"
+  },
+  {
+   "letters": "AUMENTAR",
+   "grid": "CCDDDII CCCDDII BBEEEIH BBBEHHH AABEGGH AAAGGFF AAAGFFF",
+   "hints": "matar turma arena atuar marta trama entra manter trauma aumentar"
+  }
+ ],
+ "praia-nazare-outono": [
+  {
+   "letters": "PESCARIA",
+   "grid": "AAABBCC AAABBCC AABBDDC FFFGDDD EFGGIII EFGGHHI EEEHHHI",
+   "hints": "praia crise praça casar areia césar perca persa secar pesar apesar pescaria"
+  },
+  {
+   "letters": "ANTERIOR",
+   "grid": "AAAHGGG AAAHHGG AACHHII CCCDIII BCDDEFF BBDDEFF BBBEEEF",
+   "hints": "então noite terra norte tirar torna reino torre notar trair entrar tornar teoria treino anterior"
+  }
+ ],
+ "caldas-outono": [
+  {
+   "letters": "CERAMICO",
+   "grid": "HHIIAAA HHIIAAA HGGIBAA FGGGBBB FFFDBCB FEEDCCC EEEDDDC",
+   "hints": "maior cerca março irmão comer crime micro circo cerco começa cerâmico"
+  },
+  {
+   "letters": "COMPLETA",
+   "grid": "AABBBGG AAABBGG AAABHGI FFFHHHI EFFHIII EEDDDCC EEDDCCC",
+   "hints": "tempo campo época palco metal poeta poema amplo apelo pacto pacote templo completa"
+  }
+ ],
+ "berlengas-outono": [
+  {
+   "letters": "COMANDAR",
+   "grid": "IIIHHEE GIHHEEE GGFFFDD GGFFDDD AAABBCD AAABCCC AABBBCC",
+   "hints": "nada cada cara amor ação março marca andar dança nação drama mandar dançar amador morada romana comandar"
+  },
+  {
+   "letters": "ADVERBIO",
+   "grid": "HHIIIBB HHGIIBB EHGGGBB EEEGFFF AAEDDFC AAADDFC AAADCCC",
+   "hints": "vídeo rádio verão vidro diabo bravo odiar borda verbo verba deriva advérbio"
+  }
+ ],
+ "obidos-outono": [
+  {
+   "letters": "PORTARIA",
+   "grid": "BBFFFHH BBFFHHG BBEIIGG EEEIIGG CEDDDAA CCDDAAA CCCDAAA",
+   "hints": "para tipo pior tiro tira pirão parar tirar porta praia prata partir apoiar atrair pátria atirar piorar portaria"
+  },
+  {
+   "letters": "COMBATER",
+   "grid": "HCCCAAA HCCBAAA HHCBBAA GGGBBBE GGDDEEE IIDDFFE IIDDFFF",
+   "hints": "amor arte obra boca tema morte certo março tomar comer certa embora aberto acerto combater"
+  }
+ ],
+ "alcobaca-outono": [
+  {
+   "letters": "MOSTEIRO",
+   "grid": "AAADFFF AAADDFF AABDDDI BBBGGGI BCBGGII CCCEEHH CCEEEHH",
+   "hints": "três meio site isto oito morte sério sorte morto rosto ótimo mérito remoto sétimo mosteiro"
+  },
+  {
+   "letters": "PORCARIA",
+   "grid": "EEEIIHH DDEIHHH DDEIIBB DCCCBBB AACCGBF AAAGGGF AAAGFFF",
+   "hints": "pirão carro parar criar praia praça cópia apoiar piorar copiar porcaria"
+  }
+ ],
+ "belem-outono": [
+  {
+   "letters": "IMPERIAL",
+   "grid": "AAACCDD AACCCDD AAAFFDE JJFFEEE JJIIIEG BBBIHGG BBBHHHG",
+   "hints": "pela além real irmã meia lima lema mira email pilar parem limpar imperial"
+  },
+  {
+   "letters": "CALCARIO",
+   "grid": "IIBBCCC EIIBBCC EEHBBJJ EEHHGJJ AAHGGDD AAAGFDD AAAFFFD",
+   "hints": "cara ação cair rico raio rica caro cria claro clara calor ciclo lição calar racial calcário"
+  }
+ ],
+ "nata-outono": [
+  {
+   "letters": "ADOCANTE",
+   "grid": "IIEEEDD IIEEDDD GICCBBB GGGCCBB GHFCABA HHFFAAA HHFFAAA",
+   "hints": "então conta dança canto aonde nação cento conde doença caneta adoçante"
+  },
+  {
+   "letters": "ARTICULA",
+   "grid": "AABBBCC AAABBCC AAABDDC HHGGGDD HHGFGDE HIIFEEE IIIFFFE",
+   "hints": "atual carta clara lutar atuar calar citar ultra altar turca altura ritual racial articula"
+  }
+ ],
+ "roca-outono": [
+  {
+   "letters": "VERTICAL",
+   "grid": "AAABBBC AAABBBC AAGGCCC EEGGHHH DEEGHHI DDEFFII DDFFFII",
+   "hints": "levar livre certa terça letra ética valer vital citar rival evitar cartel vertical"
+  },
+  {
+   "letters": "METALICA",
+   "grid": "GGGHHII GFGHIII FFHHBBB FFCCCBB EEDCABA EEDCAAA EDDDAAA",
+   "hints": "acima clima metal email ética alemã malta latim aceita metálica"
+  }
+ ],
+ "eletrico-outono": [
+  {
+   "letters": "ELETRICA",
+   "grid": "BBIIFFF BBIIFEF BBIDEEE HHHDDDE GHHCDAA GGGCAAA GCCCAAA",
+   "hints": "certa terça letra elite ética citar teria eleita aceite cartel elétrica"
+  },
+  {
+   "letters": "REVOLTAR",
+   "grid": "CBBBAAA CBBBAAA CCCIHAA DDIIHHH DDIIHGG DEEFFGG EEEFFFG",
+   "hints": "volta terra levar valor verão letra votar torre valer rolar voltar árvore relato revoltar"
+  }
+ ],
+ "alfama-outono": [
+  {
+   "letters": "ADORAVEL",
+   "grid": "DDDCIII DGDCICF GGDCCCF GGHHFFF BEEHHAA BBEEAAA BBBEAAA",
+   "hints": "lado área dela real vale levar valor verão lavar valer dólar ladrão levado levada adorável"
+  },
+  {
+   "letters": "ALCATRAO",
+   "grid": "IIHHFFF IIHHFFE GIHDEEE GGGDDDE GCCCDAA BBBCAAA BBBCAAA",
+   "hints": "claro carta troca tocar clara calor calar colar coral altar cartão atacar alcatrão"
+  }
+ ],
+ "pena-outono": [
+  {
+   "letters": "SEDUTORA",
+   "grid": "BBBCAAA BBCCAAA BECCCAA EEEIHHH EFIIIGH FFDDDGG FFDDDGG",
+   "hints": "tudo três toda duas usar estar outra tarde autor sorte setor sertão detrás estado sedutora"
+  },
+  {
+   "letters": "PARCEIRO",
+   "grid": "AAABBEE AABBBEE AAABFFE DDDFFFG CDDIIGG CCDIHGG CCCIHHH",
+   "hints": "copa pior erro peça cair pirão carro época criar preço cópia operar piorar poeira copiar parceiro"
+  }
+ ],
+ "assadas-outono": [
+  {
+   "letters": "MERCADOR",
+   "grid": "IHHHDDD IHAAADD IIAAADE GGGAAEE BBGFEEC BBGFFCC BBFFCCC",
+   "hints": "amor medo cedo erro doce março carro ordem comer redor moeda demora recado errado mercador"
+  },
+  {
+   "letters": "RELATIVA",
+   "grid": "AAACBBB AAACCBB AACCCEB IIFFEEE HIFFFGE HIDDDGG HHDDDGG",
+   "hints": "área real vale arte alta levar livre raiva letra areia lavar evitar alerta ativar relativa"
+  }
+ ],
+ "almourol-outono": [
+  {
+   "letters": "APARICAO",
+   "grid": "FFFDAAA CFDDDAA CCIDAAA CCIIJJJ BBIEJEH BBGEEEH BBGGGHH",
+   "hints": "para cara ação copa pior cair rico capa pirão praia praça cópia apoiar copiar aparição"
+  },
+  {
+   "letters": "TERCEIRA",
+   "grid": "HHIFEEE HIIFEED HIGFFDD JJGGGDD JJCCCAA BBBCAAA BBBCAAA",
+   "hints": "arte cair tira rica cria crer reta acre terra tirar criar certa terça ética aceite terceira"
+  }
+ ],
+ "campinos-outono": [
+  {
+   "letters": "VETERANO",
+   "grid": "IIIHGGG IIHHGFG BHHEFFF BBBEEEF BBCEAAA DDCCCAA DDDCAAA",
+   "hints": "então norte verão torna votar aéreo notar evento veterano"
+  },
+  {
+   "letters": "PATRICIO",
+   "grid": "AAADDCC AAAEDDC AAEEDCC FFFEEII GFFHIII GGGHBBB GHHHBBB",
+   "hints": "pirão porta troca tocar cópia prato parto citar pátio tropa típico típica copiar patrício"
+  }
+ ],
+ "dornes-outono": [
+  {
+   "letters": "CALMANTE",
+   "grid": "DDIIIHH DDIIHHH DEFFGGG EEEFFGG AAEFCCC AAABBBC AAABBBC",
+   "hints": "canal natal lança metal lance alemã malta mental caneta calmante"
+  },
+  {
+   "letters": "PROJETAR",
+   "grid": "AAAGEEE AAAGGGE AADGFFE DDDHFFF CDHHHBB CCHIIBB CCIIIBB",
+   "hints": "parte terra perto porta preto preta torre prato poeta parto operar aperto projetar"
+  }
+ ],
+ "castelo-do-bode-outono": [
+  {
+   "letters": "DESLOCAR",
+   "grid": "AAACCDD AACCDDE AAACDEE GGGHHEE FGGHHBB FFIIHBB FFIIIBB",
+   "hints": "claro calor solar césar colar corda lesão dólar coral credo escola recado deslocar"
+  },
+  {
+   "letters": "NUMERICA",
+   "grid": "FFAAIJJ FAAAIJJ FAAAIIH EEGGGHH DEECGHB DDECCBB DDCCBBB",
+   "hints": "numa cima irmã meia cena ruim cair rica única crime carne cinema numérica"
+  }
+ ],
+ "portas-do-sol-outono": [
+  {
+   "letters": "RADIANTE",
+   "grid": "AAAECCC AAAEECC ABAEEFC BBBHFFF BBDHHHF IIDDDGG IIDDGGG",
+   "hints": "nada área arte data tira ainda tarde andar renda areia arena diante direta deitar editar radiante"
+  },
+  {
+   "letters": "AFRICANO",
+   "grid": "HDDDAAA HDDDAAA HHCCCAA GGGCCEE BBGICEE BBGIFFE BBIIFFF",
+   "hints": "cara fora ação frio cair ficar nação fraco fraca focar franco franca fiança africano"
+  }
+ ],
+ "tomar-outono": [
+  {
+   "letters": "CLAUSTRO",
+   "grid": "EEEHHHI EEFFHII DDFFGGI DDDFGGG DCCBAAA CCBBAAA CCBBBAA",
+   "hints": "usar alto luta trás auto outra claro autor costa troca tocar soltar custar castro claustro"
+  },
+  {
+   "letters": "ACRONIMO",
+   "grid": "AAAIJJJ AAAIJBB AAEIIBB CCEEEBB CCEFFHH CDDFGHH DDDFGGG",
+   "hints": "como amor maio cima irmã cair rico raio maior março irmão coroa noção micro romano acrónimo"
+  }
+ ],
+ "golega-outono": [
+  {
+   "letters": "MONTARIA",
+   "grid": "GGCCAAA GGCCAAA IGCCABA IIIFBBB DDDFFBB DHHFFEE DDHHEEE",
+   "hints": "amor maio nota irmã mata maior irmão tomar matar torna ótima rotina montar romana montaria"
+  },
+  {
+   "letters": "PONDERAR",
+   "grid": "DDDBBFF CDDBBFG CCHBBFG CCHHJGG AAHJJII AAAJEEI AAAEEEI",
+   "hints": "onde pena erro onda dona roda raro dano poder redor perda padre pedra renda perdão operar ponderar"
+  }
+ ],
+ "paco-outono": [
+  {
+   "letters": "ESTATICO",
+   "grid": "AAAFDDD AAAFFDD AACFIIJ CCCIIJJ CHHHBBJ GGHEEBB GGEEEBB",
+   "hints": "site isto toca teto cota seio coisa costa ética cesta aceito estático"
+  },
+  {
+   "letters": "GRATUITO",
+   "grid": "CCCFAAA CGCFAAA GGFFAAB HGJJBBB HHJEEBB HIJEEDD IIIEDDD",
+   "hints": "auto tiro tira raio grau guia agir gato outra autor grito trato trigo torta artigo gratuito"
+  }
+ ],
+ "adufe-outono": [
+  {
+   "letters": "VIBRACAO",
+   "grid": "HHHIIGG HHIIIGF DDEEGGF DDEEFFF BDECCAA BBCCAAA BBBCAAA",
+   "hints": "raiva braço avião barco cobra bacia bravo brava barão abraço carvão vibração"
+  },
+  {
+   "letters": "COMENTAR",
+   "grid": "CCCIIHH BCCIIHH BBBDIHG BBDDGGG AADDFFG AAAFFEE AAAFEEE",
+   "hints": "então conta morte certo norte março ontem tomar comer monte contra centro manter contar comentar"
+  }
+ ],
+ "pego-outono": [
+  {
+   "letters": "DESCRITO",
+   "grid": "GGIIIHH GGIIHHH GFFCBBB FFCCCBB EFCDABA EDDDAAA EEEDAAA",
+   "hints": "certo sério sorte corte crise setor terço credo direto editor tecido sector descrito"
+  },
+  {
+   "letters": "CARTEIRA",
+   "grid": "BBBIIIH BBGIIHH BCGGGHH CCCGFFF AACDDEF AAADEEF AAADDEE",
+   "hints": "terra tirar criar certa carta terça areia ética citar trair atrair atirar carteira"
+  }
+ ],
+ "colchas-outono": [
+  {
+   "letters": "COSTURAR",
+   "grid": "BBBCAAA BBBCAAA IICCCAA IIGGEEE HIGFEED HGGFFFD HHHFDDD",
+   "hints": "outra carro autor costa troca tocar curar turco turca astro cortar trocar custar costurar"
+  },
+  {
+   "letters": "COMBINAR",
+   "grid": "AACCDDD AAACCDD AAACGGH FFFGGGH FFIIHHH EEIIBBB EEEIBBB",
+   "hints": "maior março irmão banco braço barco cobra micro norma branco câmbio combinar"
+  }
+ ],
+ "rodao-outono": [
+  {
+   "letters": "COMPADRE",
+   "grid": "IIIHHFF GIHHFFF GGEEDDD GGEEEDD AAABBDC AABBBCC AAABCCC",
+   "hints": "amor medo copa cedo peça poder porém março campo ordem época compra perdão pedaço demora recado compadre"
+  },
+  {
+   "letters": "CAXEMIRA",
+   "grid": "BBCCAAA BBCCAAA BBDCFAA DDDFFFG EDIIIGG EEJJIGH EEJJHHH",
+   "hints": "cara área cima irmã cama meia cair arma acima crime marca caixa areia xícara caxemira"
+  }
+ ],
+ "miscaros-outono": [
+  {
+   "letters": "PERIGOSA",
+   "grid": "CCBBBAA CCBBAAA DCCBAAA DDDHGGG DDHHHGG EEEFFII EEFFFII",
+   "hints": "após pois sair pior rosa pirão sério pegar persa ópera pesar região prisão poesia poeira perigosa"
+  },
+  {
+   "letters": "FLORACAO",
+   "grid": "AAABBBC AAABBCC AAFFBCC EEEFGGG DEEFGHH DDJJHHI DDJJIII",
+   "hints": "cara fora ação caro flor cala raça oral falar claro clara calor coroa fraco oração falcão floração"
+  }
+ ],
+ "monsanto-outono": [
+  {
+   "letters": "ESCALADO",
+   "grid": "EEFFIII EEFFIHH EDDFGGH DDDGGGH AADCCCB AAACCBB AAACBBB",
+   "hints": "cada lado dela ação sala casal salão acaso lesão escola escada adesão escalado"
+  },
+  {
+   "letters": "PORTATIL",
+   "grid": "GGFFEEE GGFFFEE GHHDDDC HHHDCCC IBBDACA IIBBAAA IIBBAAA",
+   "hints": "pirão total porta prato parto loira pátio trato tropa torta portal triplo portátil"
+  }
+ ],
+ "marvao-outono": [
+  {
+   "letters": "ESTREITA",
+   "grid": "GGIIAAA GIIJAAA GHJJCAA HHHJCCC BBFEEEC BBFEEDD BBFFDDD",
+   "hints": "este três sair site arte sete trás tira estar série treta triste testar estreita"
+  },
+  {
+   "letters": "MARATONA",
+   "grid": "JJHEEDD JHHHEED JIIGEDD IIGGFFF CCCGFAA CBBBAAA CBBBAAA",
+   "hints": "amor nota mata mato toma arma mora amar tomar matar torna morta notar norma montar romana maratona"
+  }
+ ],
+ "alter-outono": [
+  {
+   "letters": "LUSITANO",
+   "grid": "AAACCDD AAACEDD AACCEED BBBGGEE BBBHGGF IIIHGFF IIHHHFF",
+   "hints": "união santo sinal aluno usina nisto sinto latino ilusão lusitano"
+  },
+  {
+   "letters": "PARECIDO",
+   "grid": "DDEEAAA DDEEAAA DFGECAA FFGGCCC FFGGHHC BBBHHII BBBHIII",
+   "hints": "pirão poder época pedir rádio preço perda padre pedra cópia edição rápido criado prédio parecido"
+  }
+ ],
+ "castelo-de-vide-outono": [
+  {
+   "letters": "AMIGAVEL",
+   "grid": "BBHHGGG BBIHGFG BBIHHFF IIICCFF EEDCCAA EDDCAAA EEDDAAA",
+   "hints": "email magia alemã aveia amiga levam valem viagem amigável"
+  },
+  {
+   "letters": "CUIDADOR",
+   "grid": "GGBBBAA GGBBAAA GHHBAAA IIHHCCC IIIHCDC EEEFFDD EEFFFDD",
+   "hints": "rádio áudio ácido corda caído odiar doida criado cuidar cuidador"
+  }
+ ],
+ "elvas-outono": [
+  {
+   "letters": "INTEGRAL",
+   "grid": "FFFGIII FFGGIHH CGGBIHH CCCBBBH ACADBBE AAADDDE AAADEEE",
+   "hints": "geral ligar negra letra negar tigre grita gentil genial integral"
+  },
+  {
+   "letters": "IMEDIATO",
+   "grid": "BBFFIII BBFFIIH BBFGGHH DDGGGHH CDDEAAA CCDEAAA CCEEEAA",
+   "hints": "ideia média médio ótima moeda dieta odeia idiota idioma imediato"
+  }
+ ],
+ "sao-mamede-outono": [
+  {
+   "letters": "TOUPEIRA",
+   "grid": "BBBDEEE BBDDDEF BCCDDEF CCCHFFF AACHHGG AAAHIGG AAAIIIG",
+   "hints": "tipo arte pior auto tiro pirão parte outra perto porta autor teoria poeira aperto toupeira"
+  },
+  {
+   "letters": "ADVERTIR",
+   "grid": "AAABBGG AABBBGG AAABCCH FFFCCHH FDEECHI DDEJJJI DDEEJII",
+   "hints": "vida arte tira vira dita reta erva veia tarde terra tirar virar dieta trair evitar direta deitar editar advertir"
+  }
+ ],
+ "montado-outono": [
+  {
+   "letters": "PERDIGAO",
+   "grid": "DDDHBBB DDCHHBB DCCCHEB GGCCEEE GGGFEAA IFFFAAA IIIFAAA",
+   "hints": "pior raio agir pago pega pirão poder pedir pegar rádio perda região rápido prédio perdão poeira perdigão"
+  },
+  {
+   "letters": "RETOMADA",
+   "grid": "BBBCAAA BBCCAAA BCCCEAA GGGHEEE GGHHHFE DDDIIFF DDDIIFF",
+   "hints": "toda amor área medo arte tarde morte ordem tomar matar termo tomada demora amador adotar morada retomada"
+  }
+ ],
+ "azeitona-outono": [
+  {
+   "letters": "AGRIDOCE",
+   "grid": "CCBBAAA CCCBAAA CDBBBAA DDDIHHH DDGIIIH FFGGGEE FFFGEEE",
+   "hints": "cedo cair doce rico raio rádio cargo droga ácido corda credo região edição criado recado agridoce"
+  },
+  {
+   "letters": "MANIVELA",
+   "grid": "HHEEFFF GHHEEDF GIIIEDD GGIJJDD AAJJCCC AAABBBC AAABBBC",
+   "hints": "além vale leva meia vila alma lima nela nível email alemã naval mania aveia animal lâmina manivela"
+  }
+ ],
+ "templo-outono": [
+  {
+   "letters": "RELIGIAO",
+   "grid": "GGGHJJJ DDGHJEE DDHHIIE DBBBIEE AABBIFF AAABCCF AAACCCF",
+   "hints": "algo real liga leão raio agir gelo lago geral ligar largo loira grilo região glória legião religião"
+  },
+  {
+   "letters": "INFLAMAR",
+   "grid": "AAAGGGH AAAFFGH AAFFCHH JJDDCCC EJJDCBB EEIDDBB EEIIIBB",
+   "hints": "irmã alma lima arma amar fila fria maia falar final firma mania afinal animal filmar lâmina inflamar"
+  }
+ ],
+ "arraiolos-outono": [
+  {
+   "letters": "DESFILAR",
+   "grid": "FFFIHHH DDFIIHG DDFIIHG DBBBGGG AABBCEE AAABCEE AAACCCE",
+   "hints": "líder lidar frase ideal laser seria feira ferida desfilar"
+  },
+  {
+   "letters": "COLETIVA",
+   "grid": "AAAEDDD AAAEEDD AACEEHH CCCIIHH BBCIIIH BBFFFGG BBFFGGG",
+   "hints": "volta lição ética ativo vital vilão vocal leito loiça aceito coletiva"
+  }
+ ],
+ "almendres-outono": [
+  {
+   "letters": "MISTERIO",
+   "grid": "BBBECCC HBBEEEC HHBIEDC HHIIDDD GGIIDAA GFFFAAA GGFFAAA",
+   "hints": "morte sério sorte termo setor sítio ritmo metro misto sírio mérito sétimo emitir mistério"
+  },
+  {
+   "letters": "TERMINAL",
+   "grid": "BBBIHHH BBBIHGH FFIIIGG FFDDDGG FEDDAAA EECCAAA EECCCAA",
+   "hints": "letra metal email latim teria entra anime manter mental mentir terminal"
+  }
+ ],
+ "estremoz-outono": [
+  {
+   "letters": "ESCULTOR",
+   "grid": "BBBCDDD BBBCCDE IIICCDE IIHHEEE AAHHGGF AAAHGFF AAAGGFF",
+   "hints": "certo sorte corte setor culto cruel terço turco útero século escuro sector escultor"
+  },
+  {
+   "letters": "IMPORTAR",
+   "grid": "HHHIAAA HGIIAAA HGIIBAA GGGFBBB DFFFEBB DFEEECC DDDECCC",
+   "hints": "pirão maior irmão tomar tirar porta ótima morta primo morar partir piorar importar"
+  }
+ ],
+ "planicie-outono": [
+  {
+   "letters": "AGRICOLA",
+   "grid": "IHHHEEE IHDDEEC IIDDCCC GGGDDCC FGGBAAA FFBBBAA FFBBAAA",
+   "hints": "cara algo ação liga cair agora claro graça cargo clara ligar glória lógica racial agrícola"
+  },
+  {
+   "letters": "RELATIVO",
+   "grid": "EEEDAAA EEDDAAA IHDDDAA IHHHBBB IIGGCBB FFGGCCB FFFGCCC",
+   "hints": "real alto vale arte veio volta levar livre valor verão letra voltar evitar teoria leitor relato relativo"
+  }
+ ],
+ "evoramonte-outono": [
+  {
+   "letters": "REALISTA",
+   "grid": "CCCBAAA CCBBAAA ECBBBAA EEIIIFF EEIDDFF GGDDDHF GGGDHHH",
+   "hints": "três área sair site real estar atrás letra areia atlas laser alerta estará relata realista"
+  },
+  {
+   "letters": "PARECIAM",
+   "grid": "EBBBAAA EBBBAAA EEEFFAA CCCFHHH DCCFFIH DDCGGII DDDGGGI",
+   "hints": "para cara área cima irmã acima praia crime marca praça areia campeã pareça caíram pareciam"
+  }
+ ],
+ "monsaraz-outono": [
+  {
+   "letters": "CAMPONES",
+   "grid": "CCCEEDD CCCEDDD FFIEEHD FFIIHHH GFIBAAA GGBBBAA GGBBAAA",
+   "hints": "nome após pena copa cena menos campo época senão poema censo menção pensão espaço camponês"
+  },
+  {
+   "letters": "IMPACTAR",
+   "grid": "BBEEDDD BBEEDDC BBEIICC HHIIICC HHGGGAA FHFGAAA FFFGAAA",
+   "hints": "acima praia marca carta matar praça prata marta trama citar pátria pirata impactar"
+  }
+ ],
+ "palmela-outono": [
+  {
+   "letters": "SALVADOR",
+   "grid": "AAACCBB AAACCBB AADCDBB IHDDDFF IHHHFFE IIJGGEE JJJGGEE",
+   "hints": "lado sala alvo rosa roda oral voar doar valor solar salão lavar dólar salvar ladrão salvador"
+  },
+  {
+   "letters": "OBRIGADO",
+   "grid": "EEIICCC EEIIJCC HEJJJBB HHGGBBB DHFGABA DDFGAAA DDFFAAA",
+   "hints": "obra raio ódio agir roda giro gira doar rádio droga órgão bordo diabo gordo abrigo obrigado"
+  }
+ ],
+ "sado-outono": [
+  {
+   "letters": "MAMIFERO",
+   "grid": "CCCDAAA CCDDAAA GGDDEAA GGFFEEE GBFFHIE BBBFHII BBHHHII",
+   "hints": "forma maior irmão firma foram feira forem marfim mamífero"
+  },
+  {
+   "letters": "DIRETORA",
+   "grid": "AAAHGGG AAAHGGF AACHHHF CCCIFFF BCIIEEE BBIIDDE BBBDDDE",
+   "hints": "tarde terra tirar rádio redor torre dieta odiar trair rodar teoria direto editor direta diretora"
+  }
+ ],
+ "azeitao-outono": [
+  {
+   "letters": "SOCIAVEL",
+   "grid": "FFAAADD FFAAADD CFAAIDE CCIIIEE CCIHHEE BBBHGGG BBBHHGG",
+   "hints": "coisa visão lição lesão vilão selva vocal loiça escola social sociável"
+  },
+  {
+   "letters": "PARECIDA",
+   "grid": "CCCEDDD BBCEEDD BBCEEGG BBFFFGG AAFFIIG AAAIIHH AAAIHHH",
+   "hints": "pedir praia praça perda padre pedra piada areia perca criada cadeia rápida parecida"
+  }
+ ],
+ "espichel-outono": [
+  {
+   "letters": "LENDARIO",
+   "grid": "EEIIIHH EEIIGHH EFFGGGH FFFGDDD AACCCDD AAACBBB AAACBBB",
+   "hints": "rádio líder linda lindo lidar reino renda aonde lenda ideal adorei lendário"
+  },
+  {
+   "letters": "TRADUCAO",
+   "grid": "EEEFFHH DEEFHHH DDFFGII DDGGGII AACCGIB AAACCBB AAACBBB",
+   "hints": "outra autor carta troca tocar atuar corda turco turca cauda cartão autora adotar tradução"
+  }
+ ],
+ "carrasqueira-outono": [
+  {
+   "letters": "PESCADOR",
+   "grid": "BBBFFEE BBBFFEE DDHFCCE DDHHCCC DDHGCAA IIGGAAA IIGGAAA",
+   "hints": "após copa cedo peça doce poder época preço perda padre pedra perdão pedaço recado pescador"
+  },
+  {
+   "letters": "DIAMETRO",
+   "grid": "EEEFCCC EEFFFCC BBFDDDC BBBDDII ABADHII AAAHHGG AAAHGGG",
+   "hints": "toda meio amor medo maio maior tarde morte irmão ordem tomar marido teoria direto editor direta demora diâmetro"
+  }
+ ],
+ "flamingos-outono": [
+  {
+   "letters": "MIGRACAO",
+   "grid": "CCEEFFF CCCEEFF BCBEGGH BBBGGGH ABAIDHH AAAIDDD AAAIIDD",
+   "hints": "cara amor maio cima ação agora maior março irmão acima marca mágico mágica magoar migração"
+  },
+  {
+   "letters": "TEMATICO",
+   "grid": "HHHIIDD HBBBIDD GBBBICD GGJJCCC FGJJCAA FFEEAAA FEEEAAA",
+   "hints": "meio maio cima tema meia mato toma meta ótima ética tomei comité temático"
+  }
+ ],
+ "arrabida-outono": [
+  {
+   "letters": "ESPREITA",
+   "grid": "EEBBAAA EEBBBAA ECCBAAA CCCFFGG DDCFFFG DIIIHGG DDDIHHH",
+   "hints": "este três sair site arte parte estar série pista preta persa espera presta preste espreita"
+  },
+  {
+   "letters": "MARCANTE",
+   "grid": "CCBBAAA CCCBBAA CEBBAAA EEEDDGG FEDDDGG FFDIIHG FFIIHHH",
+   "hints": "cara área arte tema cama certa marca carta matar terça carne manter cantar caneta marcante"
+  }
+ ],
+ "beja-outono": [
+  {
+   "letters": "MOURARIA",
+   "grid": "DDFFIII DDFAAAI CDFAAAE CCCAAEE CBJJEEH BBJJGHH BBBGGGH",
+   "hints": "amor maio irmã ruim arma raio mora amar maior irmão morar moura aurora mouraria"
+  },
+  {
+   "letters": "DELICADO",
+   "grid": "CCCFDDD BBCFDDE BBCFFEE BBJJJEE AAJIIIG AAAHHIG AAAHHGG",
+   "hints": "lado dela cedo dado doce leão dedo dica idade ideal lição ácido caído doida cidade edição delicado"
+  }
+ ],
+ "cante-outono": [
+  {
+   "letters": "VERONICA",
+   "grid": "BBBCAAA BBBCAAA HHCCCAA HIIIEEE HHIIFED GGFFFED GGGFDDD",
+   "hints": "verão reino carne navio ícone creio noiva enviar acervo verónica"
+  },
+  {
+   "letters": "ALIMENTO",
+   "grid": "AAADDEE AAADDDE AABBBEE GGBBIII FGBHHII FGGHHCC FFFHCCC",
+   "hints": "então noite ontem monte ótima metal email lento limão manto mental latino alimento"
+  }
+ ],
+ "mertola-outono": [
+  {
+   "letters": "MERCANTE",
+   "grid": "AAAHHCC AAAGHCC AAGGHHC DDGGIII DDFFFII DEEFBBB EEEFBBB",
+   "hints": "certa terça carne recém temer meter creme manter mercante"
+  },
+  {
+   "letters": "ORIENTAL",
+   "grid": "FEEEAAA FFFEAAA GGFECAA GGIICCC HGIICBB HHIDDBB HHDDDBB",
+   "hints": "então noite norte torna reino letra notar loira lento leito teoria treino rotina leitor oriental"
+  }
+ ],
+ "sardao-outono": [
+  {
+   "letters": "VISTORIA",
+   "grid": "EEEFAAA EEFFAAA IIFFABA IIGGBBB IGGDBCB HHGDCCC HHHDDDC",
+   "hints": "visão sítio votar síria ativo vasto astro sírio visita vistoria"
+  },
+  {
+   "letters": "HUMORADA",
+   "grid": "AAAFFFG AAACCFG AACCHGG BBCHHHI JBBEEII JBBEDDI JJEEDDD",
+   "hints": "hora amor arma mora moda dura amar muda mudar humor drama moura amador morada maduro humorada"
+  }
+ ],
+ "talha-outono": [
+  {
+   "letters": "TRADICAO",
+   "grid": "HHHIDDD EHIIDDD EEFIFGG EEFFFGG BBCCAAG BBBCAAA BCCCAAA",
+   "hints": "cada toda cara ação data rádio carta troca tocar ácido corda criado criada cartão adotar adição tradição"
+  },
+  {
+   "letters": "PATRONAL",
+   "grid": "AAACCJJ AAACCJJ AABBCII EEBBBHI DEEBHHI DDEFFHG DDFFGGG",
+   "hints": "para alto alta nota ator rota oral rato plano porta natal torna ponta prata portal planta pronta patrão patronal"
+  }
+ ],
+ "pulo-do-lobo-outono": [
+  {
+   "letters": "TREMENDO",
+   "grid": "BCCCGGG BBBCGGI BBCCHII FFFHHHI FDFEEAA DDDEAAA DDEEAAA",
+   "hints": "onde nome medo trem neto morte norte ontem ordem monte menor dentro enorme dentre doente mentor tremendo"
+  },
+  {
+   "letters": "COMPETIR",
+   "grid": "BBBDIII BBDDDHI CBDDGHH CCCGGGH CCFFGAA EEFFAAA EEEFAAA",
+   "hints": "meio tipo pior tiro rico tempo morte certo porém perto comer prémio mérito comité competir"
+  }
+ ],
+ "porco-preto-outono": [
+  {
+   "letters": "MALANDRO",
+   "grid": "AAAEEFF AAAEEEF BAACCFF BBCCCII BBBCIIH DDDGGGH DDDGGHH",
+   "hints": "nada lado amor alma arma andar moral drama norma dólar ronda normal mandar ladrão amador morada romana malandro"
+  },
+  {
+   "letters": "ROTULADO",
+   "grid": "AAACCCE AAABCEE AABBCEE DBBBJJJ DDGGGIJ DDFGHII FFFHHHI",
+   "hints": "tudo todo toda lado alto luta auto dura outro outra autor lutar dólar ultra doutor adulto rotulado"
+  }
+ ],
+ "piedade-outono": [
+  {
+   "letters": "LUMINOSA",
+   "grid": "FEEEAAA FFEBAAA FGEBBAA GGGBBBC IHHHDCC IHJJDCC IIJJDDD",
+   "hints": "numa maio lima mano mina lisa sino mona união sinal aluno usina limão ilusão luminosa"
+  },
+  {
+   "letters": "IMPLANTE",
+   "grid": "FFDDDEE FHHDDEE FGHHJBE GGGJJBB AAAJBBB AAACCII AACCCII",
+   "hints": "pela além pena tema meia lima nela tela penal metal email plena latim mental painel implante"
+  }
+ ],
+ "chamines-outono": [
+  {
+   "letters": "CHARMOSA",
+   "grid": "IHHHGGG IIHFGGE IIHFFFE DDDFEEE DBDCCAA BBCCAAA BBBCAAA",
+   "hints": "março chama marca achar casar acaso rocha macho chamar marcha charmosa"
+  },
+  {
+   "letters": "FERROVIA",
+   "grid": "EIIIAAA EEEIAAA HEGJJAA HHGJJBB HGGFCBB DDFFCBB DDDFCCC",
+   "hints": "fora veio erro frio raio fria vira raro favor verão virar ferir árvore ferrovia"
+  }
+ ],
+ "ria-formosa-outono": [
+  {
+   "letters": "ESTUARIO",
+   "grid": "AAAGGGH AAAGGHH AACFHHI CCCFFII BCEFFII BBEEEDD BBBEDDD",
+   "hints": "estar outra sério autor sorte setor úteis útero astro teoria sertão estuário"
+  },
+  {
+   "letters": "MALDICAO",
+   "grid": "CCCHHII BBCHHHI BBCGGII BBGGFFF AAGEEFD AAAEEFD AAAEDDD",
+   "hints": "acima clima lição ácido limão caído loiça comida adição maldição"
+  }
+ ],
+ "cataplana-outono": [
+  {
+   "letters": "LINGUADO",
+   "grid": "AAAEEFF AAAEEFG AADEFFG DDDHGGG DCHHHBB CCHIIBB CCIIIBB",
+   "hints": "união linda igual lindo longa áudio aluno língua ângulo linguado"
+  },
+  {
+   "letters": "CONTADOR",
+   "grid": "BBBHHII BBBHHII FFFHGGI FFEEGGG CEEDDAA CEDDAAA CCCDAAA",
+   "hints": "conta torna troca torno tocar canto coroa noção notar corda contra acordo contar cantor contador"
+  }
+ ],
+ "silves-outono": [
+  {
+   "letters": "PODEROSA",
+   "grid": "GGGHAAA EGGHAAA EEHHBAA EEFFBBB CFFIIBB CCFIDDD CCCIDDD",
+   "hints": "após rosa roda sopa doar poder perda padre pedra persa ópera perdão poderá pesado poderosa"
+  },
+  {
+   "letters": "DECLINAR",
+   "grid": "HHHFFEE IHHFFFE IIGGGEE IIGGDDD AAABBCD AABBCCD AAABBCC",
+   "hints": "líder linda lidar carne renda lenda ideal lance lidera declinar"
+  }
+ ],
+ "medronho-outono": [
+  {
+   "letters": "TENTADOR",
+   "grid": "AAADCCC AAADDCC AAFDDDC HHFFEEE HFFGEEB HIGGGBB IIIGBBB",
+   "hints": "onde toda arte nota onda então tanto tarde norte torna renda dentro tentar teatro tentador"
+  },
+  {
+   "letters": "PROXIMAL",
+   "grid": "DCCCAAA DDCBAAA DDCBBAA IIBBBFF IIIGFFE HHHGFEE HHGGGEE",
+   "hints": "pirão maior irmão moral primo amplo loira limão impor pilar limpar proximal"
+  }
+ ],
+ "sao-vicente-outono": [
+  {
+   "letters": "TORMENTA",
+   "grid": "AAAICCC AAAIIIC AABHHCC BBBHHGG EBBFDGG EFFFDDG EEEFDDD",
+   "hints": "nome amor arte tema nota então tanto morte norte ontem tomar manter tentar teatro montar morena mentor tormenta"
+  },
+  {
+   "letters": "ANIMADOR",
+   "grid": "EEECDDD EECCDDD BBCCCGG BBBIIGG AABIIGH AAAFFHH AAAFFFH",
+   "hints": "nada amor maio irmã arma ainda maior irmão rádio andar drama marido mandar amador morada romana animador"
+  }
+ ],
+ "santana-outono": [
+  {
+   "letters": "ACOLHIDA",
+   "grid": "JJDDDEI JJDDEEI GGGEEII GBBBHHH AABBCFH AAABCFF AAACCCF",
+   "hints": "cada lado acha ação ilha chão cala dica lição ácido caído loiça adição achado acolhida"
+  },
+  {
+   "letters": "MARGINAL",
+   "grid": "GGCCAAA GGCCAAA HHFCBAA HFFFBBB HJJJIBB EEJIIDD EEEIDDD",
+   "hints": "liga irmã alma lima arma agir amar maia ligar larga magia grama mania animal lâmina marginal"
+  }
+ ],
+ "cestos-outono": [
+  {
+   "letters": "EMPURRAO",
+   "grid": "DDFFGGG DDFFFGG EDEIIHH EEEIHHH CCCIIAA CBBBAAA CBBBAAA",
+   "hints": "porém roupa morar poema moura ópera parou operar romper empurrão"
+  },
+  {
+   "letters": "ANGELICO",
+   "grid": "JJHHHCC JEHEDCC JEEEDDC FFFIIDD AAFBIIG AAABBGG AAABBBG",
+   "hints": "algo liga cena nela leão gelo lago anel longe longa lance lição ícone loiça colega lógica colina legião angélico"
+  }
+ ],
+ "sao-tiago-outono": [
+  {
+   "letters": "CUSTODIA",
+   "grid": "DDBBAAA DDBBBAA DCCBAAA CCCGFFF HGGGFFE HGIIIEE HHHIIEE",
+   "hints": "coisa costa áudio ácido suíça caído usado citado custódia"
+  },
+  {
+   "letters": "POTENCIA",
+   "grid": "AAAHBBB AAHHBBB AAAHHII GGGFIII CGGFFFD CCEEEFD CCEEDDD",
+   "hints": "então noite conta época ponte canto ponta cento peito pinto pacote pânico potência"
+  }
+ ],
+ "porto-santo-outono": [
+  {
+   "letters": "CALOROSA",
+   "grid": "EFFFIII EEEFIHI EDGFGHH DDGGGHH DDBBBAA CCCBAAA CCBBAAA",
+   "hints": "claro casal clara calor casar solar salão acaso coroa calar oração calorosa"
+  },
+  {
+   "letters": "DIAMANTE",
+   "grid": "AAAGGHH AAAFGGH AAFFGHH BBFFIII BBCDIIE BBCDEEE CCCDDDE",
+   "hints": "ainda média dieta mania manda anime andam diante diamante"
+  }
+ ],
+ "levada-outono": [
+  {
+   "letters": "CANTEIRO",
+   "grid": "AAAIIDD AAAIDDD AAHIDCC EEHHHCC EEGGGCC EFFGBBB FFFGBBB",
+   "hints": "arte nota cena tiro cair então noite conta certo norte certa contra centro contar teoria cantor treino canteiro"
+  },
+  {
+   "letters": "CARAMELO",
+   "grid": "HHHDDII GGHDDII GGFDDBB GFFFBBB CCCFAAB CEEEAAA CCEEAAA",
+   "hints": "além cara amor área real claro março comer marca clara moral reação alemão alarme caramelo"
+  }
+ ],
+ "arieiro-outono": [
+  {
+   "letters": "TEMPORAL",
+   "grid": "IGGGDDD IGHGDDC IIHHDCC FFFHCCC EFFBAAA EEBBBAA EEBBAAA",
+   "hints": "pelo pela além amor real tempo parte morte porém perto tomar portal templo relato mortal aperto temporal"
+  },
+  {
+   "letters": "RETORICA",
+   "grid": "FFFECCC FFEECCC HHHEEBB HIIIBBB DGGIAAB DDGGAAA DDDGAAA",
+   "hints": "arte erro tiro cair rico certo terra carro tirar criar certa teoria cortar trocar reitor torcer acerto retórica"
+  }
+ ],
+ "fanal-outono": [
+  {
+   "letters": "METAFORA",
+   "grid": "FFFHDDD BFFHDDG BBHHDGG BBBCCGG AACCCII AAACEEI AAAEEEI",
+   "hints": "fora amor área fato arte forma morte forte tomar matar termo oferta afetar tarefa metáfora"
+  },
+  {
+   "letters": "CERTIDAO",
+   "grid": "AAACCEE AAACCEE AACCFFE HGGGFFF HGGDDDB HHIDDBB IIIDBBB",
+   "hints": "toda arte cedo tiro cair tarde certo rádio certa corte troca edição criado teoria direto editor direta certidão"
+  }
+ ],
+ "portas-da-cidade-outono": [
+  {
+   "letters": "CARDINAL",
+   "grid": "CCCIIIJ CCHHIJJ BBHHEEJ BBBGEEE BAAGGDD AAAGFFD AAAFFDD",
+   "hints": "nada cada cara cair rica anda cria cala ainda canal linda andar lidar dança criada lançar dançar racial cardinal"
+  },
+  {
+   "letters": "CHALEIRA",
+   "grid": "CDDDEEE CCCDIEE BBCDIJJ BBBIIJJ ABAHHHG AAAFHGG AAAFFFG",
+   "hints": "cara área real acha ilha cair rica cria achar clara cheia areia calar racial calhar chaleira"
+  }
+ ],
+ "furnas-outono": [
+  {
+   "letters": "REFEICAO",
+   "grid": "IIFFDDD IIFFFDD HIHCEEE HHHCCCE AAABCGE AABBBGG AAABBGG",
+   "hints": "ficar fraco aéreo focar feira força creio recife refeição"
+  },
+  {
+   "letters": "CONECTAR",
+   "grid": "HHIIFFF HHIIFFC HGGICCC GGGBBBC EEEBABA EDDBAAA EDDDAAA",
+   "hints": "então conta certo cerca norte certa corte torna troca terça contra centro contar câncer conectar"
+  }
+ ],
+ "biscoitos-outono": [
+  {
+   "letters": "ESTOURAR",
+   "grid": "CBBBAAA CBBBAAA CCCIIAA GGGIIFF GHGIFFF HHEEDDD HHEEEDD",
+   "hints": "estar outra terra autor sorte setor torre útero astro sertão estourar"
+  },
+  {
+   "letters": "FOMENTAR",
+   "grid": "GGGIIHH FGGIIHH FFFEIHD FEEEDDD AAEBCCD AAABBCC AAABBBC",
+   "hints": "então forma morte norte forte ontem tomar fonte monte menor manter oferta montar morena fomentar"
+  }
+ ],
+ "angra-outono": [
+  {
+   "letters": "LENDARIA",
+   "grid": "AAACBBB AAACBBB AACCCII DDDEEII DDEEEIH FFGGGHH FFFGGHH",
+   "hints": "ainda líder linda andar lidar renda areia lenda arena ideal aldeia lendária"
+  },
+  {
+   "letters": "TERMINAR",
+   "grid": "GGBBAAA GGBBBAA FGDBAAA FFDDDII FFDEIIH CCEEIHH CCCEEHH",
+   "hints": "terra tirar trair teria entra anime matei entrar manter mentir terminar"
+  }
+ ],
+ "pico-outono": [
+  {
+   "letters": "TROPECAR",
+   "grid": "AABBBCC AAABBCC AAABECC FFEEEII FFDDEIH FGGDDIH GGGDDHH",
+   "hints": "copa arte erro peça caro parte certo terra perto carro época cortar trocar pacote operar torcer acerto tropeçar"
+  },
+  {
+   "letters": "MEDIACAO",
+   "grid": "HHHGAAA HGGGAAA DDGFCAA DDFFCCC DDFFCCB IIEEEBB IIEEBBB",
+   "hints": "cada meio medo maio cima acima média médio moeda ácido caído edição comida médico cadeia médica adição mediação"
+  }
+ ],
+ "cagarros-outono": [
+  {
+   "letters": "MOCIDADE",
+   "grid": "CCBBBAA CCCBAAA CEBBAAA EEEDGGG FEDDDGG FFDDIHH FFIIIHH",
+   "hints": "meio medo maio cima cedo idade média médio moeda ácido caído cidade edição comida médico médica décimo mocidade"
+  },
+  {
+   "letters": "PREGUICA",
+   "grid": "AAACCCD AAABCDD AABBCDD EBBBIII EEEHHHI EFFGHJJ FFGGGJJ",
+   "hints": "peça cair rica grau guia agir pega cria pegar perca parei paguei preguiça"
+  }
+ ],
+ "sete-cidades-outono": [
+  {
+   "letters": "SIMETRIA",
+   "grid": "AAACBBB AAACCCB AADCCBB DDDGGFF DEDGGFF EEIGHHF EEIIIHH",
+   "hints": "três sair site arte tema estar síria seria emitir sétima seriam simetria"
+  },
+  {
+   "letters": "VOLTAGEM",
+   "grid": "EEEDDCC EEDDDCC FFFGBBC FGGGBBB HIIJBAA HIIJAAA HHJJAAA",
+   "hints": "além algo alto vale tema leva alvo mato volta metal móvel motel voltam voltagem"
+  }
+ ],
+ "santa-luzia-outono": [
+  {
+   "letters": "PRESENCA",
+   "grid": "GEEEAAA GEECAAA GGCCCAA JJJCBBB IIJFFBB IHFFDDB IHHHDDD",
+   "hints": "pena cena peça acre sena cera carne perna césar perca persa secar pensar nascer presença"
+  },
+  {
+   "letters": "PECUARIA",
+   "grid": "BBBCAAA BBBCAAA EECCCAA EFFFJJJ EEFGIIJ DDGGIHH DDDGIHH",
+   "hints": "para cara área peça cair capa rica cria praia praça areia perca pareça pecuária"
+  }
+ ],
+ "garranos-outono": [
+  {
+   "letters": "LEVANTAR",
+   "grid": "DDDCCBB EDDCCBB EEFFCBB EEFFFGG AAAIIGG AAIIHGH AAAIHHH",
+   "hints": "levar natal letra arena lavar valer altar naval trava alerta levantar"
+  },
+  {
+   "letters": "CARDIACO",
+   "grid": "IIHHAAA IHHHAAA IIBFFAA BBBFFDD GBBFDDC GGEEDCC GGEEECC",
+   "hints": "rádio ácido corda circo caçar caído odiar criado criada adição cardíaco"
+  }
+ ],
+ "ponte-de-lima-outono": [
+  {
+   "letters": "PONTEIRO",
+   "grid": "EEDDCCC EEDDCBB EIHDCBB IIHHHBB IIHGGAA FFGGAAA FFFGAAA",
+   "hints": "noite norte ponto perto porto preto reino torno ponte peito pronto treino pintor ponteiro"
+  },
+  {
+   "letters": "DOUTRINA",
+   "grid": "AAAEEEF AAAEEFF AABBBFF CCBBIII CCBGIHI CDDGHHH DDDGGGH",
+   "hints": "outra união autor rádio torna áudio turno notar odiar ronda rotina doutrina"
+  }
+ ],
+ "moledo-outono": [
+  {
+   "letters": "CONGELAR",
+   "grid": "IIIBGGG IIBBBHG EEBBHHG EEFFFHH EDFCAAA DDFCCAA DDCCAAA",
+   "hints": "geral claro longe longa negro cargo carne calor negra lance colega congelar"
+  },
+  {
+   "letters": "ORQUIDEA",
+   "grid": "JJJBAAA IJBBAAA IBBBCAA IIHCCDD HHHCCDD GFFFEED GGGFEEE",
+   "hints": "aqui raio dura quão duro roda euro doar daqui rádio áudio roque odiar queria orquídea"
+  }
+ ],
+ "trajes-outono": [
+  {
+   "letters": "CRIADORA",
+   "grid": "FEEEAAA FFEEAAA FFGHAAB GGGHBBB CCGHHBB CCIIDDD CCIIDDD",
+   "hints": "cada cara ação cair rico carro criar rádio ácido corda radar criado criada adorar adição criadora"
+  },
+  {
+   "letters": "RENEGADO",
+   "grid": "FEEECCC FEEDDCC FFGDDBB GGGDBBB HJJJABA HHIJAAA HIIIAAA",
+   "hints": "onde onda dona roda dano doar gene grão negro negra renda aonde droga negar grande género renegado"
+  }
+ ],
+ "soajo-outono": [
+  {
+   "letters": "CAPOEIRA",
+   "grid": "CCCFEEE CCCFFEE DDDFFBB DIIIBBB DDIHBAA GGHHAAA GGGHAAA",
+   "hints": "para cara área ação copa pirão época praia preço praça areia reação apoiar poeira copiar capoeira"
+  },
+  {
+   "letters": "TOLERADO",
+   "grid": "CCDDAAA CCCDAAA JJIDDAA JJIIIEE BHHHGEE BBHGGEF BBBGFFF",
+   "hints": "todo toda lado dela real alto arte tela tarde letra dólar delta lorde relato tolerado"
+  }
+ ],
+ "desfolhada-outono": [
+  {
+   "letters": "NAMORADA",
+   "grid": "AAABBCC AABBBCC AAABDCC HGGGDDD HGGFDED HHIFEEE IIIFFFE",
+   "hints": "nada amor arma anda mora andar drama norma ronda nadar mandar amador morada romana namorada"
+  },
+  {
+   "letters": "MELHORIA",
+   "grid": "BBBHHEE BBCHHEE BCCIGGE CCCIIGG DDAIAGF DDAAAFF DDAAAFF",
+   "hints": "além meio hora amor real maior irmão olhar moral herói email melhor milhão orelha melhoria"
+  }
+ ],
+ "galo-outono": [
+  {
+   "letters": "CONDENAR",
+   "grid": "EEBBHHH EEEBBHG JJIBBGG JJIIIFG AADDFFF AAADDCC AAADCCC",
+   "hints": "onde cedo cena doce onda caro dona roda carne renda aonde corda conde credo doença recado condenar"
+  },
+  {
+   "letters": "CRIATURA",
+   "grid": "CCDDDFF CCDDGFF CBBHGGG BBBHHEE AABIHEE AAAIIJE AAAIJJJ",
+   "hints": "cara cair tira rica cria raça cura taça tirar criar carta atuar citar curar atrair curtir atirar criatura"
+  }
+ ],
+ "guimaraes-outono": [
+  {
+   "letters": "PATRIOTA",
+   "grid": "CCCEAAA CDDEAAA CDEEEAA DDGGGII BBFGGII BBFFHHI BBFFHHH",
+   "hints": "pirão porta praia prata prato parto pátio trato tropa torta apoiar pátria patrão pirata patriota"
+  },
+  {
+   "letters": "RETIRADA",
+   "grid": "AAADDDE AAADDEE ABAHHEE BBBHIII BBHHGII FFGGGCC FFFGCCC",
+   "hints": "tarde terra tirar areia dieta radar trair direta atrair deitar atirar retirada"
+  }
+ ],
+ "lencos-outono": [
+  {
+   "letters": "NAMORADO",
+   "grid": "BCCCIII BBBCIHI BBDCEHH DDDEEHH AADEEGG AAAFFFG AAAFFGG",
+   "hints": "andar drama norma ronda nadar adoro manda mandar amador morada romano namorado"
+  },
+  {
+   "letters": "LAMENTAR",
+   "grid": "EEEIIIH DEEIIHH DDDCGHH DCCCGGG AAACBFG AAABBFF AABBBFF",
+   "hints": "natal matar letra metal arena alemã marta trama malta altar manter alerta mental alarme lamentar"
+  }
+ ],
+ "canicada-outono": [
+  {
+   "letters": "REPOUSAR",
+   "grid": "BBBCCCD BBBCCDD FFGGEDD FFGGEEE FHHGEAA IIHHAAA IIIHAAA",
+   "hints": "super roupa persa ópera pesar serão preso operar repousar"
+  },
+  {
+   "letters": "LIMONADA",
+   "grid": "DDDCCAA DDCCAAA GGGCAAA GHHHEEE JJBHIFE JBBIIFE JBBBIFF",
+   "hints": "nada lado maio alma lima anda onda moda ainda linda lindo limão mania animal lâmina limonada"
+  }
+ ],
+ "bom-jesus-outono": [
+  {
+   "letters": "GRATIDAO",
+   "grid": "AAAFEEE AAAFFEE AAFFCCC GGIIICC GGDDICB HGDDDBB HHHDBBB",
+   "hints": "toda data tiro dito tira agora rádio droga grito gorda trigo artigo garota dragão adotar gratidão"
+  },
+  {
+   "letters": "CARDAPIO",
+   "grid": "AAAGFFF AAAGGFH AACGGFH CCCIIHH BCCIIDD BBEEEDD BBBEEDD",
+   "hints": "para cada cara ação copa pirão praia rádio praça piada cópia rápido criado padrão criada rápida apoiar cardápio"
+  }
+ ],
+ "arado-outono": [
+  {
+   "letters": "CORTANTE",
+   "grid": "CCCBAAA CCBBAAA ECBBBAA EEGGHHH EEGGGHF IIDDDFF IIDDDFF",
+   "hints": "arte nota cena caro neto então conta tanto certo norte certa contra centro tentar contar teatro cantor cortante"
+  },
+  {
+   "letters": "LIMPADOR",
+   "grid": "AAAGGGH AAAGGHH BAAIIHD BBBIDDD CBBIDDF CCCEEFF CCEEEFF",
+   "hints": "lado amor maio pior irmã pirão maior irmão rádio lidar moral rápido marido limpar limpador"
+  }
+ ],
+ "albergaria-outono": [
+  {
+   "letters": "DIMENSAO",
+   "grid": "DDDCCGG DDDCCGG BBBCCFG BBEEFFF BAAEFII AAAEEHI AAAHHHI",
+   "hints": "onde nome meio medo maio menos média médio aonde moeda senão demais senado imenso imensa dimensão"
+  },
+  {
+   "letters": "ARAMAICO",
+   "grid": "BBBCAAA FBBCAAA FBCCCAA FFDDGGG HHDDEEG HIDEEJJ HIIIEJJ",
+   "hints": "cara amor maio cima ação irmã cama cair maior março irmão acima marca micro câmara aramaico"
+  }
+ ],
+ "clerigos-outono": [
+  {
+   "letters": "DIAGONAL",
+   "grid": "EEEDBBB EEDDBBB JJIDDFF JJIIGGF AAIHGCF AAAHGCC AAAHHCC",
+   "hints": "nada lado algo liga anda onda dona lago ainda linda lindo longa lagoa angola diagonal"
+  },
+  {
+   "letters": "FANATICO",
+   "grid": "EEDDDCC EEDDCCC JEFFFBB JJFGBBB IJGGBAA IHHGAAA IIHHAAA",
+   "hints": "fato ação nota anti toca taça cana cota conta facto canto nação cinto fiança fanático"
+  }
+ ],
+ "rabelos-outono": [
+  {
+   "letters": "NEGOCIAR",
+   "grid": "FFCCBBB FFCCBBB FGECDDD GGEEEDD GGIHEAA IIIHAAA IHHHAAA",
+   "hints": "reino negro cargo carne negra negar ícone região negociar"
+  },
+  {
+   "letters": "PULMONAR",
+   "grid": "AAAGGGF AAACGFF AACCCHF BBBCJHH BBBJJJH EEDDDII EEEDDII",
+   "hints": "numa amor paul mora rumo ramo mano pura plano roupa moral aluno amplo moura normal pulmão pulmonar"
+  }
+ ],
+ "caves-outono": [
+  {
+   "letters": "SELETIVA",
+   "grid": "IIIHAAA IIHHAAA GGHHABA GGEEBBB CGFEEBB CCFEDDD CCFFFDD",
+   "hints": "elite vital selva lista vista silva leste eleita seletiva"
+  },
+  {
+   "letters": "BANCARIO",
+   "grid": "BBDDAAA BBBDAAA IIBDDAA IIGGCCC HIGFFCC HGGFFEE HHHFEEE",
+   "hints": "banco braço nação barco cobra bacia barão banca branco branca abraço baiano bancário"
+  }
+ ],
+ "foz-outono": [
+  {
+   "letters": "REGISTAR",
+   "grid": "HHIIAAA GHHIAAA GHIIAAF GGGEFFF BBDEEEF BBDDECC BBDDCCC",
+   "hints": "estar terra tirar gerar tigre grita trair gerir gritar grátis reagir registar"
+  },
+  {
+   "letters": "CALDEIRA",
+   "grid": "IIIFDDD HIIFFFD HHGFEED HHGGGEE AAABGEC AAABBCC AABBBCC",
+   "hints": "líder lidar clara areia ideal calar ceará criada cadeia aldeia racial caldeira"
+  }
+ ],
+ "senhor-da-pedra-outono": [
+  {
+   "letters": "PROFECIA",
+   "grid": "FFFEAAA FFEEAAA IDDEEAA IDDDCCC IIDHCBC GGHHBBC GGGHBBB",
+   "hints": "fora copa pior café peça pirão ficar época preço cópia fraco poeira copiar pareço profecia"
+  },
+  {
+   "letters": "RETRACAO",
+   "grid": "DIIIAAA DDIHAAA DDDHABA GGHHBBB GGEEEBB GFFECCC FFFECCC",
+   "hints": "cara área ação arte erro certo terra carro certa corte carta cartão reação cortar trocar torcer acerto retração"
+  }
+ ],
+ "ribeira-outono": [
+  {
+   "letters": "PONTARIA",
+   "grid": "EEEHHGG EEHHGGF BBIIGFF BBBIIFF ABACDDD AAACCDD AAACCCD",
+   "hints": "para tipo pior nota tiro pirão porta praia torna ponta pinto apoiar pronta rotina pintar pátria patrão pontaria"
+  },
+  {
+   "letters": "METALICO",
+   "grid": "IIGGGFF IDGGFFF IDDHHEE DDDHHEE AAABCCE AABBBCC AAABBCC",
+   "hints": "além meio alto maio cima clima ótima metal lição email ética comité aceito coleta metálico"
+  }
+ ],
+ "serralves-outono": [
+  {
+   "letters": "TROPICAL",
+   "grid": "CCFFFDD CCEFFDD CCEIDDH EEEIIHH AAABIGH AABBBGG AAABBGG",
+   "hints": "tipo alto copa pior tiro pirão claro porta troca tocar palco portal copiar triplo tropical"
+  },
+  {
+   "letters": "MARCIANO",
+   "grid": "AAACBBB AAACCBB AACCCDB HGGGDDD HGGFEDD HHIFEEE IIIFFFE",
+   "hints": "cara amor maio cima ação maior março irmão acima marca nação romana marina caíram marciano"
+  }
+ ],
+ "ria-outono": [
+  {
+   "letters": "TRANSPOR",
+   "grid": "HHHGBBB IIHGBBB IJJGGFF IJJEEEF AACCEDF AAACEDD AAACCDD",
+   "hints": "após trás nota rosa ator rota sopa raro porta santo torna ponta prato parto tornar pastor pronta postar transpor"
+  },
+  {
+   "letters": "LIMITADO",
+   "grid": "BBBJGGG BBJJHGF EBEJHHF EEEIHFF AAIIIDD AAACCDD AAACCCD",
+   "hints": "toda lado alto maio lima dito mato toma ótima limão latim idiota idioma limitado"
+  }
+ ],
+ "costa-nova-outono": [
+  {
+   "letters": "COSTEIRO",
+   "grid": "AAAGHHH AAAGGGH AACGIIH CCCFIII BCFFFED BBFEEED BBBEDDD",
+   "hints": "certo sério sorte corte crise rosto setor sócio terço troco sector costeiro"
+  },
+  {
+   "letters": "AMENDOIM",
+   "grid": "FFHHIII FFGHHDI CGGGDDD CCCEEED CAABEEJ AAABBJJ AAABBBJ",
+   "hints": "onde nome meio medo maio meia onda moda média médio aonde moeda mandei amendoim"
+  }
+ ],
+ "barra-outono": [
+  {
+   "letters": "DESPERTA",
+   "grid": "HHBBBAA HHBBAAA HIGBAAA IIGGCCC IIGGFDC EEFFFDC EEEFDDD",
+   "hints": "parte estar tarde perda padre pedra preta deter persa pesar parede detrás desperta"
+  },
+  {
+   "letters": "DETENCAO",
+   "grid": "AAAHHHJ AAAHIIJ BAAIIJJ BBBFDDD BBFFDDC EEFGGCC EEEGGCC",
+   "hints": "onde toda nota cedo cena doce onda dona então conta canto aonde cento conde doença doente detenção"
+  }
+ ],
+ "leitao-outono": [
+  {
+   "letters": "ENGORDAR",
+   "grid": "FFFGGII FFGGGIH BBBCIIH BBCCHHH ABACCEE AAADDEE AAADDDE",
+   "hints": "redor negro negra renda aonde droga gerar negar grade gorda grande engordar"
+  },
+  {
+   "letters": "MEDIANTE",
+   "grid": "AABBBHH AAABBHH AAABIIH DDDEIII CDDEGGG CEEEFFG CCCFFFG",
+   "hints": "média dieta mente anime dente mande tende metade diante mediante"
+  }
+ ],
+ "luso-outono": [
+  {
+   "letters": "CISTERNA",
+   "grid": "IIBBAAA IIBBBAA HHHBAAA HDDDFFF GDDDFCF GGEECCC GGEEECC",
+   "hints": "três sair site arte trás estar nesta certa crise terça carne sentir sentar nascer cristã cisterna"
+  },
+  {
+   "letters": "PEITORAL",
+   "grid": "BBBEEEF BBCEEFF BCCIIFF CCCIHHH DDGIHAA DDGGAAA DDGGAAA",
+   "hints": "pelo pela tipo real alto pirão parte perto porta preto letra teoria portal leitor relato poeira triplo peitoral"
+  }
+ ],
+ "fonte-fria-outono": [
+  {
+   "letters": "COMPRIDA",
+   "grid": "AAAFFFH AAAFFHH AACGDDH CCCGGDD BCCGGDD BBEEEII BBBEEII",
+   "hints": "amor maio cima copa pior pirão maior março campo irmão rádio rápido comida criado marido compra copiar comprida"
+  },
+  {
+   "letters": "FREATICO",
+   "grid": "HHIIDDD HGIICDD HGGFCCD GGFFCCC BBEFFAA BBEEAAA BBEEAAA",
+   "hints": "fora fato arte café face ficar certo forte certa corte troca teoria oferta acerto freático"
+  }
+ ],
+ "bucaco-outono": [
+  {
+   "letters": "CORTESIA",
+   "grid": "BBBGFFF BBBGGFF IIHGGEE IIHHHEE AACCCDE AAACCDD AAACDDD",
+   "hints": "três sair site isto arte coisa estar certo sério costa sorte teoria cristã sector sertão acerto cortesia"
+  },
+  {
+   "letters": "PANDEIRO",
+   "grid": "BBGGEEE BBGGECE BBGFCCC DDDFFCC DDDFFAA HIIIAAA HHHIAAA",
+   "hints": "onde pena pior raio onda pirão poder pedir rádio reino perda rápido prédio perdão poeira pandeiro"
+  }
+ ]
+}

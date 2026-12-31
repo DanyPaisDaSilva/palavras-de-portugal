@@ -1,0 +1,79 @@
+== azibo | Praia do Azibo
+page: https://www.e-konomista.pt/fraga-da-pegada-azibo/
+photo: azibo.png - river beach in summer seen from the shore across the water (page's share image); azibo-2.png - lake, wooded island and pontoon from the rocks above
+details: sand strip on the right with bathers and coloured parasols; red lifeguard shelter; big red-and-white lifebuoy on a pole; wooden pergola frame and ramp into clear blue water; far shore with golden fields, vine rows and a village of red roofs on a low hill; (photo 2) round wooded island and comb-shaped pontoon
+fact: Na praia da Fraga da Pegada, no Azibo, a água no verão costuma passar os 22 graus.
+factpage: https://www.e-konomista.pt/fraga-da-pegada-azibo/ - water normally above 22 °C
+autumn: beach empty, no parasols (bathing season ends in September), trees yellowing, migrating herons and waders
+winter: bare trees, brown hills, deep blue or grey water, nobody
+spring: green fields, yellow flowers, full lake
+
+== azibo-outono | Praia do Azibo (outono)
+page: https://birdingplaces.eu/birdingplaces/portugal/albufeira-do-azibo
+photo: azibo-outono.png - calm lake from the shore; season looks like WINTER (bare trees), no autumn photo found
+details: wide dark-blue rippled water; low rounded hills on the horizon; small flat islets with bushes; one dark evergreen tree and a thin bare tree at the right edge; pale blue sky with a long thin cloud; no people
+fact: No outono, garças e aves limícolas param na albufeira do Azibo durante a migração.
+factpage: https://birdingplaces.eu/birdingplaces/portugal/albufeira-do-azibo - stopover for herons and shorebirds in spring and autumn migration
+autumn: trees on shores and islets yellow and brown, birds on the water, soft light
+winter: bare branches, brown banks
+spring: green banks, flowers, birds
+
+== braganca-outono | Castelo de Bragança
+page: https://www.vagamundos.pt/visitar-braganca-roteiro/
+photo: braganca-outono.png - keep and outer wall seen from the esplanade at ground level (cloudy, green trees, looks late summer/early autumn)
+details: tall square keep in golden-brown stone with merlons and small round turrets at the corners; arched windows high up; lower wall with several round bastions with merlons; small arched gate right of centre; small square tower with red tile roof on the right; trees on both sides, bare earth in front
+fact: Desde 1936, a torre de menagem do castelo de Bragança guarda o Museu Militar.
+factpage: https://dicadeportugal.com/braganca/castelo-de-braganca-em-portugal/ - keep houses the Military Museum since 1936
+autumn: trees yellow and orange, fallen leaves, clouds, coats
+winter: bare trees, frost or snow, cold clear sky
+spring: fresh green trees and grass, flowers
+
+== mirandela-outono | Ponte de Mirandela
+page: https://www.vagamundos.pt/visitar-mirandela-roteiro/
+photo: mirandela-outono.png - side of the bridge from near one end; mirandela-outono-2.png - whole bridge from the riverside (has title text over the sky); sunny, yellowing trees, early autumn look
+details: long low bridge with many arches of unequal shape and width (some pointed); big triangular/sloped stone cutwaters; golden-beige stone; green iron railing and green lantern posts on top; wide still blue river with reflections; town with red roofs and a tall stone church tower behind
+fact: No outono, as árvores douradas e a ponte velha espelham-se nas águas calmas do Tua.
+factpage: https://www.vagamundos.pt/visitar-mirandela-roteiro/ - the bridge's reflection in the river is the town's postcard view (golden trees are from the photo)
+autumn: plane trees and willows yellow, leaves floating, low light
+winter: bare trees, higher river, fog
+spring: light green trees, full river, flowers
+
+== castanhas-outono | Castanhas de Vinhais
+page: https://www.e-konomista.pt/rota-dos-castanheiros/
+photo: castanhas-outono.png - open burrs on the chestnut tree (page is about the Bragança area, Salsas, not Vinhais); castanhas-outono-2.png - fallen burrs and dry leaves, from https://lifecooler.com/artigos/o-tempo-das-castanhas/20461/ (Terra Fria trip). No picking or roasting-drum photo of Vinhais found
+details: round spiny burrs, yellow-green turning orange-brown; burrs split showing glossy red-brown chestnuts; long narrow leaves with saw-toothed edges; on the ground a thick layer of curled brown and orange leaves with empty burrs
+fact: Na Rural Castanea, em Vinhais, um assador gigante assa castanhas: «Quentes e boas!»
+factpage: https://www.e-konomista.pt/festa-da-castanha-tradicao-vinhais/ - festival has a giant roaster; sellers cry "Quentes e boas!"
+autumn: burrs open and fall, people gather chestnuts into baskets, leaves turn yellow, warm clothes
+winter: bare huge trunks, brown leaves, frost
+spring: new leaves; (flowers come in early summer, pale yellow catkins)
+
+== pauliteiros-outono | Pauliteiros de Miranda
+page: https://www.e-konomista.pt/miranda-do-douro-roteiro/
+photo: pauliteiros-outono.png - dancers in the square before the Museu da Terra de Miranda (onlookers in coats, cool season)
+details: white shirts and white frilled skirts; brown vests with dark embroidery; black hats with flowers and ribbons; colourful embroidered cloths hanging at the waist; striped knitted socks and brown leather boots; a short wooden stick in each hand, raised and crossed
+fact: As danças dos Pauliteiros chamam-se «lhaços» em mirandês e começam ao sinal do gaiteiro.
+factpage: https://www.dnoticias.pt/2025/4/7/444426-dancas-rituais-dos-pauliteiros-nas-festas-de-miranda-sao-patrimonio-cultural-imaterial/ - dances are called lhaços; bagpiper signals the entrance
+autumn: onlookers in coats and scarves, soft light
+winter: heavier clothes, festivals around Christmas and São Brás
+spring: lighter clothes, outdoor festivals
+
+== douro-internacional-outono | Arribas do Douro
+page: https://www.vagamundos.pt/miradouros-douro-internacional/
+photo: douro-internacional-outono.png - gorge from São João das Arribas viewpoint (season not certain); no vultures visible
+details: deep narrow gorge with steep grey rock cliffs on both sides; blue river winding into the distance; flat plateau tops; flat pale rock ledge in the foreground; a holm-oak-like tree on the left; olive-green scrub with yellow patches
+fact: Junto ao miradouro de São João das Arribas há um castro da Idade do Ferro e uma capela.
+factpage: https://www.vagamundos.pt/miradouros-douro-internacional/ - viewpoint beside an Iron Age castro and the São João chapel
+autumn: deciduous shrubs and trees yellow and rust, holm oaks stay green, grey clouds, griffons soaring
+winter: brown vegetation, mist in the gorge
+spring: green slopes, yellow broom
+
+== rio-de-onor-outono | Rio de Onor
+page: https://www.e-konomista.pt/rio-de-onor/
+photo: rio-de-onor-outono.png - village from river level looking to the old bridge (clearly autumn)
+details: schist and stone houses with slate roofs and wooden balconies on the left, red-brown doors and window frames; small stone arched bridge in the distance; still river mirroring everything; grassy bank and path with green lantern posts on the right; orange and red trees; misty hill behind
+fact: Uma ponte antiga une as duas margens da aldeia, de ruas estreitas e casas de xisto.
+factpage: https://www.e-konomista.pt/rio-de-onor/ - old bridge links the banks; narrow streets with dark schist houses
+autumn: orange and red trees, yellowing grass, mist
+winter: fog, cold, bare trees, chimney smoke
+spring: green banks and trees, blossom

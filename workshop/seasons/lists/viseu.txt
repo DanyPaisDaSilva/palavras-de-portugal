@@ -1,0 +1,13 @@
+- ecopista | Ecopista do Dão | SUMMER picture (light, trees and people of July/August); no fact yet
+- viseu-outono | Sé de Viseu | summer fact: As abóbadas são do tempo dos Descobrimentos. O pintor Grão Vasco trabalhou para esta Sé.
+- dao-outono | Vinhas do Dão | summer fact: A região foi demarcada em 1908. As serras à volta protegem as vinhas do vento do mar.
+- ucanha-outono | Ponte fortificada de Ucanha | new place, no fact yet
+- pena-aldeia-outono | Aldeia da Pena, São Pedro do Sul | summer fact: Chamam-lhe a aldeia onde o morto matou o vivo: num funeral, o caixão caiu em cima de quem o levava.
+- ecopista-outono | Ecopista do Dão | returns from the new summer level above, needs another fact
+- remedios-outono | Santuário dos Remédios, Lamego | summer fact: São 686 degraus até ao santuário. A obra começou em 1750 e só acabou em 1905.
+- macas-outono | Maçãs de Armamar | new place, no fact yet
+- sao-mateus | Feira de São Mateus, Viseu | CHECK ONLY: summer festival, for comparing the drawing
+- remedios | GREEN: the old summer picture shows autumn leaves; make remedios-verde with green trees as in July
+- dao | GREEN: the old summer picture shows autumn leaves; make dao-verde with green trees as in July and no grape harvest (green vines, people walking or tasting)
+- sao-mateus | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
+- dao | OLD: summer picture drawn without a photo, compare it (see DRAW.md)
