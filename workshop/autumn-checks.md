@@ -1,4 +1,4 @@
-# The 147 checks of autumn
+# The checks of autumn
 
 What the scripts in tools/ test, in words. tools/check-all.py runs them.
 
@@ -43,11 +43,14 @@ The screens are 375 × 667, 390 × 844, 393 × 852 and 430 × 932.
 
 #### The update
 
-- **U1.** DONE gets the update while the old game is open: the old game keeps working until it is closed.
-- **U2.** DONE opens the game again: the new version starts on the home screen, without the loading screen.
+- **U1.** DONE gets the update while the version from before the seasons is open: when everything is stored, the new version starts by itself, with the progress.
+- **U2.** Opened again without a new version: the loading screen, then the home screen within 3 seconds, also without internet.
 - **U3.** The update downloads none of the 74 unchanged summer pictures.
 - **U4.** The connection drops half way through the update: the old version still works, and the next opening continues without repeating a file.
 - **U5.** All files for the phone together are at most 25 MB.
+- **U6.** A phone with this version opens the game and there is a new one: the loading screen says *Há novidades no teu jogo!*, then the new version starts without closing the game. A half-done level is still there.
+- **U7.** The connection drops half way through such an update: within 12 seconds she can play the version she has, and the next opening finishes the update.
+- **U8.** Back in the game after 20 seconds: nothing happens. Back after 5 minutes: the new version starts, and a half-done level is still there.
 
 
 #### Home screen

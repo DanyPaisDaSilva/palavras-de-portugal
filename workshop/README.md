@@ -6,7 +6,7 @@ Everything that is needed to draw and check the next seasons. Nothing here is pa
 | --- | --- |
 | `drawing/` | The drawing kit (`kit.py`, `autumn.py`, `pic.py`) and one script per picture in `scenes/` |
 | `seasons/` | How photos are found (`FINDER.md`), the rules for drawing (`DRAW.md`), how letters are chosen (`make_sets.py`, `themes.py`), what was looked at (`looked/`, `notes/`), made-up progress for the test phones (`phones/`) and the tools for the test report |
-| `autumn-checks.md` | The 147 checks of autumn in words |
+| `autumn-checks.md` | The checks of autumn in words |
 
 The scripts expect `drawing/` in `/home/claude/drawing`, `seasons/` in `/home/claude/work/seasons` and the game in `/home/claude/palavras-de-portugal`.
 
