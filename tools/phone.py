@@ -43,6 +43,8 @@ def lines_of(w): t = json.dumps(w, ensure_ascii=False); return t
 
 def HOOKED():          # the game with a way in for the tests: __e runs a line inside it
     t = open(f'{ROOT}/game.js', encoding='utf8').read().rstrip(); assert t.endswith('}'); return t[:-1] + ';window.__e=s=>eval(s)}'
+# a sign, a padlock or the flag: false when there is none, true when it can be seen, 'hidden' when it is there but can't be seen
+SEEN = "e=>!e?false:[...e.querySelectorAll('rect,path,circle')].every(x=>{const r=x.getBoundingClientRect();return Math.max(r.width,r.height)>2&&x.checkVisibility({opacityProperty:true,visibilityProperty:true})})||'hidden'"
 class Phone:
     def __init__(s, br, w=390, h=700, sw='block', sharp=2, **k):
         s.c = br.new_context(viewport={'width': w, 'height': h}, has_touch=True, device_scale_factor=sharp, service_workers=sw, **k); s.p = s.c.new_page()
@@ -72,7 +74,7 @@ class Phone:
     def again(s, wait=700): s.p.reload(); s.wait(wait)                                     # closed and opened again
     def text(s, q): return s.js("q=>document.querySelector(q)?.innerText.trim().replace(/\\s*\\n+\\s*/g,' ')??null", q)
     def on(s): return s.js("()=>{const h=document.getElementById('home'),m=document.getElementById('map');return document.getElementById('loading').classList.contains('open')?'load':h.classList.contains('open')?'home':m.classList.contains('all')?'map':m.classList.contains('dist')?'district':m.classList.contains('one')?'large':document.getElementById('app').dataset.phase}")
-    def cards(s): return s.js("[...document.querySelectorAll('.season')].map(c=>({name:c.querySelector('p').firstChild.textContent,small:c.querySelector('small').textContent,lock:!!c.querySelector('.lk'),sign:!!c.querySelector('.sign'),img:c.querySelector('img')?.getAttribute('src')??null}))")
+    def cards(s): return s.js("q=>{const seen=eval(q);return [...document.querySelectorAll('.season')].map(c=>({name:c.querySelector('p').firstChild.textContent,small:c.querySelector('small').textContent,lock:seen(c.querySelector('.lk')),sign:seen(c.querySelector('.sign')),img:c.querySelector('img')?.getAttribute('src')??null}))}", SEEN)
     def write(s, w, v=3): w = {**w, 'v': v} if v > 2 else w; s.js('''([k,t])=>{const s=t=>{let h=5381;for(let i=0;i<t.length;i++)h=(h*33^t.charCodeAt(i))>>>0;return h.toString(36)};for(const i of [0,1])localStorage.setItem(k+'-'+i,JSON.stringify({v:%d,n:Date.now(),sum:s(t),data:t}))}''' % v, [KEY, json.dumps(w)])
     def put(s, whole={}, **k):
         w = s.st(); w.update(whole); w['stops'][w['cur']].update(k); w['seen'] = w.get('opened', []); s.write(w); s.reload()
