@@ -13,7 +13,7 @@ def play(f, stop, k, bad):
         f.swipe(w, 260); got = [x[1] for x in f.cur()['found']]; assert plain(w) in got, f'{w} not accepted'
         if n < len(ws) - 1 and n % 3 == 0: f.p.wait_for_function("document.getElementById('msg').className==='mean'", timeout=5000); assert f.meaning() == [w, MEAN[w]], f'meaning of {w}: {f.meaning()}'
     f.wait(500); f.p.touchscreen.tap(190, 320); f.p.wait_for_function("document.querySelectorAll('.piece.img').length===document.querySelectorAll('.piece').length", timeout=16000); f.wait(500); fit('picture')
-    assert f.js("document.getElementById('board').children.length") == season(stop)['frame'] ** 2, 'frame'; f.picture(); fit('arrival')
+    assert f.js("document.getElementById('board').children.length") == season(stop)['frame'] ** 2, 'frame'; f.picture(); f.p.wait_for_function("document.getElementById('end').getAnimations().every(a=>a.playState==='finished')", timeout=9000); fit('arrival')      # measured when the text has slid into place
     got = f.js("[document.getElementById('et').textContent,document.getElementById('ef').textContent]"); assert got == [stop['title'], stop['fact']], f'arrival {got}'
     assert f.cur()['done'] and f.js("async s=>{const i=new Image();i.src=s;await i.decode();return i.naturalWidth}", stop['picture']) == 900, 'picture'
 def onward(f, stop, nxt, where, shots=False):
