@@ -56,7 +56,7 @@ def levels(br):
     few = []; harder = []; rude = []; plural = []
     for q in MINE:
         for s in q['sets']:
-            if W.spare(s['letters'], sizes(s)) < 1: few.append(s['letters'])
+            if W.spare(s['letters'], sizes(s)) < W.ENOUGH[q['season']]: few.append(s['letters'])
             for h in s['hints'].split():
                 if not W.decent(h): rude.append(h)
                 if W.singular(W.plain(h)): plural.append(h)

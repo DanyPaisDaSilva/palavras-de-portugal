@@ -35,7 +35,7 @@ Anyone with that address can open the game. The page asks search engines not to 
 
 1. Open the address in **Safari**.
 2. Tap Share, then **Adicionar ao ecrã principal**.
-3. Open the game from the new icon while still online, on Wi-Fi: the first time it downloads everything, about 20 MB, and shows how far it is. When the home screen appears, it is ready to play without internet.
+3. Open the game from the new icon while still online, on Wi-Fi: the first time it downloads everything, about 23 MB, and shows how far it is. When the home screen appears, it is ready to play without internet.
 4. Turn on flight mode once and open it again, to be sure.
 
 Always play from the icon: progress made in Safari may not move over to it. Progress is kept only on that phone, and deleting the icon deletes it.
