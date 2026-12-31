@@ -72,7 +72,7 @@ To go back to an earlier version, undo the change on `staging` (`git revert`), b
 
 `tools/build.py` needs only Python 3. It writes `levels.js`, `meanings.js` and `sw.js`, so don't change those by hand. It stops when a level is too hard, a word has no meaning, a line is too long or a picture is missing.
 
-Phones download an update in the background and use it the next time the game is opened. They only fetch the files that changed, and progress stays.
+Every time the game opens, the loading screen looks for a new version. If there is one, it stays until everything is stored, and the new version starts at once. Without internet, or when the connection drops, the version on the phone opens. Phones only fetch the files that changed, and progress stays.
 
 ## What is in the folder
 

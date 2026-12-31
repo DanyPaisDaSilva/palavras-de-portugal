@@ -513,22 +513,39 @@ function start(d){
 const ro=new ResizeObserver(()=>{layout();if($('map').classList.contains('all'))drawMap()});
 const hot=window.claude?.hot;hot?.snapshot?.(()=>W);
 
-/* the loading screen: only the first time, while sw.js stores the game on the phone. His feathers follow the bar */
-const loader={on:false,part:0,again:0,
- show(){if(this.on)return;this.on=true;$('lg').innerHTML=galo(SEASONS[0],'');$('loading').classList.add('open');this.step(0);this.words();
-  this.again=setInterval(()=>{this.words();sw_()},5000)},                                 // a download that stopped goes on by itself
- step(q){this.part=Math.max(this.part,q);$('lb').firstChild.style.transform=`scaleX(${this.part})`;$('lg').querySelectorAll('.fe path').forEach((f,i)=>f.setAttribute('fill',i<Math.floor(this.part*SEASONS[0].feathers+.001)?GALO[i%5]:'#e4dcc6'))},
- words(){const off=navigator.onLine===false;$('lt').textContent=off?'Sem internet.':'A preparar o teu jogo.';$('ls').innerHTML=off?'Continua assim que houver ligação.':'Só demora da primeira vez.<br>Deixa o jogo aberto.'},
+/* the loading screen, every time the game opens. first: sw.js stores the whole game on the phone. check: is there a new version?
+   new: there is, and the game starts again with it as soon as it is stored. His feathers follow the bar */
+const loader={on:false,why:'',part:0,again:0,moved:0,
+ show(why){this.why=why;this.moved=Date.now();if(!this.on){this.on=true;this.part=0;$('lg').innerHTML=galo(SEASONS[0],'');$('loading').classList.add('open');this.step(0)}this.words();
+  clearInterval(this.again);let k=0;this.again=setInterval(()=>{this.words();if(this.why==='check')return;
+   if(this.why==='new'&&(navigator.onLine===false||Date.now()-this.moved>1e4)){this.hide();return}                       // no connection: she plays the version she has
+   if(++k%5===0)sw_()},1000)},                                                             // a download that stopped goes on by itself
+ step(q){if(q>this.part){this.part=q;this.moved=Date.now()}$('lb').firstChild.style.transform=`scaleX(${this.part})`;$('lg').querySelectorAll('.fe path').forEach((f,i)=>f.setAttribute('fill',i<Math.floor(this.part*SEASONS[0].feathers+.001)?GALO[i%5]:'#e4dcc6'))},
+ words(){const off=this.why==='first'&&navigator.onLine===false;$('lt').textContent=off?'Sem internet.':this.why==='new'?'Há novidades no teu jogo!':'A preparar o teu jogo.';
+  $('ls').innerHTML=off?'Continua assim que houver ligação.':this.why==='new'?'Deixa o jogo aberto<br>só um momento.':this.why==='check'?'<br><br>':'Só demora da primeira vez.<br>Deixa o jogo aberto.'},
  async hide(full){clearInterval(this.again);if(!this.on)return;if(full){this.step(1);await wait(calm?100:500)}await anim($('loading'),[{opacity:1},{opacity:0}],{duration:300});this.on=false;$('loading').classList.remove('open')}};
 /* offline: sw.js keeps every file on the phone (websites only, not inside Claude) */
 let sw_=()=>{};
-if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&window.top===window){const sw=navigator.serviceWorker;let asked=0;
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')&&window.top===window){const sw=navigator.serviceWorker;let asked=0,first=!sw.controller,left=0,again=false;
+ try{again=sessionStorage.getItem('novo')==='1';sessionStorage.removeItem('novo')}catch{}
  /* asking again continues a download that stopped, and finds a new version */
  sw_=()=>sw.register('sw.js').then(r=>{if(!r.installing&&!r.waiting)return r.update()}).catch(e=>{if(e.name==='SecurityError'||e.name==='NotSupportedError')loader.hide()});
  const ask=()=>{if(Date.now()-asked<6e4)return;asked=Date.now();sw_()};
- if(!sw.controller){loader.show();sw.getRegistration().then(r=>{if(r?.active)loader.hide()}).catch(()=>loader.hide())}
- sw.addEventListener('message',e=>{const d=e.data||{};if(d.full)loader.hide();else if(d.all)loader.step(d.done/d.all)});
- ask();for(const e of ['online','offline'])addEventListener(e,()=>{loader.words();if(e==='online'){asked=0;ask()}});document.addEventListener('visibilitychange',()=>{if(!document.hidden)ask()});
- sw.ready.then(()=>{loader.hide(true);$('ready').textContent='Pronto para jogar sem internet';navigator.storage?.persist?.().catch(()=>{})})}
+ /* a new version that is stored takes over, and the page starts again. Progress is saved after every move */
+ const take=w=>{loader.step(1);try{sessionStorage.setItem('novo','1')}catch{}w.postMessage('go')};
+ const follow=r=>{const w=r.waiting||r.installing;if(!w)return false;loader.show('new');if(r.waiting)take(w);else w.addEventListener('statechange',()=>{if(w.state==='installed'&&loader.on)take(w)});return true};
+ const look=async()=>{const r=await sw.getRegistration();if(!r)return false;if(!r.waiting&&!r.installing&&navigator.onLine!==false)await Promise.race([r.update().catch(()=>{}),wait(3000)]);
+  while(pid!==null||drag)await wait(60);
+  if(!r.follows){r.follows=true;r.addEventListener('updatefound',()=>{if(loader.on&&loader.why==='new')follow(r)})}
+  return follow(r)};
+ sw.addEventListener('controllerchange',()=>{if(first)first=false;else location.reload()});
+ sw.addEventListener('message',e=>{const d=e.data||{};if(d.who)e.ports[0]?.postMessage('new');else if(d.full)loader.hide();else if(d.all)loader.step(d.done/d.all)});
+ if(first){loader.show('first');sw.getRegistration().then(r=>{if(r?.active)loader.hide()}).catch(()=>loader.hide());ask()}
+ else if(again)ask();
+ else{loader.show('check');look().catch(()=>false).then(found=>{if(!found)loader.hide(true)})}
+ for(const e of ['online','offline'])addEventListener(e,()=>{loader.words();if(e==='online'){asked=0;ask()}});
+ /* back after five minutes or more counts as opening the game again */
+ document.addEventListener('visibilitychange',()=>{if(document.hidden){left=Date.now();return}if(sw.controller&&left&&Date.now()-left>3e5&&!loader.on)look().catch(()=>{});else ask()});
+ sw.ready.then(()=>{if(loader.why==='first')loader.hide(true);$('ready').textContent='Pronto para jogar sem internet';navigator.storage?.persist?.().catch(()=>{})})}
 const go=d=>{start(d);ro.observe(app)};hot?.ready?hot.ready(go):go(hot?.data);
 }

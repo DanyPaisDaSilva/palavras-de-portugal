@@ -4,14 +4,15 @@
    Every file has a fingerprint made from its content, and is stored under that fingerprint. So a new version
    - downloads only the files that changed,
    - continues where it stopped when the connection drops,
-   - starts only when every file is there and correct. Until then the old version keeps working. */
+   - starts only when every file is there and correct. Until then the old version keeps working.
+   The page starts it: it shows the loading screen, says 'go' and loads again. Pages from before that existed can't, so they are loaded again from here. */
 const FILES = {
   "index.html": "b97dc371240d45c8",
   "style.css": "646101e3e34afe41",
   "map.js": "02ea30b6dd62c373",
   "levels.js": "4bec1e945a91c539",
   "meanings.js": "144ebac18536afbe",
-  "game.js": "6e50d13d13ce615a",
+  "game.js": "7e3567bcdea00f29",
   "manifest.webmanifest": "d542d233be1d80b2",
   "fonts/baloo-2-latin-600-normal.woff2": "ffc22b431dcb0137",
   "fonts/baloo-2-latin-700-normal.woff2": "8e7ffc9b993aa8ca",
@@ -294,23 +295,35 @@ async function get(c, f) {
   try { await c.put(key(f), new Response(b, { headers: { 'Content-Type': r.headers.get('Content-Type') || '' } })); } catch (x) { throw Object.assign(new Error('the phone refuses to store files'), { refused: true }); }
 }
 
-// the loading screen shows how far the first download is
+// the loading screen shows how far the download is
 const tell = async m => { for (const w of await self.clients.matchAll({ type: 'window', includeUncontrolled: true })) w.postMessage(m); };
 
 self.addEventListener('install', e => e.waitUntil((async () => {
-  const c = await caches.open(CACHE).catch(async () => { await tell({ full: true }); throw new Error('no offline storage'); }), all = Object.keys(FILES).length; let done = 0;
+  const c = await caches.open(CACHE).catch(async () => { await tell({ full: true }); throw new Error('no offline storage'); }), missing = [];
+  for (const f of Object.keys(FILES)) if (!(await c.match(key(f)))) missing.push(f);
+  // the bar of an update counts only what is new, the bar of a first download goes on where it stopped
+  let done = self.registration.active ? 0 : Object.keys(FILES).length - missing.length; const all = done + missing.length;
   // one after the other, the game first and then the pictures: what has arrived stays, even if the rest fails
-  for (const f of Object.keys(FILES)) {
+  for (const f of missing) {
     try { await get(c, f); } catch (x) { if (x.refused) await tell({ full: true }); throw x; }
     await tell({ done: ++done, all });
   }
+  // open pages that don't answer are older than the loading screen for updates
+  if (!self.registration.active || !('navigate' in WindowClient.prototype)) return;
+  const pages = await self.clients.matchAll({ type: 'window', includeUncontrolled: true }), knows = await Promise.all(pages.map(w => new Promise(ok => {
+    const m = new MessageChannel(); m.port1.onmessage = () => ok(true); setTimeout(ok, 1500, false); w.postMessage({ who: 1 }, [m.port2]);
+  })));
+  if (pages.length && !knows.includes(true)) { older = pages; await self.skipWaiting(); }
 })()));
+let older = [];
+self.addEventListener('message', e => { if (e.data === 'go') self.skipWaiting(); });
 
 self.addEventListener('activate', e => e.waitUntil((async () => {
   const keep = new Set(Object.keys(FILES).map(key)), c = await caches.open(CACHE);
   for (const q of await c.keys()) if (!keep.has(q.url)) await c.delete(q);
   for (const k of await caches.keys()) if (k.startsWith('palavras-de-portugal-') && k !== CACHE) await caches.delete(k);
   await self.clients.claim();
+  for (const w of older) w.navigate(w.url).catch(() => {});      // not awaited: a page can only load when this is over
 })()));
 
 self.addEventListener('fetch', e => {

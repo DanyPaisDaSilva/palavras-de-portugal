@@ -6,7 +6,7 @@
 The names (L1, N7, T6 ...) are those of the list "Step 4: autumn" in the design document. Checks a person has to do by looking are not here."""
 import hashlib, json, os, re, subprocess, sys, threading, time
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(ROOT); OUT = os.path.abspath(next((a for a in sys.argv[1:] if not a.startswith('--')), 'results')); os.makedirs(OUT, exist_ok=True)
-MUST = {'L': 10, 'U': 5, 'H': 9, 'C': 13, 'S': 9, 'N': 17, 'O': 13, 'D': 8, 'R': 9, 'B': 6, 'T': 12}
+MUST = {'L': 10, 'U': 8, 'H': 9, 'C': 13, 'S': 9, 'N': 17, 'O': 13, 'D': 8, 'R': 9, 'B': 6, 'T': 12}
 EXPECT = [f'{g}{i}' for g, n in MUST.items() for i in range(1, n + 1)] + ['V3', 'V4', 'V5', 'V6', 'V8', 'V9', 'X5', 'X8', 'X9', 'X11', 'X13', 'E1', 'E2', 'E3', 'E4']
 def version():
     """One name for exactly these files, whatever git thinks of them."""
