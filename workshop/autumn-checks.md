@@ -51,6 +51,7 @@ The screens are 375 × 667, 390 × 844, 393 × 852 and 430 × 932.
 - **U6.** A phone with this version opens the game and there is a new one: the loading screen says *Há novidades no teu jogo!*, then the new version starts without closing the game. A half-done level is still there.
 - **U7.** The connection drops half way through such an update: within 12 seconds she can play the version she has, and the next opening finishes the update.
 - **U8.** Back in the game after 20 seconds: nothing happens. Back after 5 minutes: the new version starts, and a half-done level is still there.
+- **U9.** The new version is stored but hasn’t started, and there is no internet: she plays on undisturbed. The next opening, or coming back after 5 minutes, starts the new version within 5 seconds, and a level can be finished.
 
 
 #### Home screen

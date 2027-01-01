@@ -62,12 +62,13 @@ def old_site(to):
 class Site:
     """A web server with a subfolder like GitHub Pages. slow: seconds per file, broken: files that fail (how often), down: no connection at all."""
     def __init__(s, folder, slow=0):
-        s.tmp = tempfile.mkdtemp(); s.asked = []; s.sent = []; s.broken = {}; s.down = False; s.slow = slow; s.path = folder; me = s
+        s.tmp = tempfile.mkdtemp(); s.asked = []; s.sent = []; s.broken = {}; s.down = s.hang = False; s.slow = slow; s.path = folder; me = s
         class U(H):
             def translate_path(h, p): return os.path.join(me.path, p.split('?')[0].split('/jogo/', 1)[-1])
             def do_GET(h):
                 p = h.path.split('?')[0].split('/jogo/', 1)[-1] or 'index.html'
                 if me.down: h.close_connection = True; h.connection.close(); return
+                while me.hang: time.sleep(.2)
                 me.asked.append((time.time(), p))
                 if me.slow and p.startswith('pictures/'): time.sleep(me.slow)
                 if me.broken.get(p, 0) > 0: me.broken[p] -= 1; h.send_error(503); return
@@ -164,7 +165,19 @@ def update(br):
     # back after five minutes, in the middle of a level, with a finger on the letters
     s, c = ready(); p = visit(c, s.url); p.wait_for_function(home_, timeout=15000); go_on(p); s.path = nx; hide = "h=>{Object.defineProperty(document,'hidden',{value:h,configurable:true});document.dispatchEvent(new Event('visibilitychange'))}"; p.evaluate(hide, True); p.evaluate("()=>{const n=Date.now;Date.now=()=>n()+20000}"); p.evaluate(hide, False); p.wait_for_timeout(2500); short = p.evaluate("document.getElementById('loading').classList.contains('open')") or p.evaluate(NEXT)
     p.evaluate(hide, True); p.evaluate("()=>{const n=Date.now;Date.now=()=>n()+301000}"); p.evaluate(hide, False); p.wait_for_function(NEXT, timeout=60000, polling=200); p.wait_for_function(home_, timeout=9000); on = go_on(p)
-    check('U8', 'Back in the game after 20 seconds: nothing happens. Back after 5 minutes: the new version starts, and the half-done level is there', not short and on == [AUTUMN[30]['name'], 3], f'after 20 s {short}, {on}'); c.close(); s.close(); shutil.rmtree(tmp)
+    check('U8', 'Back in the game after 20 seconds: nothing happens. Back after 5 minutes: the new version starts, and the half-done level is there', not short and on == [AUTUMN[30]['name'], 3], f'after 20 s {short}, {on}'); c.close(); s.close()
+    # the new version is stored but hasn't started yet, and there is no internet: while she plays on, and at the next opening
+    WAITS = "navigator.serviceWorker.getRegistration().then(r=>!!r.waiting)"; got = {}
+    for how in ('switched off', 'never answers', 'back after a while'):
+        s, c = ready(); p = visit(c, s.url); p.wait_for_function(home_, timeout=15000); go_on(p); s.path = nx; p.evaluate("()=>{const n=Date.now;Date.now=()=>n()+61000;dispatchEvent(new Event('online'))}"); stop = time.time() + 60
+        while not p.evaluate(WAITS) and time.time() < stop: p.wait_for_timeout(200)
+        if how == 'never answers': s.hang = True
+        else: c.set_offline(True); s.down = True
+        calm = not p.evaluate(NEXT) and not p.evaluate("document.getElementById('loading').classList.contains('open')"); pics = p.evaluate("Promise.all(STOPS.map(s=>new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=s.picture}))).then(a=>a.reduce((x,y)=>x+y))"); t = time.time()
+        if how == 'back after a while': p.evaluate(hide, True); p.evaluate("()=>{const n=Date.now;Date.now=()=>n()+301000}"); p.evaluate(hide, False)
+        else: p.close(); p = visit(c, s.url)
+        p.wait_for_function(f"{NEXT}&&{home_}", timeout=20000, polling=50); took = time.time() - t; on = go_on(p); f = Phone.__new__(Phone); f.p = p; f.c = c; f.cd = c.new_cdp_session(p); finish_level(f); got[how] = calm, pics, round(took, 1), on[0], f.cur()['done']; s.hang = False; p.close(); t = time.time(); c.set_offline(True); p = visit(c, s.url); p.wait_for_function(home_, timeout=20000); got[how] += (round(time.time() - t, 1),); c.close(); s.close()
+    check('U9', 'The new version is stored, but there is no internet: she plays on undisturbed, and the next opening starts the new version within 5 seconds. A level can be finished', all(a and b == len(STOPS) and x < 5 and d and e < 5 for a, b, x, _, d, e in got.values()), got); shutil.rmtree(tmp)
 
 @group('H')
 def home(br):
